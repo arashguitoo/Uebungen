@@ -19,6 +19,7 @@
   .chip.an{background:var(--akzent);color:#fff;border-color:var(--akzent)}
   .sliste{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
   .skarte{font:inherit;text-align:left;background:#fff;border:1px solid var(--linie);border-radius:14px;padding:12px 14px;cursor:pointer;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start}
+  .skarte .neu{background:#e8f5ec;color:#2e7d4f;font-size:.7rem;font-weight:800;padding:1px 6px;border-radius:6px;vertical-align:middle;margin-left:4px}
   .skarte:hover{border-color:var(--akzent)}
   .skarte .ic{font-size:1.5rem;grid-row:span 2}
   .skarte b{font-size:1rem}
@@ -159,8 +160,8 @@ const kopf = t => `<div class="zeile" style="margin-bottom:10px"><button class="
 /* ---------------- Startbild ---------------- */
 function startbild() {
   laufId++;
-  const e = erledigt(), bereiche = ['Alle', ...new Set(S.map(s => s.bereich))];
-  const sicht = filter === 'Alle' ? S : S.filter(s => s.bereich === filter);
+  const e = erledigt(), bereiche = ['Alle', '🆕 Neu', ...new Set(S.map(s => s.bereich))];
+  const sicht = filter === 'Alle' ? S : filter === '🆕 Neu' ? S.filter(s => s.neu) : S.filter(s => s.bereich === filter);
   app.innerHTML = `<div class="karte start" style="margin-top:14px">
     <span class="pille">B1/B2 · Mündliche Prüfung</span>
     <h1>Gemeinsam ein Problem lösen</h1>
@@ -169,12 +170,12 @@ function startbild() {
     <div class="knopfreihe"><button class="btn" id="zufall">🎲 Prüfungskarte ziehen</button><button class="btn zweit" id="training">🧩 Redemittel-Training</button><button class="btn zweit" id="rmk">💬 Redemittel</button></div>
     <p class="leise klein" style="margin-top:10px">Allein üben? Ziehen Sie eine Karte, lesen Sie die Rollenkarte A und spielen Sie beide Seiten laut – oder nehmen Sie sich mit dem Handy auf.</p></div>
     <div class="filter">${bereiche.map(b => `<button class="chip ${b === filter ? 'an' : ''}" data-b="${esc(b)}">${esc(b)}</button>`).join('')}</div>
-    <div class="sliste">${sicht.map(s => `<button class="skarte" data-s="${s.id}"><span class="ic">${s.icon}</span><b>${esc(s.titel)}</b>
+    <div class="sliste">${sicht.map(s => `<button class="skarte" data-s="${s.id}"><span class="ic">${s.icon}</span><b>${esc(s.titel)}${s.neu ? ' <span class="neu">NEU</span>' : ''}</b>
       <span class="leise">${esc(s.bereich)}${e[s.id] != null ? ` · <span class="ok">✓ ${e[s.id]} %</span>` : ''}</span></button>`).join('')}</div>
     <p class="leise klein" style="margin-top:12px">${S.length} Situationen · ${Object.keys(e).length} bearbeitet</p>`;
   app.querySelectorAll('.chip').forEach(c => c.onclick = () => { filter = c.dataset.b; startbild(); });
   app.querySelectorAll('.skarte').forEach(c => c.onclick = () => karte(S.find(s => s.id === c.dataset.s)));
-  document.getElementById('zufall').onclick = () => { const e2 = erledigt(), offen = S.filter(s => !(s.id in e2)); const pool = offen.length ? offen : S; karte(pool[Math.floor(Math.random() * pool.length)]); };
+  document.getElementById('zufall').onclick = () => { const e2 = erledigt(), offen = S.filter(s => !(s.id in e2)), offenNeu = offen.filter(s => s.neu); const pool = offenNeu.length ? offenNeu : offen.length ? offen : S; karte(pool[Math.floor(Math.random() * pool.length)]); };
   document.getElementById('training').onclick = training;
   scrollTo(0, 0);
 }
