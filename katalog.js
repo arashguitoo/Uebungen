@@ -565,6 +565,19 @@ export const KATALOG = [
     offen: false
   },
   {
+    id: "stunde-beruf90",
+    titel: "Arbeit im Wandel: digitale Zeiterfassung (allein)",
+    untertitel: "um…zu / ohne…zu / statt…zu · Nominalausdrücke · Lesetext im Prüfungsformat · E-Mail-Redemittel",
+    datei: "unterricht.html?solo=beruf90",
+    typ: "Lektion",
+    niveau: "B2",
+    themen: ["Grammatik", "Lesen", "Beruf", "Prüfungsvorbereitung"],
+    farbe: "#1f6f78",
+    dauer: "40–60 Min.",
+    reihe: "Zusatzlektionen",
+    offen: true
+  },
+  {
     id: "teamspiel-beruf",
     titel: "🎮 Berufs-Quiz B2 (allein spielen)",
     untertitel: "Wortschatz Beruf, feste Verbindungen, Nominalstil, Grammatik, E-Mails – 45 Fragen + Sätze bauen, Punkte für dein Team",

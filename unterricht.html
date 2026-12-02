@@ -81,6 +81,7 @@ input[type=text]{min-height:44px;border:2px solid var(--line);border-radius:12px
 .kreis{font-family:var(--head);font-weight:900;font-size:30px;text-align:center;border-radius:18px;padding:14px;color:#fff}
 .kreis.i{background:#2F6FDB} .kreis.a{background:var(--steh)}
 .fztext{font-size:19px;line-height:2.05}.fz{border-bottom:2px dotted #93A8E8;cursor:pointer;border-radius:4px;padding:0 1px}.fz.ok{background:var(--ok-2);border:0;font-weight:800;cursor:default}.fz.ok s{color:var(--bad);font-weight:400}.fz.nein{background:var(--bad-2);border:0;cursor:default;text-decoration:none}
+.lesetext{font-size:16px;line-height:1.5;max-height:46vh;overflow:auto;background:#FFFDF6}.lesetext summary{font-weight:800;cursor:pointer}.lesetext p{margin:8px 0}
 .fetzen{background:#fff;border:3px solid var(--steh);border-radius:16px;padding:14px;margin-top:8px;font-size:19px;line-height:1.45;font-weight:600}
 .sitzkopf{font-family:var(--head);font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#93A8E8;margin:14px 4px 4px}
 .blk .ok{color:var(--ok);font-weight:900;margin-left:6px;font-size:13px}
@@ -207,10 +208,11 @@ body.beamer .layout{grid-template-columns:1fr} body.beamer .seite{display:none}
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="unterricht/b2gram.js?v=20261126f"></script>
-<script src="unterricht/text1.js?v=20261126c"></script>
-<script src="unterricht/konj1.js?v=20261126c"></script>
-<script src="nachzuegler.js?v=20261126c"></script>
+<script src="unterricht/beruf90.js?v=20261202a"></script>
+<script src="unterricht/b2gram.js?v=20261202a"></script>
+<script src="unterricht/text1.js?v=20261202a"></script>
+<script src="unterricht/konj1.js?v=20261202a"></script>
+<script src="nachzuegler.js?v=20261202a"></script>
 <script>
 /* =========================================================
    LIVE-UNTERRICHT – Lehrtafel + Aufgaben freigeben (wie der Persisch-Live-Unterricht)
@@ -267,7 +269,9 @@ const duellSatz=it=>it.f.replace("___", it.o[0]).replace(/\s*\([^)]*\)\s*$/,"").
 function duellStand(S, D){ const P={a:0,b:0}; for(let i=0;i<=Math.min(D.i, (D.q||[]).length-1);i++){ if(i===D.i && !D.zeigen) break; const an=(((S.du||{})[D.nr]||{})[i])||{}; const A=an[D.a], B=an[D.b];
     const ra=A&&A.o===0, rb=B&&B.o===0; if(ra&&rb){ (Number(A.t)||0)<=(Number(B.t)||0)?P.a++:P.b++; } else { if(ra) P.a++; if(rb) P.b++; } } return P; }
 function warte(wer, text){ return `<div class="warte"><div class="e">⏳</div><h2>Warte auf ${wer}</h2>${text?`<p>${text}</p>`:""}</div>`; }
-function anleitung(A, steh){ return A.anleitung?`<details class="anl ${steh?"steh":""}" ${window.__anlOffen?"open":""}><summary>❓ So geht es</summary>${esc(A.anleitung)}</details>`:""; }
+function anleitung(A, steh){ return (A.anleitung?`<details class="anl ${steh?"steh":""}" ${window.__anlOffen?"open":""}><summary>❓ So geht es</summary>${esc(A.anleitung)}</details>`:"")+(A.lesetext?lesetextHtml(A.lesetext):""); }
+/* Lesetext zur Aufgabe (auf dem Handy aufklappbar) */
+function lesetextHtml(L){ return `<details class="card lesetext" ${window.__textZu?"":"open"} ontoggle="window.__textZu=!this.open"><summary>📄 ${esc(L.titel||"Text")}</summary>${L.kopf?`<div class="small muted" style="margin:6px 0">${esc(L.kopf)}</div>`:""}${L.absaetze.map((t,i)=>`<p><b>${L.nummern===false?"":"["+(i+1)+"] "}</b>${esc(t)}</p>`).join("")}</details>`; }
 document.addEventListener("toggle", e=>{ if(e.target.matches && e.target.matches("details.anl")) window.__anlOffen=e.target.open; }, true);
 function fortschritt(n, ok){ return `<div class="fortschritt">${Array.from({length:n},(_,i)=>`<i class="${i<ok?"ok":i===ok?"jetzt":""}"></i>`).join("")}</div>`; }
 /* Jede Person bekommt ihre eigene Reihenfolge. Falsch beantwortete Aufgaben kommen später noch einmal –

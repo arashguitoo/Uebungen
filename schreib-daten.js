@@ -13,6 +13,17 @@ export const ARTEN = {
 
 export const AUFGABEN = [
   {
+    id: 'email-einzeleinweisung', titel: 'E-Mail: Bitte um Einzeleinweisung', art: 'email-formell', niveau: 'B2', worte: [120, 160], zeit: 25,
+    situation: 'In Ihrer Firma wird die digitale Zeiterfassung eingeführt. Die Schulungen im Januar sind Pflicht, aber Sie können an keinem Termin teilnehmen. Schreiben Sie eine E-Mail an Frau Demir (Personalabteilung).\n– Nennen Sie den Grund, warum Sie nicht teilnehmen können.\n– Bitten Sie um eine Einzeleinweisung.\n– Schlagen Sie einen Termin vor.\n– Stellen Sie eine Frage zur App.',
+    punkte: [
+      { t: 'Grund nennen', kw: 'leider|da ich|weil ich|außendienst|urlaub|schicht' },
+      { t: 'um Einzeleinweisung bitten', kw: 'einzeleinweisung|einweisung|wäre es möglich|könnten sie|würde mich freuen' },
+      { t: 'Termin vorschlagen', kw: 'termin|vorschlagen|uhr|montag|dienstag|mittwoch|donnerstag|freitag|februar' },
+      { t: 'Frage zur App', kw: 'app|frage|ob|funktioniert' },
+      { t: 'um … zu / damit', kw: 'um .* zu|damit' }
+    ]
+  },
+  {
     id: 'zusammenfassung-arbeitsrecht', titel: 'Zusammenfassung: Texte zum Arbeitsrecht', art: 'zusammenfassung', niveau: 'B2', worte: [80, 110], zeit: 20,
     situation: 'Fassen Sie einen der drei Texte aus der Textwerkstatt zusammen: „Krank im Job – was gilt?“, „Mitbestimmung im Betrieb“ oder „Arbeitszeit und Arbeitsschutz“. Nennen Sie das Thema, die wichtigsten Regeln (mit Zahlen) und wer wofür zuständig ist. Schreiben Sie mit eigenen Worten und benutzen Sie mindestens zwei nominale Ausdrücke (z. B. „nach Ablauf der Frist“).',
     punkte: [
