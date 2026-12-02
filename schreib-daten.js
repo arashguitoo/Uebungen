@@ -13,6 +13,18 @@ export const ARTEN = {
 
 export const AUFGABEN = [
   {
+    id: 'forum-zeiterfassung', titel: 'Forumsbeitrag: Digitale Zeiterfassung – Fairness oder Kontrolle?', art: 'forum', niveau: 'B2', worte: [130, 180], zeit: 20,
+    situation: 'In einem Online-Forum für Berufstätige geht es um das Thema „Digitale Zeiterfassung – mehr Fairness oder mehr Kontrolle?“.\nMarco schreibt: „Bei uns wird jetzt jede Minute erfasst. Ich fühle mich wie unter Beobachtung. Früher ging es doch auch ohne!“\nSchreiben Sie einen Beitrag:\n– Reagieren Sie auf Marco.\n– Sagen Sie Ihre Meinung.\n– Nennen Sie Argumente dafür und dagegen.\n– Geben Sie ein Beispiel oder erzählen Sie von eigenen Erfahrungen.\n– Schreiben Sie ein Fazit.',
+    punkte: [
+      { t: 'auf Marco reagieren', kw: 'marco|beitrag|du schreibst|ich verstehe|ich stimme' },
+      { t: 'eigene Meinung', kw: 'meiner meinung|ich finde|ich bin der (ansicht|meinung)|meines erachtens|aus meiner sicht|ich denke' },
+      { t: 'Argument dafür', kw: 'vorteil|dafür spricht|fair|überstunden|gerecht' },
+      { t: 'Argument dagegen', kw: 'nachteil|dagegen spricht|allerdings|jedoch|andererseits|kontrolle|datenschutz' },
+      { t: 'Beispiel / Erfahrung', kw: 'zum beispiel|z\\. ?b\\.|beispielsweise|erfahrung|in meiner (alten )?firma|bei uns|ich selbst' },
+      { t: 'Fazit', kw: 'fazit|zusammenfassend|alles in allem|insgesamt|abschließend' }
+    ]
+  },
+  {
     id: 'email-einzeleinweisung', titel: 'E-Mail: Bitte um Einzeleinweisung', art: 'email-formell', niveau: 'B2', worte: [120, 160], zeit: 25,
     situation: 'In Ihrer Firma wird die digitale Zeiterfassung eingeführt. Die Schulungen im Januar sind Pflicht, aber Sie können an keinem Termin teilnehmen. Schreiben Sie eine E-Mail an Frau Demir (Personalabteilung).\n– Nennen Sie den Grund, warum Sie nicht teilnehmen können.\n– Bitten Sie um eine Einzeleinweisung.\n– Schlagen Sie einen Termin vor.\n– Stellen Sie eine Frage zur App.',
     punkte: [

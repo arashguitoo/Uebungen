@@ -20,8 +20,8 @@ const TEXT = {
 const textHtml = `<p class="klein">${TEXT.kopf}</p>` + TEXT.absaetze.map((t, i) => `<p style="margin:8px 0"><b>[${i + 1}]</b> ${t}</p>`).join("");
 
 window.UNTERRICHT_PLAENE.beruf90 = {
-  id: "beruf90", titel: "Arbeit im Wandel: digitale Zeiterfassung (B2 Beruf)", minuten: 90, online: true,
-  text: "Berufswortschatz · um…zu / damit · ohne…zu / ohne dass · statt…zu · Nominalausdrücke · Lesen im Prüfungsformat · E-Mail schreiben · gemeinsam planen · Quiz",
+  id: "beruf90", titel: "Arbeit im Wandel: digitale Zeiterfassung (B2 Beruf)", minuten: 120, online: true,
+  text: "Berufswortschatz · um…zu / damit · ohne…zu / ohne dass · statt…zu · Nominalausdrücke · Lesen im Prüfungsformat · E-Mail schreiben · gemeinsam planen · Forumsbeitrag schreiben · Quiz",
   bloecke: [
   /* ---------------------------------------------------------------- */
   { id: "wort", icon: "📚", titel: "Einstieg & Wortschatz", minuten: 12,
@@ -245,6 +245,58 @@ window.UNTERRICHT_PLAENE.beruf90 = {
           K("Problem lösen: zu viele Überstunden", "In eurem Team gibt es seit Wochen viele Überstunden. Schlag Lösungen vor.", ["Statt immer länger zu arbeiten, könnten wir …", "Ich schlage vor, dass wir mit der Chefin …"],
             "Bewerte die Vorschläge und bring eigene Ideen ein.", ["Das finde ich gut, aber …", "Ohne mehr Personal …", "Also machen wir es so: …"])
         ] }
+    ] },
+  /* ---------------------------------------------------------------- */
+  { id: "forum", icon: "💬", titel: "Forumsbeitrag: Meinung schreiben", minuten: 30,
+    tafel: [
+      { titel: "💬 So ist ein Forumsbeitrag aufgebaut", html: `<table><tr><th>Teil</th><th>Redemittel</th></tr>
+        <tr><td><b>1 · Einstieg / Bezug</b></td><td>Hallo zusammen, · Ich habe den Beitrag von … gelesen. · Zu der Frage, ob …, möchte ich Folgendes sagen:</td></tr>
+        <tr><td><b>2 · Meinung</b></td><td>Meiner Meinung nach … · Ich bin der Ansicht, dass … · Aus meiner Sicht …</td></tr>
+        <tr><td><b>3 · Argumente dafür</b></td><td>Dafür spricht, dass … · Ein großer Vorteil ist, dass … · Außerdem …</td></tr>
+        <tr><td><b>4 · Argumente dagegen</b></td><td>Allerdings muss man bedenken, dass … · Dagegen spricht, dass … · Andererseits …</td></tr>
+        <tr><td><b>5 · Beispiel / Erfahrung</b></td><td>Ein gutes Beispiel dafür ist … · Ich habe selbst erlebt, dass … · In meiner Firma …</td></tr>
+        <tr><td><b>6 · Fazit</b></td><td>Alles in allem … · Zusammenfassend lässt sich sagen, dass … · Deshalb bin ich dafür/dagegen, … zu …</td></tr></table>
+        <div class="hinweis">Forum = <b>neutral-höflich</b>: „du/ihr“ ist okay, aber keine Beleidigungen, kein „Quatsch!“. Benutzen Sie <b>Konnektoren</b> (einerseits – andererseits, deshalb, sodass, obwohl) und gern <b>um … zu</b> und einen <b>Nominalausdruck</b>.</div>` },
+      { titel: "Die Aufgabe heute", html: `<div class="box-blau"><b>Forum für Berufstätige:</b> „Digitale Zeiterfassung – mehr Fairness oder mehr Kontrolle?“</div>
+        <div class="bsp"><b>Marco schreibt:</b> „Bei uns wird jetzt jede Minute erfasst. Ich fühle mich wie unter Beobachtung. Früher ging es doch auch ohne!“</div>
+        <ul><li>auf Marco reagieren</li><li>Ihre Meinung</li><li>Argumente dafür und dagegen</li><li>ein Beispiel / eigene Erfahrung</li><li>Fazit</li></ul><p class="klein">Ca. 130–180 Wörter · 15–20 Minuten · in der Schreibwerkstatt schreiben und abgeben</p>` }
+    ],
+    aufgaben: [
+      { id: "f1", typ: "sortieren", titel: "Welcher Teil des Beitrags?", minuten: 5,
+        anleitung: "Zu welchem Teil des Forumsbeitrags passt der Satz?",
+        hinweis: "Einstieg = Bezug auf das Thema. Meinung = ich finde / meiner Meinung nach. Dafür = Vorteile, Beispiele. Dagegen = allerdings, dagegen spricht. Fazit = alles in allem, zusammenfassend.",
+        koerbe: [{ k: "e", t: "Einstieg" }, { k: "m", t: "Meinung" }, { k: "a", t: "Dafür / Beispiel" }, { k: "g", t: "Dagegen" }, { k: "f", t: "Fazit" }],
+        items: [
+          { t: "Ich habe euren Beitrag zur Zeiterfassung mit Interesse gelesen.", k: "e" },
+          { t: "Zu der Frage, ob Überstunden erfasst werden sollten, möchte ich Folgendes sagen:", k: "e" },
+          { t: "Meiner Meinung nach ist die digitale Zeiterfassung ein Fortschritt.", k: "m" },
+          { t: "Ich bin der Ansicht, dass jede Arbeitsminute bezahlt werden sollte.", k: "m" },
+          { t: "Dafür spricht vor allem, dass Überstunden nicht mehr verloren gehen.", k: "a" },
+          { t: "In meiner Firma zum Beispiel gibt es dadurch viel weniger Streit.", k: "a" },
+          { t: "Allerdings muss man bedenken, dass sich manche kontrolliert fühlen.", k: "g" },
+          { t: "Dagegen spricht, dass ältere Kollegen mit der App Probleme haben könnten.", k: "g" },
+          { t: "Alles in allem überwiegen für mich die Vorteile.", k: "f" },
+          { t: "Zusammenfassend lässt sich sagen, dass Fairness wichtiger ist als Bequemlichkeit.", k: "f" }
+        ] },
+      { id: "f2", typ: "wahl", titel: "Die passende Formulierung", minuten: 5,
+        anleitung: "Welche Formulierung passt in einen Forumsbeitrag?",
+        items: [
+          { f: "Meinung äußern", o: ["Meiner Meinung nach ist das ein Fortschritt.", "Das ist doch totaler Quatsch!", "Keine Ahnung, ist mir egal.", "Jeder Idiot weiß doch, dass …"] },
+          { f: "Gegenargument einleiten", o: ["Allerdings muss man auch sehen, dass …", "Deshalb …", "Zum Beispiel …", "Zuerst …"] },
+          { f: "Ein Beispiel geben", o: ["Ein gutes Beispiel dafür ist …", "Im Gegensatz dazu …", "Zusammenfassend …", "Trotzdem …"] },
+          { f: "Fazit", o: ["Alles in allem …", "Erstens …", "Außerdem …", "Zum Beispiel …"] },
+          { f: "Auf einen anderen Beitrag reagieren", o: ["Ich verstehe Marco gut, wenn er schreibt, dass …", "Marco hat keine Ahnung.", "Was Marco sagt, ist egal.", "Marco, du nervst."] },
+          { f: "Zustimmen mit Einschränkung", o: ["Da hast du zwar recht, aber …", "Das stimmt überhaupt nicht!", "Genau, genau, genau!", "Ja."] },
+          { f: "Einen Vorteil nennen", o: ["Ein großer Vorteil ist, dass …", "Ein großer Nachteil ist, dass …", "Leider ist es so, dass …", "Ich bezweifle, dass …"] },
+          { f: "Von eigener Erfahrung berichten", o: ["Ich habe selbst erlebt, dass …", "Man sagt, dass …", "Es ist bekannt, dass …", "Laut Gesetz …"] }
+        ] },
+      { id: "f3", typ: "fehler", titel: "Fehlerdetektiv: ein Forumsbeitrag", minuten: 5,
+        anleitung: "In diesem Forumsbeitrag sind 7 Fehler. Tippe auf jedes falsche Wort.",
+        text: "Hallo zusammen, ich habe den Beitrag von Marco gelesen und möchte [mein>meine] Meinung dazu sagen. Ich finde die digitale Zeiterfassung grundsätzlich sinnvoll. Einerseits werden Überstunden genau erfasst, [deshalb>sodass] niemand umsonst arbeitet. Andererseits [ich verstehe>verstehe ich] die Bedenken hinsichtlich [dem>des] Datenschutzes. In meiner alten Firma haben wir die Stunden auf Papier aufgeschrieben, [um>ohne] dass jemand sie kontrolliert hat. Das war bequem, aber nicht fair. Wichtig ist, dass die Daten nur zur Abrechnung [verwenden>verwendet] werden. Alles in allem bin ich dafür, die Zeiterfassung überall [einführen>einzuführen].",
+        hinweise: ["die Meinung (feminin, Akkusativ) → meine", "Folge im Nebensatz (Verb am Ende) → sodass; „deshalb“ braucht das Verb direkt danach", "Andererseits steht auf Position 1 → danach das Verb: verstehe ich", "hinsichtlich + Genitiv → des Datenschutzes", "ohne dass + Nebensatz; „um“ nur mit „zu“ + Infinitiv", "Passiv: werden + Partizip II → verwendet werden", "dafür sein, etwas zu tun → Infinitiv mit zu: einzuführen"] },
+      { id: "f4", typ: "schreiben", titel: "Jetzt schreiben: Ihr Forumsbeitrag", minuten: 18, aufgabe: "forum-zeiterfassung", worte: "130–180",
+        situation: "Forum für Berufstätige: „Digitale Zeiterfassung – mehr Fairness oder mehr Kontrolle?“\nMarco schreibt: „Bei uns wird jetzt jede Minute erfasst. Ich fühle mich wie unter Beobachtung. Früher ging es doch auch ohne!“",
+        punkte: ["auf Marco reagieren", "Ihre Meinung", "Argumente dafür und dagegen", "Beispiel oder eigene Erfahrung", "Fazit", "mindestens ein Satz mit um … zu / ohne … zu und ein Nominalausdruck"] }
     ] },
   /* ---------------------------------------------------------------- */
   { id: "quiz", icon: "⚡", titel: "Abschluss-Quiz & Hausaufgabe", minuten: 6,

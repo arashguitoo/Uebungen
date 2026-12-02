@@ -208,11 +208,11 @@ body.beamer .layout{grid-template-columns:1fr} body.beamer .seite{display:none}
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
-<script src="unterricht/beruf90.js?v=20261202a"></script>
-<script src="unterricht/b2gram.js?v=20261202a"></script>
-<script src="unterricht/text1.js?v=20261202a"></script>
-<script src="unterricht/konj1.js?v=20261202a"></script>
-<script src="nachzuegler.js?v=20261202a"></script>
+<script src="unterricht/beruf90.js?v=20261202b"></script>
+<script src="unterricht/b2gram.js?v=20261202b"></script>
+<script src="unterricht/text1.js?v=20261202b"></script>
+<script src="unterricht/konj1.js?v=20261202b"></script>
+<script src="nachzuegler.js?v=20261202b"></script>
 <script>
 /* =========================================================
    LIVE-UNTERRICHT – Lehrtafel + Aufgaben freigeben (wie der Persisch-Live-Unterricht)
@@ -243,8 +243,8 @@ const app=$("#app");
 const PLAENE=window.UNTERRICHT_PLAENE||{};
 let PLAN=PLAENE[P.get("plan")||P.get("solo")]||PLAENE[Object.keys(PLAENE)[0]];
 const ON=()=>!!(PLAN&&PLAN.online);
-const LIVE_NUR=["sprechen","bewegung","bingo","kugellager","haelften","partner","schlange","duell","experten"];
-const TYP={wahl:"✅ Auswählen", sortieren:"🧺 Sortieren", bauen:"🧩 Sätze bauen", quiz:"⚡ Quiz für alle", sprechen:"🎤 Blitzrunde", bewegung:"🤫 Bewegungsspiel", bingo:"🚶 Bingo im Raum", kugellager:"🚶 Kugellager", haelften:"🚶 Satzhälften", theater:"🎭 Theater", partner:"🗣️ Partner-Karten", puzzle:"🧩 Gruppenpuzzle", fehler:"🔍 Fehlerdetektiv", experten:"🎓 Expertenrunde", schlange:"🚶 Schlangen-Puzzle", duell:"⚔️ Duell 1 gegen 1"};
+const LIVE_NUR=["schreiben","sprechen","bewegung","bingo","kugellager","haelften","partner","schlange","duell","experten"];
+const TYP={wahl:"✅ Auswählen", sortieren:"🧺 Sortieren", bauen:"🧩 Sätze bauen", quiz:"⚡ Quiz für alle", sprechen:"🎤 Blitzrunde", bewegung:"🤫 Bewegungsspiel", bingo:"🚶 Bingo im Raum", kugellager:"🚶 Kugellager", haelften:"🚶 Satzhälften", theater:"🎭 Theater", partner:"🗣️ Partner-Karten", puzzle:"🧩 Gruppenpuzzle", fehler:"🔍 Fehlerdetektiv", schreiben:"✍️ Text schreiben", experten:"🎓 Expertenrunde", schlange:"🚶 Schlangen-Puzzle", duell:"⚔️ Duell 1 gegen 1"};
 const QFARBE=["q0","q1","q2","q3"], QZ=["▲","●","■","◆"];
 function aufgabe(id){ for(const B of PLAN.bloecke) for(const A of B.aufgaben) if(A.id===id) return A; return null; }
 function blockVon(id){ return PLAN.bloecke.findIndex(B=>B.aufgaben.some(A=>A.id===id)); }
@@ -455,7 +455,7 @@ function handy(){
       app.innerHTML=h+warte("die Lehrkraft","👀 Schau zur Tafel.")+`</div>`; return; }
     const steh=!!(PLAN.bloecke[blockVon(A.id)]||{}).steh;
     if(steh) h+=`<div class="small" style="font-weight:800;margin-bottom:4px;color:var(--steh)">🚶 Steh auf!</div>`;
-    const fn={wahl:uebung, sortieren:uebung, bauen:uebung, quiz:quiz, puzzle:puzzle, fehler:fehlerH, experten:expertenH, sprechen:zug, bewegung:zug, bingo:bingo, kugellager:kugel, haelften:haelften, theater:theater, partner:partner, schlange:schlange, duell:duell}[A.typ];
+    const fn={wahl:uebung, sortieren:uebung, bauen:uebung, quiz:quiz, puzzle:puzzle, fehler:fehlerH, schreiben:schreibenH, experten:expertenH, sprechen:zug, bewegung:zug, bingo:bingo, kugellager:kugel, haelften:haelften, theater:theater, partner:partner, schlange:schlange, duell:duell}[A.typ];
     app.innerHTML=h+(fn?fn(A):"")+`</div>`; binder(A);
   }
   let binder=()=>{};
@@ -557,6 +557,11 @@ function handy(){
     if(mein) return band+`<div class="card"><div class="frage">${esc(it.f)}</div></div>`+warte("die Auflösung","✓ Deine Antwort ist gespeichert.");
     binder=()=>$$("[data-dq]").forEach(b=>b.onclick=()=>schreib(`du/${D.nr}/${D.i}/${me.pid}`, {o:Number(b.dataset.dq), t:DEMO?Date.now():TS()}));
     return band+`<div class="card"><div class="frage">${esc(it.f)}</div><div class="qopts">${opts.map((x,k)=>`<button class="${QFARBE[k]}" data-dq="${x.j}">${QZ[k]} ${esc(x.o)}</button>`).join("")}</div></div>`; }
+  function schreibenH(A){ binder=()=>{};
+    return `<h2>✍️ ${esc(A.titel)}</h2><div class="card"><p style="font-size:17px;line-height:1.5;white-space:pre-line">${esc(A.situation||"")}</p>${A.worte?`<p class="small muted">Umfang: ca. ${A.worte} Wörter</p>`:""}</div>
+      ${(A.punkte||[]).length?`<div class="card small"><b>✅ Checkliste</b>${A.punkte.map(x=>`<div>☐ ${esc(x)}</div>`).join("")}</div>`:""}
+      <a class="btn wide" href="schreibwerkstatt.html#auf=${encodeURIComponent(A.aufgabe)}" target="_blank" rel="noopener">✍️ Jetzt in der Schreibwerkstatt schreiben und abgeben</a>
+      <p class="small muted" style="text-align:center;margin-top:8px">Öffnet sich in einem neuen Tab. Dort findest du auch Redemittel und Hilfen. Nach dem Abgeben kommst du hierher zurück.</p>`; }
   function fehlerH(A){ const a=((S.ant||{})[A.id]||{})[me.pid]||{}; const st=fehlerStand(A,a);
     if(st.ok>=st.n){ binder=()=>{}; return `<h2>${esc(A.titel)}</h2>`+fehlerHtml(A,a,false)+`<div class="card fertig"><div class="e">🎉</div><h2>Alle ${st.n} Fehler gefunden!</h2><p>${st.falsch} falsch getippt.</p></div>`; }
     binder=()=>$$("[data-fz]").forEach(b=>b.onclick=()=>{ const i=Number(b.dataset.fz); const t=fehlerTokens(A)[i]; if(t.k){ toast("✓ Fehler gefunden!"); schreib(`ant/${A.id}/${me.pid}/f/${t.e}`, 1); } else { toast("✗ Das ist richtig."); schreib(`ant/${A.id}/${me.pid}/w/${i}`, 1); } });
@@ -827,6 +832,7 @@ function leitung(){
         ${online().some(([p])=>!K[p])?`<p class="small muted" style="text-align:center">Ohne Karte (neu dabei): ${online().filter(([p])=>!K[p]).map(([,x])=>esc(x.name)).join(", ")} – nächste Runde dabei.</p>`:""}
         <div class="row" style="justify-content:center"><button class="btn steh" id="neueKarten">🔀 Neue Karten – neuer Partner (Runde ${(H.runde||1)+1})</button></div>
         ${Object.keys(ok).length?`<h3>Gefundene Sätze – ein paar laut vorlesen lassen:</h3><div class="tafelinhalt" style="font-size:clamp(16px,1.6vw,24px)">${[...new Set(Object.entries(ok).map(([p])=>K[p]&&K[p].p))].filter(x=>x!==undefined).map(pi=>`<div>✅ ${esc(A.paare[pi][0])} ${esc(A.paare[pi][1])}</div>`).join("")}</div>`:""}`; }
+    if(A.typ==="schreiben") return kopfA(A)+`<div class="tafelinhalt"><p style="white-space:pre-line">${esc(A.situation||"")}</p>${(A.punkte||[]).length?`<ul>${A.punkte.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}<p class="klein">Auf dem Handy/Laptop: Knopf „✍️ Jetzt in der Schreibwerkstatt schreiben“ → schreiben → abgeben. Die Texte sehen Sie in der Konsole unter Abgaben.</p></div>`;
     if(A.typ==="fehler"){ const L=spieler(); const T=fehlerTokens(A); const n=fehlerAnzahl(A);
       const quote=T.filter(t=>t.k&&t.erst).map(t=>({t,r:L.filter(([p])=>((ant[p]||{}).f||{})[t.e]).length})).sort((a,b)=>a.r-b.r);
       return kopfA(A)+`<p class="tafelinhalt"><b>${L.filter(([p])=>fehlerStand(A,ant[p]).ok>=n).length}</b> von ${online().length} haben alle ${n} Fehler gefunden</p>
