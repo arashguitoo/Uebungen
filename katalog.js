@@ -591,6 +591,19 @@ export const KATALOG = [
     offen: true
   },
   {
+    id: "jeopardy-bsk",
+    titel: "🏆 BSK-Jeopardy (Live-Show)",
+    untertitel: "Quiz-Show mit Glücksrad, Joker und Klau-Chance – im Team oder jede/r einzeln · Arbeitsrecht, Bewerbung, Telefon & E-Mail, Passiv, Konnektoren, Nominalstil …",
+    datei: "jeopardy.html",
+    typ: "Spiel",
+    niveau: "B1/B2",
+    themen: ["Prüfungsvorbereitung", "Beruf", "Grammatik", "Wortschatz"],
+    farbe: "#0B1446",
+    dauer: "30–45 Min.",
+    reihe: "Grammatik-Spiele",
+    offen: true
+  },
+  {
     id: "teamspiel-b2",
     titel: "🎮 Team-Spiel B2: Alltag & Beruf",
     untertitel: "Allein im eigenen Tempo spielen – Punkte für dein Team, Teamstand live · Behörden, Konnektoren, Passiv, höflich bitten, Genitiv, Chat-Nachrichten",
