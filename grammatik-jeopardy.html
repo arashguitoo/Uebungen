@@ -249,7 +249,9 @@ function show(){
     }; male(); }
 
   /* ---------- 2) Verbindung & Darstellung ---------- */
-  function verbinde(){ R(PIN).on("value",s=>{ const g=normG(s.val()); if(!g){ try{ localStorage.removeItem("gjeo_show_pin"); }catch(e){} PIN=null; return setup(); } const alt=G; G=g; if(!radLauf) male(alt); }); }
+  var bc, stumm; /* bewusst ohne Startwert (wird evtl. schon vorher benutzt) */
+  function einTab(){ /* Nur EIN Show-Tab darf steuern – sonst doppelte Drehungen/Auflösungen */ try{ bc&&bc.close(); bc=new BroadcastChannel("jeoshow_"+PIN); bc.onmessage=e=>{ if(e.data==="neu"&&!stumm){ stumm=true; clearTimeout(autoAufl); clearInterval(uhrInt); R(PIN).off(); app.innerHTML=`<div class="handy"><div class="panel mitte"><h2>Diese Show läuft jetzt in einem anderen Tab.</h2><p class="leise">Damit nichts doppelt passiert, ist dieser Tab angehalten.</p><button class="btn" onclick="location.reload()">Hier weitermachen</button></div></div>`; } }; bc.postMessage("neu"); }catch(e){} }
+  function verbinde(){ einTab(); R(PIN).on("value",s=>{ if(stumm) return; const g=normG(s.val()); if(!g){ try{ localStorage.removeItem("gjeo_show_pin"); }catch(e){} PIN=null; return setup(); } const alt=G; G=g; if(!radLauf) male(alt); }); }
   const ST=()=>G.st||{}, TM=()=>G.info.teams, PK=t=>((G.punkte||{})["t"+t])||0, SP=()=>G.sp||{};
   const runde=()=>ST().runde||1, brett=()=>G.info.brett["r"+runde()]||[];
   const feldKey=(c,z)=>`${runde()}-${c}-${z}`;
@@ -306,20 +308,20 @@ function show(){
     return h+`</g></svg>`; }
   function radHtml(){ const st=ST(); return `<div class="rad-buehne"><div class="rad-box"><div class="zeiger"></div>${radSvg()}<div class="mitte-knopf">DREH!</div></div>
       <div class="rad-text"><div class="gross" id="radErg">${st.radTxt?esc(st.radTxt):"🎡 Das Rad dreht sich …"}</div>${st.event==="doppelt"?`<div class="banner lila" style="margin-top:14px">🌟 Doppelte Punkte für die nächste Frage!</div>`:""}</div></div>`; }
-  async function drehen(){ if(radLauf) return; ac(); const S=segmente(); const n=S.length, a=360/n; const ziel=Math.floor(Math.random()*n);
-    await R(PIN,"st").update({phase:"rad", radTxt:null}); radLauf=true; male(); await new Promise(r=>setTimeout(r,60));
+  async function drehen(){ if(radLauf||ST().phase==="rad") return; radLauf=true; ac(); const S=segmente(); const n=S.length, a=360/n; const ziel=Math.floor(Math.random()*n);
+    await R(PIN,"st").update({phase:"rad", radTxt:null}); male(); await new Promise(r=>setTimeout(r,60));
     const c=(ziel+.5)*a + (Math.random()-.5)*a*.6; const basis=Math.ceil(radRot/360)*360; radRot=basis+360*6+(360-c);
     const g=$("#radDreh"); if(g){ g.getBoundingClientRect(); g.style.transform=`rotate(${radRot}deg)`; }
     /* Tick-Geräusche, die langsamer werden */ let t=0; for(let i=0;i<40;i++){ t+=20+i*i*0.9; setTimeout(SND.tick, t); }
     setTimeout(()=>{ if(ST().phase==="rad") ergebnisRad(S[ziel]); else radLauf=false; }, 5200); }
   async function ergebnisRad(s){ const st=ST(); let txt="", upd={};
     if(s.typ==="team"){ txt=`${TM()[s.t].e} ${TM()[s.t].n} ist dran!`; upd={aktiv:s.t}; SND.richtig(); }
-    else if(s.typ==="doppelt"){ txt="🌟 Doppelte Punkte! Noch einmal drehen – für wen?"; upd={event:"doppelt"}; SND.joker(); }
+    else if(s.typ==="doppelt"){ txt="🌟 Doppelte Punkte! Jetzt noch einmal drehen – für wen?"; upd={event:"doppelt"}; SND.joker(); }
     else if(s.typ==="alle"){ const min=Math.min(...TM().map((_,i)=>PK(i))); const t=TM().findIndex((_,i)=>PK(i)===min); txt=`⚡ Alle Teams antworten! ${TM()[t].e} ${TM()[t].n} wählt das Feld.`; upd={event:"alle", aktiv:t}; SND.joker(); }
-    else { txt="🔄 Nochmal drehen!"; }
+    else { txt="🔄 Nochmal drehen!"; upd={aktiv:null}; }
     const e=$("#radErg"); if(e){ e.textContent=txt; e.style.animation="none"; e.offsetHeight; e.style.animation=""; }
     await R(PIN,"st").update(Object.assign({radTxt:txt}, upd));
-    setTimeout(async()=>{ radLauf=false; if(ST().phase!=="rad"){ male(); return; } if(s.typ==="team"||s.typ==="alle") await R(PIN,"st").update({phase:"brett"}); else drehen(); }, 2400); }
+    setTimeout(async()=>{ radLauf=false; if(ST().phase!=="rad"){ male(); return; } await R(PIN,"st").update({phase:"brett"}); }, 2400); }
 
   /* ---------- Joker ---------- */
   function jokerHtml(){ const st=ST(); const t=TM()[st.aktiv]; const max=Math.max(PK(st.aktiv), WERTE[runde()][4]); const vor=[st.feld.wert, st.feld.wert*2, Math.round(max/2/100)*100||100, max].filter((v,i,a)=>v>0&&a.indexOf(v)===i);
@@ -415,13 +417,13 @@ function show(){
     const lk=$("#linkKopie"); if(lk) lk.onclick=()=>{ try{ navigator.clipboard.writeText(LINK()); lk.textContent="✅ Kopiert – im Chat einfügen"; }catch(e){ prompt("Link kopieren:", LINK()); } };
     const sa=$("#start"); if(sa) sa.onclick=()=>{ ac(); if(G.info.opt.modus==="rad") drehen(); else R(PIN,"st").update({phase:"brett", aktiv:0}); };
     const dr=$("#drehen"); if(dr) dr.onclick=drehen;
-    $$("[data-feld]").forEach(b=>b.onclick=()=>{ ac(); if(ST().aktiv==null){ drehen(); return; } const [c,z]=b.dataset.feld.split("|").map(Number); feldWaehlen(c,z); });
+    $$("[data-feld]").forEach(b=>b.onclick=()=>{ ac(); if(ST().aktiv==null){ const d=$("#drehen"); if(d){ d.style.transform="scale(1.15)"; setTimeout(()=>d.style.transform="",400); } return; } const [c,z]=b.dataset.feld.split("|").map(Number); feldWaehlen(c,z); });
     $$("[data-einsatz]").forEach(b=>b.onclick=()=>R(PIN,"st/einsatz").set(Number(b.dataset.einsatz)));
     const jf=$("#jokerFrage"); if(jf) jf.onclick=()=>R(PIN,"st").update({phase:"frage", start:Date.now(), extra:0});
     const au=$("#aufl"); if(au) au.onclick=()=>aufloesen();
     const p15=$("#plus15"); if(p15) p15.onclick=()=>R(PIN,"st/extra").set((ST().extra||0)+15);
     const we=$("#weiter"); if(we) we.onclick=weiterNachFrage;
-    const r2=$("#r2los"); if(r2) r2.onclick=()=>{ R(PIN,"st").update({phase:"brett", runde:2, aktiv:null}).then(()=>{ if(G.info.opt.modus==="rad") drehen(); else R(PIN,"st/aktiv").set(0); }); };
+    const r2=$("#r2los"); if(r2) r2.onclick=()=>{ R(PIN,"st").update({phase:"brett", runde:2, aktiv:G.info.opt.modus==="rad"?null:0}); };
     $$("[data-fe]").forEach(b=>b.onclick=()=>{ const [i,w]=b.dataset.fe.split("|").map(Number); R(PIN,`finale/einsatz/t${i}`).set(w); });
     const ff=$("#fFrage"); if(ff) ff.onclick=()=>{ const E=(G.finale||{}).einsatz||{}; const up={}; TM().forEach((_,i)=>{ if(E["t"+i]==null) up["t"+i]=0; }); R(PIN,"finale/einsatz").update(up); R(PIN,"st").update({phase:"finale_frage", start:Date.now(), extra:0}); };
     const fa=$("#fAufl"); if(fa) fa.onclick=finaleAufl;
