@@ -182,11 +182,7 @@
     <button class="tab" data-t="ex">Übungen</button>
     <button class="tab" data-t="fb">👤 Feedback &amp; Freigaben</button>
     <button class="tab" data-t="tx">✍️ Texte <span id="txZahl" class="tabzahl"></span></button>
-    <a href="live-studio.html" style="color:#ffd166;font-weight:700;padding:10px 16px;text-decoration:none;white-space:nowrap" title="Live-Umfragen und Live-Quiz für den Unterricht starten">📡 Live im Unterricht</a>
-    <a href="unterricht.html?leitung=1" target="_blank" style="color:#ffd166;font-weight:700;padding:10px 16px;text-decoration:none;white-space:nowrap" title="Live-Stunde mit Lehrtafel, Freigaben und Timer – Pläne: Grammatik B2 (online, 5 Sitzungen), Man lernt nie aus · Konjunktiv I">🎓 Live-Stunde</a>
-    <a href="grammatik-jeopardy.html?show=1" target="_blank" style="color:#ffd166;font-weight:700;padding:10px 16px;text-decoration:none;white-space:nowrap" title="Grammatik-Jeopardy: alle antworten mit, Klau-Regel, Satz bauen, Reihenfolge, Lesen">🧩 Grammatik-Jeopardy</a>
-    <a href="jeopardy.html?show=1" target="_blank" style="color:#ffd166;font-weight:700;padding:10px 16px;text-decoration:none;white-space:nowrap" title="BSK-Jeopardy: Quiz-Show mit Glücksrad (Team oder einzeln)">🏆 Jeopardy</a>
-    <a href="teamspiel.html?leitung=1" target="_blank" style="color:#ffd166;font-weight:700;padding:10px 16px;text-decoration:none;white-space:nowrap" title="Team-Spiel: alle spielen allein, Teamstand live">🎮 Team-Spiel</a>
+    <button class="tab" data-t="start" style="color:#ffd166;font-weight:800">🎬 Spiele &amp; Live starten</button>
   </nav>
 </div></header>
 <main class="wrap" id="app"></main>
@@ -273,13 +269,35 @@ setInterval(() => { if (angemeldet && tab === 'live' && !document.querySelector(
 let zTimer = null;
 let syncT = null;
 function syncAlle() { clearTimeout(syncT); syncT = setTimeout(() => { for (const [kid, k] of Object.entries(D.kurse || {})) for (const [pid, p] of Object.entries(k.tn || {})) if (p.code && meinOf(p.code).fb) syncPub(kid, pid, p.code); }, 2500); }
+/* ---------- 🎬 Spiele & Live starten: alles Startbare an einem Ort ---------- */
+const STARTER = [
+  { gruppe: '🎮 Live-Spiele – Show am Bildschirm teilen, Teilnehmende spielen am Handy', items: [
+    { icon: '🧩', titel: 'Grammatik-Jeopardy', neu: true, text: 'Alle antworten mit und können klauen · Satz bauen, Reihenfolge, Lesen · 15 Grammatikthemen', start: 'grammatik-jeopardy.html?show=1', tn: 'grammatik-jeopardy.html' },
+    { icon: '🏆', titel: 'BSK-Jeopardy', text: 'Quiz-Show mit Glücksrad · Arbeitsrecht, Bewerbung, Telefon, Passiv … · Team oder einzeln', start: 'jeopardy.html?show=1', tn: 'jeopardy.html' },
+    { icon: '🎮', titel: 'Team-Spiel', text: 'Alle spielen allein, Teamstand live', start: 'teamspiel.html?leitung=1', tn: 'teamspiel.html' } ] },
+  { gruppe: '🎓 Unterricht', items: [
+    { icon: '🎓', titel: 'Live-Stunde', text: 'Tafel, Freigaben, Timer · Pläne: Grammatik B2, Beruf 120 Min., Textwerkstatt, Konjunktiv I', start: 'unterricht.html?leitung=1', tn: 'unterricht.html' },
+    { icon: '📡', titel: 'Umfragen & Live-Quiz', text: 'Schnelle Umfrage oder Quiz im Unterricht', start: 'live-studio.html', tn: null, gleichesFenster: true },
+    { icon: '✍️', titel: 'Schreibwerkstatt', text: 'Schreibaufgaben – Abgaben landen unter „✍️ Texte“', start: 'schreibwerkstatt.html', tn: 'schreibwerkstatt.html' } ] }
+];
+function starten() {
+  app.innerHTML = `<div class="karte" style="margin-top:14px"><h2 style="margin:0 0 4px">🎬 Spiele &amp; Live starten</h2>
+    <p class="leise klein" style="margin:0">„Starten“ öffnet die Leitung in einem neuen Tab. „TN-Link“ kopiert den Link für die Teilnehmenden – zum Einfügen in den Chat.</p></div>` +
+    STARTER.map(G => `<h3 style="margin:20px 0 8px">${G.gruppe}</h3><div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px">${G.items.map(x => `
+      <div class="karte" style="display:flex;flex-direction:column;gap:8px;padding:16px">
+        <div style="display:flex;gap:10px;align-items:center"><span style="font-size:2rem">${x.icon}</span><b style="font-size:1.1rem">${esc(x.titel)}</b>${x.neu ? '<span class="klein" style="background:#e8f5ec;color:#2e7d4f;font-weight:800;padding:1px 7px;border-radius:6px">NEU</span>' : ''}</div>
+        <div class="leise klein" style="flex:1">${esc(x.text)}</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap"><a class="btn klein" href="${x.start}" ${x.gleichesFenster ? '' : 'target="_blank"'}>▶ Starten</a>${x.tn ? `<button class="btn zweit klein" data-tnlink="${BASE + x.tn}">🔗 TN-Link</button>` : ''}</div>
+      </div>`).join('')}</div>`).join('');
+  app.querySelectorAll('[data-tnlink]').forEach(b => b.onclick = async () => { try { await navigator.clipboard.writeText(b.dataset.tnlink); b.textContent = '✅ kopiert'; } catch (e) { prompt('Link kopieren:', b.dataset.tnlink); } setTimeout(() => b.textContent = '🔗 TN-Link', 2000); });
+}
 function zeichne(quelle) {
   // Formulare nicht beim Tippen überschreiben
   if (quelle && document.activeElement && document.activeElement.closest('#app') && /INPUT|TEXTAREA/.test(document.activeElement.tagName)) {
     clearTimeout(zTimer); zTimer = setTimeout(() => zeichne(), 1500); return;
   }
   if (quelle === 'res' || quelle === 'fb') syncAlle();
-  if (tab === 'live') live(); else if (tab === 'erg') erg(); else if (tab === 'kurse') kurse(); else if (tab === 'fb') feedback(); else if (tab === 'tx') texteTab(); else uebungen();
+  if (tab === 'start') starten(); else if (tab === 'live') live(); else if (tab === 'erg') erg(); else if (tab === 'kurse') kurse(); else if (tab === 'fb') feedback(); else if (tab === 'tx') texteTab(); else uebungen();
   const tz = document.getElementById('txZahl'); if (tz) { const n = offeneAbgaben(); tz.textContent = n || ''; tz.style.display = n ? '' : 'none'; }
 }
 
