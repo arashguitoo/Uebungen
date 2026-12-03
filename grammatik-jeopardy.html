@@ -444,7 +444,7 @@ function handy(){
     const go=async()=>{ const p=$("#pin").value.replace(/\D/g,""); if(p.length!==4) return pinEingabe("Der Code hat 4 Ziffern."); const x=(await R(p,"info").once("value")).val(); if(!x) return pinEingabe("Diese Show gibt es nicht. Schau noch einmal auf den geteilten Bildschirm."); if((x.opt||{}).set!=="grammatik"){ location.href="jeopardy.html?pin="+p; return; }
       PIN=p; history.replaceState(null,"","?pin="+p); me=ladeMe(); verbinde(); };
     $("#weiter").onclick=go; $("#pin").onkeydown=e=>{ if(e.key==="Enter") go(); }; }
-  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if(me&&!(G.sp||{})[me.pid]) me=null; male(); }); }
+  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if(((G.info||{}).opt||{}).set!=="grammatik"){ location.replace("jeopardy.html?pin="+PIN); return; } if(me&&!(G.sp||{})[me.pid]) me=null; male(); }); }
   function male(){ if(!me) return anmelden(); const st=G.st||{}; const T=G.info.teams; const ti=Number((G.sp[me.pid].team||"t0").slice(1)); const t=T[ti]; const pk=((G.punkte||{})["t"+ti])||0;
     let h=`<div class="handy"><div class="kopf" style="background:${t.f}"><span style="font-size:34px">${t.e}</span><div><b style="font-size:20px">${esc(t.n)}</b><div style="font-size:14px;opacity:.9">${G.info.opt.einzeln?"spielt einzeln":esc(G.sp[me.pid].name)}</div></div><span class="pk">${pk}</span></div>`;
     const ph=st.phase;
