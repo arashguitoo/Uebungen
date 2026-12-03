@@ -591,6 +591,19 @@ export const KATALOG = [
     offen: true
   },
   {
+    id: "jeopardy-grammatik",
+    titel: "🧩 Grammatik-Jeopardy (Live-Show)",
+    untertitel: "Alle antworten mit und können klauen · Satz bauen, Reihenfolge, Lesen, Auswahl · 15 Grammatikthemen B1/B2",
+    datei: "grammatik-jeopardy.html",
+    typ: "Spiel",
+    niveau: "B1/B2",
+    themen: ["Grammatik", "Prüfungsvorbereitung"],
+    farbe: "#0B1446",
+    dauer: "30–60 Min.",
+    reihe: "Grammatik-Spiele",
+    offen: true
+  },
+  {
     id: "jeopardy-bsk",
     titel: "🏆 BSK-Jeopardy (Live-Show)",
     untertitel: "Quiz-Show mit Glücksrad, Joker und Klau-Chance – im Team oder jede/r einzeln · Arbeitsrecht, Bewerbung, Telefon & E-Mail, Passiv, Konnektoren, Nominalstil …",

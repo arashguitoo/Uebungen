@@ -1,0 +1,111 @@
+/* GRAMMATIK-JEOPARDY – Fragenkatalog Teil 2 (Format siehe grammatik1.js) */
+window.JEOPARDY_KATEGORIEN = (window.JEOPARDY_KATEGORIEN || []).concat([
+  { id:"praep", name:"Präpositionen & Kasus", icon:"📍", fragen:[
+    { s:1, f:"Ich fahre mit … Bus zur Arbeit.", o:["dem","den","der","des"] },
+    { s:1, f:"Das Geschenk ist für … Mutter.", o:["meine","meiner","meinem","meinen"] },
+    { s:2, f:"Ich hänge das Bild an … Wand. (Wohin?)", o:["die","der","dem","den"] },
+    { s:2, f:"Das Bild hängt an … Wand. (Wo?)", o:["der","die","den","dem"] },
+    { s:2, t:"satz", f:"Bilde einen Satz:", w:["ich","lege","die Unterlagen","auf","den Schreibtisch"], l:"Ich lege die Unterlagen auf den Schreibtisch." },
+    { s:3, f:"Wegen … Streiks fällt der Zug aus.", o:["des","dem","den","der"] },
+    { s:3, f:"Seit … Jahr arbeite ich in dieser Firma.", o:["einem","einen","ein","eines"] },
+    { s:3, t:"lesen", txt:"Unser Büro liegt gegenüber dem Bahnhof, direkt neben einer Apotheke. Wenn Sie mit dem Auto kommen: Parken Sie bitte hinter dem Gebäude, nicht vor dem Eingang.", f:"Wo soll man parken?", o:["hinter dem Gebäude","vor dem Eingang","neben der Apotheke","gegenüber dem Bahnhof"] },
+    { s:4, f:"Trotz … schlechten Wetters sind wir gewandert.", o:["des","dem","das","der"] },
+    { s:4, f:"Während … Besprechung bitte das Handy ausschalten.", o:["der","die","dem","den"] },
+    { s:5, f:"Innerhalb … nächsten zwei Wochen müssen Sie antworten.", o:["der","den","die","dem"] },
+    { s:5, f:"Welcher Satz ist RICHTIG?", o:["Aufgrund der hohen Kosten wurde das Projekt gestoppt.","Aufgrund den hohen Kosten wurde das Projekt gestoppt.","Aufgrund die hohen Kosten wurde das Projekt gestoppt.","Aufgrund dem hohen Kosten wurde das Projekt gestoppt."] } ] },
+
+  { id:"adj", name:"Adjektivendungen", icon:"🎨", fragen:[
+    { s:1, f:"Das ist ein schön… Auto.", o:["-es","-e","-en","-er"] },
+    { s:1, f:"Ich trinke gern kalt… Wasser.", o:["-es","-e","-en","-em"] },
+    { s:2, f:"Der neu… Kollege kommt aus Polen.", o:["-e","-en","-er","-es"] },
+    { s:2, f:"Ich suche eine günstig… Wohnung.", o:["-e","-en","-er","-es"] },
+    { s:2, t:"satz", f:"Bilde einen Satz:", w:["wir","suchen","eine","freundliche","Mitarbeiterin"], l:"Wir suchen eine freundliche Mitarbeiterin." },
+    { s:3, f:"Mit dem neu… Computer geht alles schneller.", o:["-en","-e","-em","-er"] },
+    { s:3, f:"Wir wünschen Ihnen einen schön… Tag!", o:["-en","-e","-er","-es"] },
+    { s:3, t:"lesen", txt:"Wir suchen ab sofort eine erfahrene Pflegefachkraft (m/w/d) in Vollzeit. Wir bieten ein freundliches Team, flexible Arbeitszeiten und eine faire Bezahlung.", f:"Was bietet die Firma NICHT laut Anzeige?", o:["einen Firmenwagen","flexible Arbeitszeiten","ein freundliches Team","eine faire Bezahlung"] },
+    { s:4, f:"Die Arbeit mit klein… Kindern macht mir Spaß.", o:["-en","-e","-er","-em"] },
+    { s:4, f:"Trotz des schlecht… Wetters fahren wir los.", o:["-en","-es","-e","-er"] },
+    { s:5, f:"Wir danken allen engagiert… Mitarbeitenden.", o:["-en","-e","-er","-em"] },
+    { s:5, f:"Welcher Satz ist RICHTIG?", o:["Mit freundlichen Grüßen","Mit freundliche Grüße","Mit freundlichem Grüßen","Mit freundlicher Grüßen"] } ] },
+
+  { id:"verbpraep", name:"Verben mit Präposition", icon:"🧲", fragen:[
+    { s:1, f:"Ich warte … dich.", o:["auf","für","an","mit"] },
+    { s:1, f:"Er denkt oft … seine Familie.", o:["an","über","von","auf"] },
+    { s:2, f:"Ich freue mich … das Wochenende. (Zukunft)", o:["auf","über","an","für"] },
+    { s:2, f:"Ich freue mich … dein Geschenk. (schon da)", o:["über","auf","an","für"] },
+    { s:2, f:"… wartest du? – Auf den Bus.", o:["Worauf","Auf was für","Wofür","Woran"] },
+    { s:3, f:"Ich interessiere mich für Technik. – Ich interessiere mich auch …", o:["dafür","darauf","daran","davon"] },
+    { s:3, t:"satz", f:"Bilde einen Satz:", w:["sie","kümmert","sich","um","die neuen Kollegen"], l:"Sie kümmert sich um die neuen Kollegen." },
+    { s:3, f:"… habt ihr gesprochen? – Über das Projekt.", o:["Worüber","Über wem","Wovon","Woran"] },
+    { s:4, f:"Ich habe mich … erinnert, dass ich noch einkaufen muss.", o:["daran","darauf","dafür","darüber"] },
+    { s:4, t:"lesen", txt:"Liebe Frau Schulz, vielen Dank für Ihre schnelle Antwort. Ich habe mich sehr darüber gefreut. Leider muss ich mich für die Verspätung meiner Unterlagen entschuldigen – ich warte noch auf das Zeugnis meines alten Arbeitgebers.", f:"Worauf wartet die Person?", o:["auf ein Zeugnis","auf eine Antwort von Frau Schulz","auf eine Entschuldigung","auf einen neuen Arbeitgeber"] },
+    { s:5, f:"Es kommt … an, wie man es sagt.", o:["darauf","daran","davon","dafür"] },
+    { s:5, f:"Welcher Satz ist RICHTIG?", o:["Ich bin davon überzeugt, dass wir es schaffen.","Ich bin darauf überzeugt, dass wir es schaffen.","Ich bin dafür überzeugt, dass wir es schaffen.","Ich bin daran überzeugt, dass wir es schaffen."] } ] },
+
+  { id:"nominalg", name:"Nominalisierung", icon:"🏛️", fragen:[
+    { s:1, f:"Nomen zu „lösen“:", o:["die Lösung","das Lösen","der Los","die Lösheit"] },
+    { s:1, f:"Nomen zu „ankommen“:", o:["die Ankunft","das Ankommung","die Ankommung","der Ankomm"] },
+    { s:2, f:"„Wenn es regnet …“ → …", o:["Bei Regen …","Wegen Regen …","Trotz Regen …","Nach Regen …"] },
+    { s:2, f:"„Nachdem er angekommen war …“ → …", o:["Nach seiner Ankunft …","Vor seiner Ankunft …","Bei seiner Ankunft …","Seit seiner Ankunft …"] },
+    { s:2, t:"reihe", f:"Ordne: Vom Verb zum Nominalstil", w:["entscheiden","die Entscheidung","die Entscheidung des Teams","nach der Entscheidung des Teams"] },
+    { s:3, f:"„Weil er krank war …“ → …", o:["Wegen seiner Krankheit …","Trotz seiner Krankheit …","Bei seiner Krankheit …","Ohne seine Krankheit …"] },
+    { s:3, f:"„Obwohl sie viel Erfahrung hat …“ → …", o:["Trotz ihrer großen Erfahrung …","Wegen ihrer großen Erfahrung …","Mit ihrer großen Erfahrung …","Nach ihrer großen Erfahrung …"] },
+    { s:3, t:"lesen", txt:"Nach der Einführung des neuen Systems kam es zunächst zu Problemen. Wegen fehlender Schulungen wussten viele Mitarbeitende nicht, wie es funktioniert. Erst nach einer zweitägigen Fortbildung lief alles reibungslos.", f:"Warum gab es Probleme?", o:["weil es keine Schulungen gab","weil das System kaputt war","weil die Fortbildung zu lang war","weil es zu wenige Mitarbeitende gab"] },
+    { s:4, f:"„Bevor man den Vertrag unterschreibt …“ → …", o:["Vor der Unterzeichnung des Vertrags …","Nach der Unterzeichnung des Vertrags …","Bei Vertrag unterschreiben …","Trotz der Unterschrift …"] },
+    { s:4, f:"„Um Energie zu sparen …“ → …", o:["Zur Einsparung von Energie …","Wegen der Energie …","Trotz Energiesparen …","Bei Energie …"] },
+    { s:5, f:"„Indem man die Abläufe verbessert …“ → …", o:["Durch die Verbesserung der Abläufe …","Trotz der Verbesserung der Abläufe …","Ohne Verbesserung der Abläufe …","Nach der Abläufe verbessern …"] },
+    { s:5, f:"„Während die Halle umgebaut wird …“ → …", o:["Während des Umbaus der Halle …","Nach dem Umbau der Halle …","Wegen dem Umbauen der Halle …","Bei Halle umbauen …"] } ] },
+
+  { id:"indirekt", name:"Indirekte Rede", icon:"🗣️", fragen:[
+    { s:1, f:"Er sagt: „Ich bin müde.“ → Er sagt, er … müde.", o:["sei","ist gewesen","wäre gewesen","bin"] },
+    { s:1, f:"Sie sagt: „Ich habe keine Zeit.“ → Sie sagt, sie … keine Zeit.", o:["habe","hat gehabt","hatte","haben"] },
+    { s:2, f:"Der Chef sagt: „Die Besprechung beginnt um 9.“ → Er sagt, die Besprechung … um 9.", o:["beginne","begann","beginnen","begönne gewesen"] },
+    { s:2, f:"Die Kollegin fragt: „Kommst du mit?“ → Sie fragt, … ich mitkomme.", o:["ob","dass","wenn","was"] },
+    { s:2, t:"satz", f:"Bilde die indirekte Rede:", w:["er","sagt","dass","er","morgen","nicht","kommen","kann"], l:"Er sagt, dass er morgen nicht kommen kann." },
+    { s:3, f:"„Wir haben keine Zeit.“ → Sie sagen, sie … keine Zeit. (Konj. I = Indikativ → Ersatz)", o:["hätten","haben","habe","hatten"] },
+    { s:3, f:"Der Arzt sagt: „Sie müssen sich ausruhen.“ → Er sagt, ich … mich ausruhen.", o:["müsse","muss gewesen","musste","müssen"] },
+    { s:3, t:"lesen", txt:"Laut Pressesprecher sei die Produktion wegen technischer Probleme gestoppt worden. Man arbeite mit Hochdruck an einer Lösung. Die Mitarbeitenden müssten aber nicht um ihre Arbeitsplätze fürchten.", f:"Was hat der Pressesprecher gesagt?", o:["Die Arbeitsplätze sind sicher.","Viele Mitarbeitende werden entlassen.","Die Produktion läuft normal weiter.","Es gibt keine Lösung."] },
+    { s:4, f:"„Ich habe den Bericht geschrieben.“ → Er sagt, er … den Bericht geschrieben.", o:["habe","hatte","hat gehabt","würde"] },
+    { s:4, f:"„Ich werde pünktlich sein.“ → Sie versprach, sie … pünktlich sein.", o:["werde","würde sein","wird","wurde"] },
+    { s:5, f:"„Wo ist der Schlüssel?“ → Er fragt, …", o:["wo der Schlüssel sei.","wo sei der Schlüssel.","ob wo der Schlüssel ist.","dass der Schlüssel wo sei."] },
+    { s:5, f:"„Ruf mich bitte an!“ → Sie bat mich, …", o:["sie anzurufen.","dass ich ruf sie an.","sie anrufen zu.","ob ich sie anrufe."] } ] },
+
+  { id:"infzu", name:"Infinitiv mit zu", icon:"🔧", fragen:[
+    { s:1, f:"Ich habe keine Lust, heute … .", o:["zu kochen","kochen","zu gekocht","kochen zu"] },
+    { s:1, f:"Ich muss heute länger … .", o:["arbeiten","zu arbeiten","gearbeitet","arbeite"] },
+    { s:2, f:"Es ist wichtig, pünktlich … .", o:["zu sein","sein","zu bin","gewesen"] },
+    { s:2, f:"Vergiss nicht, die Tür … !", o:["abzuschließen","zu abschließen","abschließen zu","abschließen"] },
+    { s:2, t:"satz", f:"Bilde einen Satz:", w:["ich","versuche","jeden Tag","zehn neue Wörter","zu lernen"], l:"Ich versuche, jeden Tag zehn neue Wörter zu lernen." },
+    { s:3, f:"Du brauchst morgen nicht … .", o:["zu kommen","kommen","gekommen","zu kommst"] },
+    { s:3, f:"Ich lasse mein Auto … .", o:["reparieren","zu reparieren","repariert","repariere"] },
+    { s:3, t:"satz", f:"Bilde einen Satz:", w:["sie","hat","vergessen","die Rechnung","zu bezahlen"], l:"Sie hat vergessen, die Rechnung zu bezahlen." },
+    { s:4, f:"Er scheint krank … .", o:["zu sein","sein","ist","zu ist"] },
+    { s:4, t:"lesen", txt:"Liebe Eltern, bitte denken Sie daran, Ihrem Kind morgen Gummistiefel mitzugeben. Wir haben vor, in den Wald zu gehen. Es ist nicht nötig, etwas zu essen mitzubringen – wir grillen zusammen.", f:"Was sollen die Kinder morgen mitbringen?", o:["Gummistiefel","etwas zu essen","Grillfleisch","nichts"] },
+    { s:5, f:"Der Antrag ist bis Freitag … . (= muss abgegeben werden)", o:["abzugeben","abgeben","abgegeben","zu abgeben"] },
+    { s:5, f:"Welcher Satz ist RICHTIG?", o:["Ich habe mich entschieden, die Stelle anzunehmen.","Ich habe mich entschieden, die Stelle annehmen.","Ich habe mich entschieden, die Stelle zu annehmen.","Ich habe mich entschieden, zu die Stelle annehmen."] } ] },
+
+  { id:"lesen", name:"Lesen & Verstehen", icon:"📖", fragen:[
+    { s:1, t:"lesen", txt:"Die Praxis Dr. Weber ist vom 22.12. bis 02.01. geschlossen. In dringenden Fällen wenden Sie sich bitte an die Praxis Dr. Klein, Hauptstraße 5.", f:"Wohin geht man am 27.12. bei einem Notfall?", o:["zur Praxis Dr. Klein","zur Praxis Dr. Weber","ins Krankenhaus","man wartet bis zum 3.1."] },
+    { s:1, t:"lesen", txt:"Liebe Nachbarn, am Samstag feiern wir den 40. Geburtstag meines Mannes. Es kann ab 20 Uhr etwas lauter werden. Wir bitten um Verständnis! Familie Öztürk, 2. Stock", f:"Warum schreibt Familie Öztürk?", o:["Es gibt eine Feier, und es wird vielleicht laut.","Sie suchen Hilfe beim Umzug.","Sie beschweren sich über Lärm.","Sie laden alle Nachbarn ein."] },
+    { s:2, t:"lesen", txt:"Ab dem 1. März gilt in unserem Betrieb: Überstunden müssen vorher von der Teamleitung genehmigt werden. Nicht genehmigte Überstunden werden nicht bezahlt.", f:"Was ist neu?", o:["Für Überstunden braucht man vorher eine Erlaubnis.","Es gibt keine Überstunden mehr.","Überstunden werden doppelt bezahlt.","Die Teamleitung macht alle Überstunden."] },
+    { s:2, t:"reihe", f:"Bringe die Teile einer formellen E-Mail in die richtige Reihenfolge:", w:["Betreff: Anfrage zum Deutschkurs","Sehr geehrte Damen und Herren,","ich interessiere mich für Ihren B2-Kurs und habe einige Fragen.","Über eine baldige Antwort würde ich mich freuen.","Mit freundlichen Grüßen"] },
+    { s:2, t:"lesen", txt:"Fahrgäste aufgepasst: Wegen Bauarbeiten fährt die Linie 4 vom 10. bis 14. Juni nur bis zum Rathaus. Ab dort fahren Ersatzbusse zum Hauptbahnhof.", f:"Wie kommt man am 12. Juni vom Rathaus zum Hauptbahnhof?", o:["mit dem Ersatzbus","mit der Linie 4","gar nicht","zu Fuß – es gibt keine Busse"] },
+    { s:3, t:"lesen", txt:"Herr Nowak arbeitet seit fünf Jahren im Lager. Obwohl ihm die Arbeit gefällt, möchte er sich weiterbilden, um später als Teamleiter arbeiten zu können. Sein Chef unterstützt ihn und übernimmt die Hälfte der Kosten.", f:"Was stimmt?", o:["Der Chef zahlt einen Teil der Weiterbildung.","Herr Nowak mag seine Arbeit nicht.","Herr Nowak ist schon Teamleiter.","Herr Nowak zahlt nichts für die Weiterbildung."] },
+    { s:3, t:"reihe", f:"Bringe die Geschichte in die richtige Reihenfolge:", w:["Ali hat eine Stellenanzeige im Internet gefunden.","Er hat seine Bewerbung geschickt.","Eine Woche später wurde er zum Gespräch eingeladen.","Nach dem Gespräch hat er die Zusage bekommen.","Am 1. Mai war sein erster Arbeitstag."] },
+    { s:3, t:"lesen", txt:"Kommentar von Lena (34): „Ich arbeite seit zwei Jahren im Homeoffice. Ich spare viel Zeit, weil ich nicht pendeln muss. Allerdings fehlt mir manchmal der Kontakt zu den Kollegen.“", f:"Was ist für Lena ein Nachteil?", o:["Sie hat weniger Kontakt zu Kollegen.","Sie muss lange pendeln.","Sie verliert viel Zeit.","Sie hat zu viele Besprechungen."] },
+    { s:4, t:"lesen", txt:"Laut einer Studie fühlen sich fast 40 Prozent der Beschäftigten in Deutschland gestresst. Als Hauptgründe nennen sie Zeitdruck und ständige Erreichbarkeit. Experten empfehlen deshalb klare Regeln, zum Beispiel keine dienstlichen E-Mails nach Feierabend.", f:"Was empfehlen die Experten?", o:["nach Feierabend keine dienstlichen E-Mails","mehr Überstunden","immer erreichbar zu sein","die Arbeitszeit zu verlängern"] },
+    { s:4, t:"reihe", f:"Bringe die Argumentation in eine logische Reihenfolge:", w:["Meiner Meinung nach ist Teilzeit eine gute Lösung.","Einerseits hat man mehr Zeit für die Familie.","Andererseits verdient man natürlich weniger.","Alles in allem überwiegen für mich aber die Vorteile."] },
+    { s:5, t:"lesen", txt:"Die Firma bietet ihren Mitarbeitenden ab sofort ein Jobticket an. Wer es nutzt, zahlt monatlich nur 20 Euro; den Rest übernimmt der Arbeitgeber. Voraussetzung ist ein unbefristeter Arbeitsvertrag. Auszubildende erhalten das Ticket kostenlos.", f:"Wer zahlt NICHTS für das Jobticket?", o:["Auszubildende","alle Mitarbeitenden","Mitarbeitende mit befristetem Vertrag","der Arbeitgeber"] },
+    { s:5, t:"lesen", txt:"Zwar hat die Stadt die Zahl der Kitaplätze im letzten Jahr deutlich erhöht, doch der Bedarf wächst schneller als das Angebot. Viele Eltern warten daher weiterhin monatelang auf einen Platz.", f:"Was ist die Hauptaussage?", o:["Trotz mehr Plätzen gibt es immer noch zu wenige.","Es gibt jetzt genug Kitaplätze.","Die Stadt hat Kitaplätze abgebaut.","Eltern brauchen keine Kitaplätze mehr."] } ] }
+]);
+
+window.JEOPARDY_FINALE = [
+  { kat:"Konjunktiv II", f:"Welcher Satz ist RICHTIG?", o:["Hätte ich mehr gelernt, hätte ich die Prüfung bestanden.","Hätte ich mehr gelernt, wäre ich die Prüfung bestanden.","Wäre ich mehr gelernt, hätte ich die Prüfung bestanden.","Hätte ich mehr gelernt, würde ich die Prüfung bestanden."] },
+  { kat:"Relativsätze", f:"Das ist die Kollegin, … Hilfe ich sehr dankbar bin.", o:["für deren","für dessen","für die","für der"] },
+  { kat:"Passiv", f:"Welcher Satz ist RICHTIG?", o:["Die Unterlagen müssen bis morgen eingereicht werden.","Die Unterlagen müssen bis morgen eingereicht worden.","Die Unterlagen müssen bis morgen einreichen werden.","Die Unterlagen werden bis morgen eingereicht müssen."] },
+  { kat:"Nominalisierung", f:"„Nachdem das Projekt abgeschlossen worden war …“ →", o:["Nach Abschluss des Projekts …","Vor Abschluss des Projekts …","Trotz Abschluss des Projekts …","Wegen dem Projekt abschließen …"] },
+  { kat:"Präpositionen", f:"… der vielen Krankmeldungen konnte die Lieferung nicht pünktlich erfolgen.", o:["Aufgrund","Trotz","Statt","Während"] },
+  { kat:"Indirekte Rede", f:"Der Chef sagte: „Ich habe die E-Mail nicht bekommen.“ → Der Chef sagte, er …", o:["habe die E-Mail nicht bekommen.","hat die E-Mail nicht bekommen gehabt.","hatte die E-Mail nicht bekommen haben.","würde die E-Mail nicht bekommen."] },
+  { kat:"Konnektoren", f:"Welcher Satz ist RICHTIG?", o:["Er hat die Stelle nicht bekommen, obwohl er gut qualifiziert war.","Er hat die Stelle nicht bekommen, obwohl war er gut qualifiziert.","Er hat die Stelle nicht bekommen, trotzdem er gut qualifiziert war.","Er hat die Stelle nicht bekommen, obwohl er war gut qualifiziert."] },
+  { kat:"Adjektivendungen", f:"Wir suchen zum nächstmöglichen Termin …", o:["eine engagierte Fachkraft mit langjähriger Erfahrung.","eine engagierten Fachkraft mit langjährige Erfahrung.","eine engagierte Fachkraft mit langjährigen Erfahrung.","ein engagierte Fachkraft mit langjähriger Erfahrung."] }
+];
