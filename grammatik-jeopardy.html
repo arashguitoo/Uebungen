@@ -251,7 +251,12 @@ function show(){
   /* ---------- 2) Verbindung & Darstellung ---------- */
   var bc, stumm; /* bewusst ohne Startwert (wird evtl. schon vorher benutzt) */
   function einTab(){ /* Nur EIN Show-Tab darf steuern – sonst doppelte Drehungen/Auflösungen */ try{ bc&&bc.close(); bc=new BroadcastChannel("jeoshow_"+PIN); bc.onmessage=e=>{ if(e.data==="neu"&&!stumm){ stumm=true; clearTimeout(autoAufl); clearInterval(uhrInt); R(PIN).off(); app.innerHTML=`<div class="handy"><div class="panel mitte"><h2>Diese Show läuft jetzt in einem anderen Tab.</h2><p class="leise">Damit nichts doppelt passiert, ist dieser Tab angehalten.</p><button class="btn" onclick="location.reload()">Hier weitermachen</button></div></div>`; } }; bc.postMessage("neu"); }catch(e){} }
-  function verbinde(){ einTab(); R(PIN).on("value",s=>{ if(stumm) return; const g=normG(s.val()); if(!g){ try{ localStorage.removeItem("gjeo_show_pin"); }catch(e){} PIN=null; return setup(); } const alt=G; G=g; if(!radLauf) male(alt); }); }
+  function verbinde(){ einTab(); R(PIN).on("value",s=>{ if(stumm) return; const g=normG(s.val()); if(!g){ try{ localStorage.removeItem("gjeo_show_pin"); }catch(e){} PIN=null; return setup(); } const alt=G; G=g; if(radLauf) return;
+      const ohne=JSON.stringify(Object.assign({}, g, {stimmen:null, sp:null})); const ph=(g.st||{}).phase;
+      if(alt&&ohne===letztOhne&&(ph==="frage"||ph==="finale_frage")&&JSON.stringify(Object.keys(g.sp||{}))===JSON.stringify(Object.keys(alt.sp||{}))){ /* nur Stimmen neu: keine komplette Neuzeichnung */
+        $$(".teams .team").forEach((el,i)=>{ const x=el.querySelector(".stimmen"); if(x) x.textContent=stimmInfo(i); }); return; }
+      letztOhne=ohne; male(alt); }); }
+  let letztOhne="";
   const ST=()=>G.st||{}, TM=()=>G.info.teams, PK=t=>((G.punkte||{})["t"+t])||0, SP=()=>G.sp||{};
   const runde=()=>ST().runde||1, brett=()=>G.info.brett["r"+runde()]||[];
   const feldKey=(c,z)=>`${runde()}-${c}-${z}`;
@@ -444,7 +449,13 @@ function handy(){
     const go=async()=>{ const p=$("#pin").value.replace(/\D/g,""); if(p.length!==4) return pinEingabe("Der Code hat 4 Ziffern."); const x=(await R(p,"info").once("value")).val(); if(!x) return pinEingabe("Diese Show gibt es nicht. Schau noch einmal auf den geteilten Bildschirm."); if((x.opt||{}).set!=="grammatik"){ location.href="jeopardy.html?pin="+p; return; }
       PIN=p; history.replaceState(null,"","?pin="+p); me=ladeMe(); verbinde(); };
     $("#weiter").onclick=go; $("#pin").onkeydown=e=>{ if(e.key==="Enter") go(); }; }
-  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if(((G.info||{}).opt||{}).set!=="grammatik"){ location.replace("jeopardy.html?pin="+PIN); return; } if(me&&!(G.sp||{})[me.pid]) me=null; male(); }); }
+  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if(((G.info||{}).opt||{}).set!=="grammatik"){ location.replace("jeopardy.html?pin="+PIN); return; } if(me&&!(G.sp||{})[me.pid]) me=null;
+      if(!me){ if(document.getElementById("nm")){ /* Anmeldeformular nicht beim Tippen überschreiben – nur Zahlen aktualisieren */ $$("[data-team]").forEach(b=>{ const z=b.querySelector(".anz"); if(z) z.textContent=teamMitglieder(G.sp,"t"+b.dataset.team).length+" 👤"; }); return; } return male(); }
+      const g=sigH(); if(g===letzteSig) return; letzteSig=g; male(); }); }
+  let letzteSig="";
+  function sigH(){ const st=G.st||{}; const sp=G.sp||{}; const ti=Number(((sp[me.pid]||{}).team||"t0").slice(1)); const key=st.feld&&st.feld.key; const S=G.stimmen||{}; const EZ=G.info.opt.einzeln;
+    const team=teamMitglieder(sp,"t"+ti); const tv=EZ?0:(key?team.filter(p=>(S[key]||{})[p]).length:0);
+    return JSON.stringify([st, sp[me.pid], (G.punkte||{})["t"+ti], st.phase==="ende"?G.punkte:0, (G.info.teams||[]).length, G.info.teams[ti], key&&(S[key]||{})[me.pid], (S.finale||{})[me.pid], ((G.finale||{}).einsatz||{})["t"+ti], tv, EZ?0:team.map(p=>sp[p].name), key&&((G.klau||{})[key]||{})[me.pid]]); }
   function male(){ if(!me) return anmelden(); const st=G.st||{}; const T=G.info.teams; const ti=Number((G.sp[me.pid].team||"t0").slice(1)); const t=T[ti]; const pk=((G.punkte||{})["t"+ti])||0;
     let h=`<div class="handy"><div class="kopf" style="background:${t.f}"><span style="font-size:34px">${t.e}</span><div><b style="font-size:20px">${esc(t.n)}</b><div style="font-size:14px;opacity:.9">${G.info.opt.einzeln?"spielt einzeln":esc(G.sp[me.pid].name)}</div></div><span class="pk">${pk}</span></div>`;
     const ph=st.phase;
@@ -495,7 +506,7 @@ function handy(){
   function anmelden(){ const T=G.info.teams; const sp=G.sp||{};
     app.innerHTML=`<div class="handy"><div class="mitte" style="margin:3vh 0 14px"><div class="logo" style="font-size:44px">JEOPARDY!</div><div class="leise">Show ${esc(PIN)}</div></div>
       <div class="panel"><h2>Dein Vorname</h2><input class="feld" id="nm" maxlength="16" placeholder="z. B. Mina" autocomplete="off" value="${esc((()=>{ try{ return ((JSON.parse(localStorage.getItem("ueb_sitzung")||"null")||{}).name||"").split(" ")[0]; }catch(e){ return ""; } })())}">${G.info.opt.einzeln?`<button class="btn" id="einzelLos" style="width:100%;margin-top:14px;font-size:22px">Mitspielen ▶</button>`:`<h2 style="margin-top:16px">Dein Team</h2>
-      <div class="team-wahl">${T.map((t,i)=>`<button data-team="${i}" style="background:${t.f}"><span style="font-size:34px">${t.e}</span> ${esc(t.n)} <span style="margin-left:auto;font-size:16px;opacity:.85">${teamMitglieder(sp,"t"+i).length} 👤</span></button>`).join("")}</div>`}</div></div>`;
+      <div class="team-wahl">${T.map((t,i)=>`<button data-team="${i}" style="background:${t.f}"><span style="font-size:34px">${t.e}</span> ${esc(t.n)} <span class="anz" style="margin-left:auto;font-size:16px;opacity:.85">${teamMitglieder(sp,"t"+i).length} 👤</span></button>`).join("")}</div>`}</div></div>`;
     const el=$("#einzelLos"); if(el) el.onclick=async()=>{ const n=$("#nm").value.trim(); if(!n){ $("#nm").focus(); $("#nm").style.borderColor="#EF4444"; return; } el.disabled=true;
       const pid="p"+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
       await R(PIN,"info/teams").transaction(cur=>{ const a=L_(cur); const v=EINZEL[a.length%EINZEL.length]; a.push({n:n.slice(0,14), e:v[0], f:v[1], pid}); return a; });
