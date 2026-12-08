@@ -12,6 +12,28 @@ export const ARTEN = {
 };
 
 export const AUFGABEN = [
+  // Übungstest DTB B2 (über antwortbogen.html geschrieben – in der Schreibwerkstatt ausgeblendet)
+  {
+    id: 'dtb-ut1-21', versteckt: true, titel: 'DTB Übungstest 1 · 21 E-Mail an Herrn Stemmler (Beschwerde)', art: 'email-formell', niveau: 'B2', worte: [100, 200], zeit: 15,
+    situation: 'Ihre Teamleiterin Frau Leon leitet die Beschwerde von Herrn Stemmler weiter (Reinigung der Büros, Küchen und Konferenzräume seit drei Wochen mangelhaft). Antworten Sie höflich, nennen Sie den Grund für die aktuellen Probleme und schreiben Sie, wie diese künftig gelöst werden.',
+    punkte: [
+      { t: 'höfliche Anrede / Bezug auf die Beschwerde', kw: 'sehr geehrter herr stemmler|ihre e-?mail|ihre beschwerde|vielen dank' },
+      { t: 'Entschuldigung', kw: 'entschuldig|bedauern|tut uns leid' },
+      { t: 'Grund für die Probleme', kw: 'grund|weil|da |krank|personal|mitarbeiter' },
+      { t: 'Lösung für die Zukunft', kw: 'künftig|zukünftig|in zukunft|ab sofort|ab nächste|werden wir|kontroll' },
+      { t: 'formeller Schluss', kw: 'mit freundlichen grüßen' }
+    ]
+  },
+  {
+    id: 'dtb-ut1-58', versteckt: true, titel: 'DTB Übungstest 1 · 58 Forumsbeitrag (Firmenhandy / Kleiderordnung)', art: 'forum', niveau: 'B2', worte: [150, 250], zeit: 30,
+    situation: 'Forum der Firma. Thema A: „Firmenhandy für alle“ (immer erreichbar, auch abends/am Wochenende, private Nutzung erlaubt) oder Thema B: „Kleiderordnung“ (einheitliche Kleidung, Reinigung privat bezahlen). Meinung begründen, Beispiele nennen, in Abschnitte gliedern.',
+    punkte: [
+      { t: 'eigene Meinung', kw: 'meiner meinung|ich finde|ich bin der (ansicht|meinung)|meines erachtens|aus meiner sicht|ich denke' },
+      { t: 'Begründung / Argumente', kw: 'weil|denn|da |deshalb|vorteil|nachteil|einerseits|andererseits' },
+      { t: 'Beispiel', kw: 'zum beispiel|z\\. ?b\\.|beispielsweise|bei uns|ich selbst' },
+      { t: 'Fazit', kw: 'fazit|zusammenfassend|alles in allem|insgesamt|abschließend' }
+    ]
+  },
   {
     id: 'forum-zeiterfassung', titel: 'Forumsbeitrag: Digitale Zeiterfassung – Fairness oder Kontrolle?', art: 'forum', niveau: 'B2', worte: [130, 180], zeit: 20,
     situation: 'In einem Online-Forum für Berufstätige geht es um das Thema „Digitale Zeiterfassung – mehr Fairness oder mehr Kontrolle?“.\nMarco schreibt: „Bei uns wird jetzt jede Minute erfasst. Ich fühle mich wie unter Beobachtung. Früher ging es doch auch ohne!“\nSchreiben Sie einen Beitrag:\n– Reagieren Sie auf Marco.\n– Sagen Sie Ihre Meinung.\n– Nennen Sie Argumente dafür und dagegen.\n– Geben Sie ein Beispiel oder erzählen Sie von eigenen Erfahrungen.\n– Schreiben Sie ein Fazit.',

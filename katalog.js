@@ -551,6 +551,58 @@ export const KATALOG = [
     offen: true
   },
   {
+    id: "dtb-ut1-lesen",
+    titel: "DTB B2 Übungstest 1 · ① Lesen",
+    untertitel: "Antwortbogen Lesen Teil 1–4 (1–18) · Aufgabenblätter als PDF · sofort ausgewertet",
+    datei: "antwortbogen.html?b=dtb-ut1-lesen",
+    typ: "Test",
+    niveau: "B2",
+    themen: ["Prüfungsvorbereitung", "DTB"],
+    farbe: "#2f7fa3",
+    dauer: "45 Min.",
+    reihe: "Diagnose & Tests",
+    offen: false
+  },
+  {
+    id: "dtb-ut1-lus",
+    titel: "DTB B2 Übungstest 1 · ② Lesen und Schreiben",
+    untertitel: "19–20 + E-Mail (21) · Text geht an die Lehrkraft",
+    datei: "antwortbogen.html?b=dtb-ut1-lus",
+    typ: "Test",
+    niveau: "B2",
+    themen: ["Prüfungsvorbereitung", "DTB"],
+    farbe: "#2f7fa3",
+    dauer: "20 Min.",
+    reihe: "Diagnose & Tests",
+    offen: false
+  },
+  {
+    id: "dtb-ut1-hoeren",
+    titel: "DTB B2 Übungstest 1 · ③ Hören + Hören und Schreiben",
+    untertitel: "22–41 + Telefonnotiz (42–45) · Audio spielt die Lehrkraft",
+    datei: "antwortbogen.html?b=dtb-ut1-hoeren",
+    typ: "Test",
+    niveau: "B2",
+    themen: ["Prüfungsvorbereitung", "DTB"],
+    farbe: "#2f7fa3",
+    dauer: "25 Min.",
+    reihe: "Diagnose & Tests",
+    offen: false
+  },
+  {
+    id: "dtb-ut1-sb",
+    titel: "DTB B2 Übungstest 1 · ④ Sprachbausteine und Schreiben",
+    untertitel: "46–57 + Forumsbeitrag (58) · Text geht an die Lehrkraft",
+    datei: "antwortbogen.html?b=dtb-ut1-sb",
+    typ: "Test",
+    niveau: "B2",
+    themen: ["Prüfungsvorbereitung", "DTB"],
+    farbe: "#2f7fa3",
+    dauer: "35 Min.",
+    reihe: "Diagnose & Tests",
+    offen: false
+  },
+  {
     id: "ab-l16-lesen",
     titel: "Probetest Lesen · Antwortbogen (L16)",
     untertitel: "Antwortbogen Lesen Teil 1–4 (18 Aufgaben, 45 Min.) · Texte im Buch S. 120–127 · sofort ausgewertet",

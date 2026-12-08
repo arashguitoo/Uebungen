@@ -11,6 +11,22 @@ export const FEHLERTYPEN = {
   S: { t: 'Sonstiges', l: 'Andere falsche Wahl', tipp: 'Text und Aufgabe noch einmal gemeinsam lesen.' }
 };
 export const AB_META = {
+  'dtb-ut1-lesen': {
+    bereiche: { t1: { t: 'Teil 1 · Artikel zuordnen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, t2: { t: 'Teil 2 · Einweisungen verstehen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, t3: { t: 'Teil 3 · Fragen und Tipps zuordnen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, t4: { t: 'Teil 4 · Protokoll verstehen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' } },
+    items: { 1: { b: 't1', d: {} }, 2: { b: 't1', d: {} }, 3: { b: 't1', d: {} }, 4: { b: 't1', d: {} }, 5: { b: 't1', d: {} }, 6: { b: 't2', d: {} }, 7: { b: 't2', d: {} }, 8: { b: 't2', d: {} }, 9: { b: 't2', d: {} }, 10: { b: 't3', d: {} }, 11: { b: 't3', d: {} }, 12: { b: 't3', d: {} }, 13: { b: 't3', d: {} }, 14: { b: 't4', d: {} }, 15: { b: 't4', d: {} }, 16: { b: 't4', d: {} }, 17: { b: 't4', d: {} }, 18: { b: 't4', d: {} } }
+  },
+  'dtb-ut1-lus': {
+    bereiche: { lus: { t: 'Beschwerde verstehen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' } },
+    items: { 19: { b: 'lus', d: {} }, 20: { b: 'lus', d: {} } }
+  },
+  'dtb-ut1-hoeren': {
+    bereiche: { h1: { t: 'Hören Teil 1 · Gespräche', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, h2: { t: 'Hören Teil 2 · Argumentationen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, h3: { t: 'Hören Teil 3 · Präsentation/Radio', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, h4: { t: 'Hören Teil 4 · Anliegen und Bitten', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, hs: { t: 'Hören und Schreiben · Grund des Anrufs', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' } },
+    items: { 22: { b: 'h1', d: {} }, 23: { b: 'h1', d: {} }, 24: { b: 'h1', d: {} }, 25: { b: 'h1', d: {} }, 26: { b: 'h1', d: {} }, 27: { b: 'h1', d: {} }, 28: { b: 'h2', d: {} }, 29: { b: 'h2', d: {} }, 30: { b: 'h2', d: {} }, 31: { b: 'h2', d: {} }, 32: { b: 'h3', d: {} }, 33: { b: 'h3', d: {} }, 34: { b: 'h3', d: {} }, 35: { b: 'h3', d: {} }, 36: { b: 'h4', d: {} }, 37: { b: 'h4', d: {} }, 38: { b: 'h4', d: {} }, 39: { b: 'h4', d: {} }, 40: { b: 'h4', d: {} }, 41: { b: 'hs', d: {} } }
+  },
+  'dtb-ut1-sb': {
+    bereiche: { sb1: { t: 'Sprachbausteine Teil 1 · Wortschatz/Grammatik', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' }, sb2: { t: 'Sprachbausteine Teil 2 · Wendungen', tipp: 'Aufgaben dieses Teils gemeinsam besprechen.' } },
+    items: { 46: { b: 'sb1', d: {} }, 47: { b: 'sb1', d: {} }, 48: { b: 'sb1', d: {} }, 49: { b: 'sb1', d: {} }, 50: { b: 'sb1', d: {} }, 51: { b: 'sb1', d: {} }, 52: { b: 'sb2', d: {} }, 53: { b: 'sb2', d: {} }, 54: { b: 'sb2', d: {} }, 55: { b: 'sb2', d: {} }, 56: { b: 'sb2', d: {} }, 57: { b: 'sb2', d: {} } }
+  },
   'ab-l16-lesen': {
     bereiche: {
       zuordnung: { t: 'Teil 1 · Thema erkennen und zuordnen', tipp: 'Schlüsselwörter der Person markieren und mit Überschrift + erstem Satz vergleichen. Drei Artikel passen zu niemandem.' },
