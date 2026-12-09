@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Antwortbogen</title>
-<link rel="stylesheet" href="stil.css?v=20261209a">
+<link rel="stylesheet" href="stil.css?v=20261209b">
 <style>
   :root{--akzent:#2f7fa3;--akzent-hell:#e3f0f6;--tinte:#1f3440}
   body{background:#f4f6f7}
@@ -35,6 +35,14 @@
   .nfeld{display:grid;grid-template-columns:150px 1fr;gap:8px;align-items:center;margin:6px 0}
   @media(max-width:600px){.nfeld{grid-template-columns:1fr}}
   .kopie{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#3a2626;color:#fff;padding:10px 16px;border-radius:10px;z-index:20}
+  .aufgtext .anw{font-style:italic;margin:2px 0 8px}
+  .aufgtext .txt{background:#fff;border-radius:8px;padding:10px 14px;margin:8px 0;line-height:1.5;font-size:1rem}
+  .aufgtext .txt h4{margin:2px 0 6px}.aufgtext .txt p{margin:6px 0}.aufgtext .kopf{color:#456;font-size:.92rem}
+  .aufgtext .luecke{display:inline-block;min-width:54px;border-bottom:2px solid #2f7fa3;text-align:center;font-weight:800;color:#2f7fa3}
+  .aufgtext .wortkasten{display:flex;flex-wrap:wrap;gap:6px 16px;background:#fff;border:2px solid #7fb3c9;border-radius:8px;padding:10px 14px}
+  .zeile .frage{font-weight:600;margin-bottom:6px}
+  .kreise.senk{flex-direction:column;align-items:stretch}
+  .kreise.senk button{height:auto;min-height:44px;border-radius:12px;text-align:left;padding:8px 12px;font-weight:600}
   img.blatt{display:block;width:100%;height:auto;background:#fff;border-radius:8px;margin:6px 0 10px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
   .uhr{position:sticky;top:0;z-index:5;background:#1f4a5e;color:#fff;border-radius:10px;padding:8px 14px;display:flex;justify-content:space-between;align-items:center;margin-top:10px}
 </style>
@@ -43,9 +51,9 @@
 <section class="held"><div class="wrap" style="max-width:760px"><h1 id="titel">📝 Antwortbogen</h1><p id="unter"></p></div></section>
 <main class="wrap" id="app"><p class="leise">Lädt …</p></main>
 <script type="module">
-import { db, esc, mitDemo, zufall } from './db.js?v=20261209a';
-import { starte } from './spieler.js?v=20261209a';
-import { BOEGEN } from './antwortboegen.js?v=20261209a';
+import { db, esc, mitDemo, zufall } from './db.js?v=20261209b';
+import { starte } from './spieler.js?v=20261209b';
+import { BOEGEN } from './antwortboegen.js?v=20261209b';
 const $ = s => document.querySelector(s), app = $('#app');
 const B = BOEGEN[new URLSearchParams(location.search).get('b')] || Object.values(BOEGEN)[0];
 document.title = B.titel; $('#titel').textContent = '📝 ' + B.titel; $('#unter').textContent = B.unter || '';
@@ -64,7 +72,7 @@ if (st.fertig) ergebnis(); else start();
 
 function start() {
   app.innerHTML = `<div class="karte"><h2 style="margin-top:0">So geht es</h2>
-    <ul>${B.pdf ? `<li>Die <b>Aufgaben und Texte</b> stehen direkt auf diesem Bogen – über den Antwortfeldern. (Zum Vergrößern: „📄 Aufgaben“ öffnet sie als PDF.)</li>` : `<li>Lies die Texte in deinem <b>Buch</b> (${esc(B.quelle || '')}).</li>`}${B.hoeren ? '<li>🎧 Deine Lehrkraft spielt die Hörtexte ab. Du hörst sie wie in der Prüfung (meist nur einmal) – lies vorher die Aufgaben.</li>' : ''}${(B.schreiben || []).length ? '<li>✍️ Den Schreibteil schreibst du unten auf diesem Bogen. Er wird mit abgegeben und geht an deine Lehrkraft.</li>' : ''}<li>Markiere hier deine Lösungen – genau wie auf dem Prüfungs-Antwortbogen.</li>
+    <ul>${B.pdf ? `<li>Alle <b>Texte und Aufgaben</b> stehen direkt hier im Test. Tippe deine Lösung an – du kannst bis zur Abgabe ändern.</li>` : `<li>Lies die Texte in deinem <b>Buch</b> (${esc(B.quelle || '')}).</li>`}${B.hoeren ? '<li>🎧 Deine Lehrkraft spielt die Hörtexte ab. Du hörst sie wie in der Prüfung (meist nur einmal) – lies vorher die Aufgaben.</li>' : ''}${(B.schreiben || []).length ? '<li>✍️ Den Schreibteil schreibst du unten auf diesem Bogen. Er wird mit abgegeben und geht an deine Lehrkraft.</li>' : ''}<li>Markiere hier deine Lösungen – genau wie auf dem Prüfungs-Antwortbogen.</li>
     <li>Du hast <b>${B.minuten} Minuten</b>. Du kannst Antworten bis zur Abgabe ändern.</li><li>Am Ende auf <b>Abgeben</b> tippen. Du bekommst sofort dein Ergebnis.</li></ul>
     <div class="zeile" style="grid-template-columns:1fr;background:#fff7e0">Du bist angemeldet als <b>${esc(s.name || 'Gast')}</b>${s.code ? '' : ' – ohne Code. Bitte mit deinem Code anmelden, damit deine Lehrkraft das Ergebnis sieht.'}</div>
     <div style="margin-top:14px"><button class="btn" id="los">${st.t0 ? 'Weitermachen' : 'Starten'}</button> ${B.pdf ? `<a class="btn zweit" href="${B.pdf}" target="_blank" rel="noopener">📄 Aufgaben ansehen</a> ` : ''}<a class="btn zweit" href="${mitDemo('index.html')}">Zurück</a></div></div>`;
@@ -80,7 +88,7 @@ let uhrT = null;
 function bogen() {
   const n = Object.keys(st.a).length;
   app.innerHTML = `<div class="uhr"><b>⏱ <span id="uhr"></span></b>${B.pdf ? `<a href="${B.pdf}" target="_blank" rel="noopener" style="color:#fff;font-weight:700">📄 Aufgaben</a>` : ''}<span>${n} von ${ITEMS.length} markiert</span></div>` +
-    B.teile.map(T => `<div class="teil"><h2>${esc(T.titel)}</h2>${(T.bilder || []).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" loading="lazy">`).join('')}${T.items.map(it => `<div class="zeile"><span class="nr">${it.nr}</span><div class="kreise">${it.opts.map(o => `<button data-nr="${it.nr}" data-o="${esc(o)}" class="${st.a[it.nr] === o ? 'an' : ''}">${esc(o)}${it.labels ? ' ' + esc(it.labels[o]) : ''}</button>`).join('')}</div></div>`).join('')}</div>`).join('') + schreibHtml() +
+    B.teile.map(T => `<div class="teil"><h2>${esc(T.titel)}</h2>${T.html ? `<div class="aufgtext">${T.html}</div>` : ''}${(T.bilder || []).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" loading="lazy">`).join('')}${T.items.map(it => `<div class="zeile ${it.ot ? 'lang' : ''}"><span class="nr">${it.nr}</span><div>${it.f ? `<div class="frage">${esc(it.f)}</div>` : ''}<div class="kreise ${it.ot ? 'senk' : ''}">${it.opts.map(o => `<button data-nr="${it.nr}" data-o="${esc(o)}" class="${st.a[it.nr] === o ? 'an' : ''}">${esc(o)}${it.labels ? ' ' + esc(it.labels[o]) : ''}${it.ot && it.ot[o] ? ' ' + esc(it.ot[o]) : ''}</button>`).join('')}</div></div></div>`).join('')}</div>`).join('') + schreibHtml() +
     `<div class="karte" style="margin-top:14px;text-align:center"><button class="btn" id="ab">✅ Abgeben</button><p class="leise klein" style="margin:8px 0 0">Nach der Abgabe kannst du nichts mehr ändern.</p></div>`;
   bindeSchreiben();
   app.querySelectorAll('[data-nr]').forEach(b => b.onclick = () => { if (st.a[b.dataset.nr] !== b.dataset.o) { st.w = st.w || {}; st.w[b.dataset.nr] = (st.w[b.dataset.nr] || 0) + 1; st.r = st.r || []; if (!st.r.includes(b.dataset.nr)) st.r.push(b.dataset.nr); } st.a[b.dataset.nr] = b.dataset.o; sichere(); L.fortschritt(Object.keys(st.a).length, 0, B.titel); const y = scrollY; bogen(); scrollTo(0, y); });
