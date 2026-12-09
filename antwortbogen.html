@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Antwortbogen</title>
-<link rel="stylesheet" href="stil.css?v=20261209b">
+<link rel="stylesheet" href="stil.css?v=20261209c">
 <style>
   :root{--akzent:#2f7fa3;--akzent-hell:#e3f0f6;--tinte:#1f3440}
   body{background:#f4f6f7}
@@ -43,6 +43,11 @@
   .zeile .frage{font-weight:600;margin-bottom:6px}
   .kreise.senk{flex-direction:column;align-items:stretch}
   .kreise.senk button{height:auto;min-height:44px;border-radius:12px;text-align:left;padding:8px 12px;font-weight:600}
+  h2.abschnitt{margin:28px 0 4px;padding:10px 14px;background:#1f4a5e;color:#fff;border-radius:10px;font-size:1.15rem}
+  .abpanel{position:sticky;top:52px;z-index:6;background:#fff;border:2px solid #2f7fa3;border-radius:10px;padding:12px 14px;margin-top:8px;max-height:70vh;overflow:auto;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+  .abteil{margin:6px 0}.abnr{display:flex;flex-wrap:wrap;gap:4px;margin-top:3px}
+  .abnr a{display:flex;flex-direction:column;align-items:center;min-width:38px;padding:3px 4px;border:1.5px solid #9cc3d5;border-radius:7px;text-decoration:none;color:#1f3440;line-height:1.1}
+  .abnr a small{font-size:.68rem;color:#678}.abnr a.voll{background:#2f7fa3;border-color:#2f7fa3;color:#fff}.abnr a.voll small{color:#d8ecf5}
   img.blatt{display:block;width:100%;height:auto;background:#fff;border-radius:8px;margin:6px 0 10px;box-shadow:0 1px 4px rgba(0,0,0,.15)}
   .uhr{position:sticky;top:0;z-index:5;background:#1f4a5e;color:#fff;border-radius:10px;padding:8px 14px;display:flex;justify-content:space-between;align-items:center;margin-top:10px}
 </style>
@@ -51,9 +56,9 @@
 <section class="held"><div class="wrap" style="max-width:760px"><h1 id="titel">📝 Antwortbogen</h1><p id="unter"></p></div></section>
 <main class="wrap" id="app"><p class="leise">Lädt …</p></main>
 <script type="module">
-import { db, esc, mitDemo, zufall } from './db.js?v=20261209b';
-import { starte } from './spieler.js?v=20261209b';
-import { BOEGEN } from './antwortboegen.js?v=20261209b';
+import { db, esc, mitDemo, zufall } from './db.js?v=20261209c';
+import { starte } from './spieler.js?v=20261209c';
+import { BOEGEN } from './antwortboegen.js?v=20261209c';
 const $ = s => document.querySelector(s), app = $('#app');
 const B = BOEGEN[new URLSearchParams(location.search).get('b')] || Object.values(BOEGEN)[0];
 document.title = B.titel; $('#titel').textContent = '📝 ' + B.titel; $('#unter').textContent = B.unter || '';
@@ -83,16 +88,23 @@ function start() {
     bogen();
   };
 }
+let abOffen = false;
+function abPanel() { return `<div id="abpanel" class="abpanel" ${abOffen ? '' : 'hidden'}><div style="display:flex;justify-content:space-between;align-items:center"><b>📋 Dein Antwortbogen</b><button id="abZu" class="btn zweit klein">schließen</button></div><p class="leise klein" style="margin:4px 0 8px">Deine Antworten werden automatisch eingetragen. Tippe auf eine Nummer, um zur Aufgabe zu springen.</p>` +
+  B.teile.map(T => `<div class="abteil"><div class="klein leise">${esc(T.titel)}</div><div class="abnr">${T.items.map(it => `<a href="#q${it.nr}" class="${st.a[it.nr] ? 'voll' : ''}"><small>${it.nr}</small><b>${st.a[it.nr] ? esc(st.a[it.nr] === 'richtig' ? 'r' : st.a[it.nr] === 'falsch' ? 'f' : st.a[it.nr]) : '–'}</b></a>`).join('')}</div></div>`).join('') +
+  ((B.schreiben || []).length ? `<div class="abteil"><div class="klein leise">Schreiben</div><div class="abnr">${B.schreiben.map(S => `<a href="#s${String(S.nr).replace(/\W/g, '')}" class="${txtVon(S).trim() ? 'voll' : ''}" style="min-width:64px"><small>${esc(String(S.nr))}</small><b>${txtVon(S).trim() ? '✍️' : '–'}</b></a>`).join('')}</div></div>` : '') + `</div>`; }
 function rest() { return Math.max(0, Math.round((st.t0 + B.minuten * 60000 - Date.now()) / 1000)); }
 let uhrT = null;
 function bogen() {
   const n = Object.keys(st.a).length;
-  app.innerHTML = `<div class="uhr"><b>⏱ <span id="uhr"></span></b>${B.pdf ? `<a href="${B.pdf}" target="_blank" rel="noopener" style="color:#fff;font-weight:700">📄 Aufgaben</a>` : ''}<span>${n} von ${ITEMS.length} markiert</span></div>` +
-    B.teile.map(T => `<div class="teil"><h2>${esc(T.titel)}</h2>${T.html ? `<div class="aufgtext">${T.html}</div>` : ''}${(T.bilder || []).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" loading="lazy">`).join('')}${T.items.map(it => `<div class="zeile ${it.ot ? 'lang' : ''}"><span class="nr">${it.nr}</span><div>${it.f ? `<div class="frage">${esc(it.f)}</div>` : ''}<div class="kreise ${it.ot ? 'senk' : ''}">${it.opts.map(o => `<button data-nr="${it.nr}" data-o="${esc(o)}" class="${st.a[it.nr] === o ? 'an' : ''}">${esc(o)}${it.labels ? ' ' + esc(it.labels[o]) : ''}${it.ot && it.ot[o] ? ' ' + esc(it.ot[o]) : ''}</button>`).join('')}</div></div></div>`).join('')}</div>`).join('') + schreibHtml() +
+  app.innerHTML = `<div class="uhr"><b>⏱ <span id="uhr"></span></b>${B.pdf ? `<a href="${B.pdf}" target="_blank" rel="noopener" style="color:#fff;font-weight:700">📄 Aufgaben</a>` : ''}<button id="abKnopf" style="background:#fff;color:#1f4a5e;border:none;border-radius:8px;padding:5px 10px;font-weight:800;cursor:pointer">📋 Antwortbogen ${n}/${ITEMS.length}</button></div>` +
+    abPanel() + B.teile.map(T => `${T.abschnitt ? `<h2 class="abschnitt">${esc(T.abschnitt)}</h2>` : ''}<div class="teil"><h2>${esc(T.titel)}</h2>${T.html ? `<div class="aufgtext">${T.html}</div>` : ''}${(T.bilder || []).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" loading="lazy">`).join('')}${T.items.map(it => `<div class="zeile ${it.ot ? 'lang' : ''}" id="q${it.nr}"><span class="nr">${it.nr}</span><div>${it.f ? `<div class="frage">${esc(it.f)}</div>` : ''}<div class="kreise ${it.ot ? 'senk' : ''}">${it.opts.map(o => `<button data-nr="${it.nr}" data-o="${esc(o)}" class="${st.a[it.nr] === o ? 'an' : ''}">${esc(o)}${it.labels ? ' ' + esc(it.labels[o]) : ''}${it.ot && it.ot[o] ? ' ' + esc(it.ot[o]) : ''}</button>`).join('')}</div></div></div>`).join('')}</div>${B.inline ? schreibHtml(T.schreibNr || []) : ''}`).join('') + (B.inline ? '' : schreibHtml()) +
     `<div class="karte" style="margin-top:14px;text-align:center"><button class="btn" id="ab">✅ Abgeben</button><p class="leise klein" style="margin:8px 0 0">Nach der Abgabe kannst du nichts mehr ändern.</p></div>`;
   bindeSchreiben();
+  const ak = $('#abKnopf'); if (ak) ak.onclick = () => { abOffen = !abOffen; $('#abpanel').hidden = !abOffen; if (abOffen) $('#abpanel').scrollIntoView({ block: 'start' }); };
+  const az = $('#abZu'); if (az) az.onclick = () => { abOffen = false; $('#abpanel').hidden = true; };
+  app.querySelectorAll('.abnr a').forEach(a => a.onclick = ev => { ev.preventDefault(); abOffen = false; $('#abpanel').hidden = true; const z = document.querySelector(a.getAttribute('href')); if (z) { z.scrollIntoView({ block: 'center' }); z.style.outline = '3px solid #ffb703'; setTimeout(() => z.style.outline = '', 1500); } });
   app.querySelectorAll('[data-nr]').forEach(b => b.onclick = () => { if (st.a[b.dataset.nr] !== b.dataset.o) { st.w = st.w || {}; st.w[b.dataset.nr] = (st.w[b.dataset.nr] || 0) + 1; st.r = st.r || []; if (!st.r.includes(b.dataset.nr)) st.r.push(b.dataset.nr); } st.a[b.dataset.nr] = b.dataset.o; sichere(); L.fortschritt(Object.keys(st.a).length, 0, B.titel); const y = scrollY; bogen(); scrollTo(0, y); });
-  $('#ab').onclick = () => { const offen = ITEMS.length - Object.keys(st.a).length; const leerT = (B.schreiben || []).filter(S => !txtVon(S).trim()).length; if (!confirm((offen ? `Noch ${offen} Aufgabe(n) ohne Antwort. ` : '') + (leerT ? `Der Schreibteil ist noch leer. ` : '') + ((offen || leerT) ? 'Trotzdem abgeben?' : 'Jetzt abgeben?'))) return; abgeben(false); };
+  $('#ab').onclick = () => { const offen = ITEMS.length - Object.keys(st.a).length; const leerT = (B.schreiben || []).filter(S => !txtVon(S).trim()).length; if (!confirm((offen ? `Noch ${offen} Aufgabe(n) ohne Antwort. ` : '') + (leerT ? `${leerT} Schreibaufgabe(n) noch leer. ` : '') + ((offen || leerT) ? 'Trotzdem abgeben?' : 'Jetzt abgeben?'))) return; abgeben(false); };
   const male = () => { const r = rest(); const u = $('#uhr'); if (u) u.textContent = r ? `${Math.floor(r / 60)}:${String(r % 60).padStart(2, '0')}` : 'Zeit ist um!'; if (!r && !st.fertig) { clearInterval(uhrT); alert('Die Zeit ist um. Der Bogen wird jetzt abgegeben.'); abgeben(true); } };
   clearInterval(uhrT); uhrT = setInterval(male, 1000); male();
 }
@@ -102,15 +114,15 @@ function txtVon(S) { const x = st.tx[S.nr] || {};
     return `Grund für den Anruf: ${g ? st.a[41] + ') ' + g : '–'}\nName: ${(x.name || '–').trim()}\nFirma: ${(x.firma || '–').trim()}\nTelefon: ${(x.tel || '–').trim()}\n\nWeitere Informationen:\n${inf.map(i => '• ' + i).join('\n') || '–'}\n\nZu erledigen:\n${x.todo ? '• ' + x.todo.trim() : '–'}`; }
   if (!(x.text || '').trim()) return '';
   return (S.themen ? (x.thema ? 'Gewählt: Thema ' + x.thema + '\n\n' : '') : '') + (S.betreff && x.betreff ? 'Betreff: ' + x.betreff + '\n\n' : '') + x.text; }
-function schreibHtml() { return (B.schreibBilder || []).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" style="margin-top:14px">`).join('') + (B.schreiben || []).map(S => { const x = st.tx[S.nr] || {}; const k = S.nr;
-  if (S.typ === 'notiz') return `<div class="schreib"><h2>✍️ ${esc(S.titel)}</h2><div class="auftrag">${esc(S.auftrag)}</div>
+function schreibHtml(nrs) { return (nrs ? [] : (B.schreibBilder || [])).map(u => `<img class="blatt" src="${u}" alt="Aufgabenblatt" style="margin-top:14px">`).join('') + (B.schreiben || []).filter(S => !nrs || nrs.includes(S.nr)).map(S => { const x = st.tx[S.nr] || {}; const k = S.nr;
+  if (S.typ === 'notiz') return `<div class="schreib" id="s${String(S.nr).replace(/\W/g, '')}"><h2>✍️ ${esc(S.titel)}</h2><div class="auftrag">${esc(S.auftrag)}</div>
     <div class="nfeld"><b>42 Name</b><input type="text" data-tx="${k}|name" placeholder="Herr/Frau …" value="${esc(x.name || '')}" autocomplete="off"></div>
     <div class="nfeld"><b>Firma</b><input type="text" data-tx="${k}|firma" value="${esc(x.firma || '')}" autocomplete="off"></div>
     <div class="nfeld"><b>43 Telefon</b><input type="text" data-tx="${k}|tel" value="${esc(x.tel || '')}" autocomplete="off" inputmode="tel"></div>
     <div style="margin-top:10px"><b>44 Weitere Informationen</b></div>${[0, 1, 2, 3].map(i => `<div class="nfeld" style="grid-template-columns:20px 1fr"><span>•</span><input type="text" data-tx="${k}|i${i}" value="${esc(x['i' + i] || '')}" autocomplete="off"></div>`).join('')}
     <div style="margin-top:10px"><b>45 Zu erledigen</b></div><div class="nfeld" style="grid-template-columns:20px 1fr"><span>•</span><input type="text" data-tx="${k}|todo" value="${esc(x.todo || '')}" autocomplete="off"></div></div>`;
   const w = (x.text || '').split(/\s+/).filter(Boolean).length;
-  return `<div class="schreib"><h2>✍️ ${esc(S.titel)}</h2><div class="auftrag">${esc(S.auftrag)}</div>
+  return `<div class="schreib" id="s${String(S.nr).replace(/\W/g, '')}"><h2>✍️ ${esc(S.titel)}</h2><div class="auftrag">${esc(S.auftrag)}</div>
     ${S.themen ? S.themen.map((t, i) => `<label class="th"><input type="radio" name="th${k}" data-thema="${k}" value="${'AB'[i]}" ${x.thema === 'AB'[i] ? 'checked' : ''}> <span>${esc(t)}</span></label>`).join('') : ''}
     ${S.betreff ? `<div class="nfeld"><b>Betreff</b><input type="text" data-tx="${k}|betreff" value="${esc(x.betreff || '')}" autocomplete="off"></div>` : ''}
     <textarea data-tx="${k}|text" spellcheck="false" autocomplete="off" placeholder="Schreibe hier deinen Text …">${esc(x.text || '')}</textarea>
