@@ -241,6 +241,7 @@ export const BOEGEN = {
  "teile": [
   {
    "titel": "Lesen Teil 1",
+   "bilder": ["pruefungen/dtb1/lesen-1.jpg", "pruefungen/dtb1/lesen-2.jpg"],
    "items": [
     {
      "nr": 1,
@@ -316,6 +317,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Lesen Teil 2",
+   "bilder": ["pruefungen/dtb1/lesen-3.jpg", "pruefungen/dtb1/lesen-4.jpg"],
    "items": [
     {
      "nr": 6,
@@ -355,6 +357,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Lesen Teil 3",
+   "bilder": ["pruefungen/dtb1/lesen-5.jpg", "pruefungen/dtb1/lesen-6.jpg"],
    "items": [
     {
      "nr": 10,
@@ -412,6 +415,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Lesen Teil 4",
+   "bilder": ["pruefungen/dtb1/lesen-7.jpg", "pruefungen/dtb1/lesen-8.jpg"],
    "items": [
     {
      "nr": 14,
@@ -472,6 +476,7 @@ export const BOEGEN = {
  "teile": [
   {
    "titel": "Lesen und Schreiben",
+   "bilder": ["pruefungen/dtb1/lesen-schreiben-1.jpg", "pruefungen/dtb1/lesen-schreiben-2.jpg"],
    "items": [
     {
      "nr": 19,
@@ -516,6 +521,7 @@ export const BOEGEN = {
  "teile": [
   {
    "titel": "Hören Teil 1",
+   "bilder": ["pruefungen/dtb1/hoeren-1.jpg"],
    "items": [
     {
      "nr": 22,
@@ -572,6 +578,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Hören Teil 2",
+   "bilder": ["pruefungen/dtb1/hoeren-2.jpg"],
    "items": [
     {
      "nr": 28,
@@ -625,6 +632,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Hören Teil 3",
+   "bilder": ["pruefungen/dtb1/hoeren-3.jpg"],
    "items": [
     {
      "nr": 32,
@@ -666,6 +674,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Hören Teil 4",
+   "bilder": ["pruefungen/dtb1/hoeren-4.jpg"],
    "items": [
     {
      "nr": 36,
@@ -716,6 +725,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Hören und Schreiben · 41 Grund für den Anruf",
+   "bilder": ["pruefungen/dtb1/hoeren-5.jpg"],
    "items": [
     {
      "nr": 41,
@@ -754,6 +764,7 @@ export const BOEGEN = {
  "teile": [
   {
    "titel": "Sprachbausteine Teil 1",
+   "bilder": ["pruefungen/dtb1/sprachbausteine-1.jpg"],
    "items": [
     {
      "nr": 46,
@@ -855,6 +866,7 @@ export const BOEGEN = {
   },
   {
    "titel": "Sprachbausteine Teil 2",
+   "bilder": ["pruefungen/dtb1/sprachbausteine-2.jpg"],
    "items": [
     {
      "nr": 52,
@@ -913,6 +925,7 @@ export const BOEGEN = {
    ]
   }
  ],
+ "schreibBilder": ["pruefungen/dtb1/sprachbausteine-3.jpg"],
  "schreiben": [
   {
    "nr": 58,
