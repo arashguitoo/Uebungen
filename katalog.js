@@ -656,6 +656,58 @@ export const KATALOG = [
     offen: true
   },
   {
+    id: "stunde-linie1wdh",
+    titel: "🔁 Linie 1 Beruf – große Wiederholung (Live, 8 Std.)",
+    untertitel: "4 Sitzungen à 2 Std. · alle Lektionen 1–14 + Haltestellen A–D · Tafel, Übungen, Duell, Breakout-Rollenspiele, Quiz · Finale: Linie-1-Jeopardy",
+    datei: "unterricht.html?solo=linie1wdh",
+    typ: "Live-Stunde",
+    niveau: "B1/B2",
+    themen: ["Wiederholung", "Beruf", "Grammatik"],
+    farbe: "#c0392b",
+    dauer: "8 Std.",
+    reihe: "Live-Unterricht",
+    offen: true
+  },
+  {
+    id: "jeopardy-linie1",
+    titel: "🏆 Linie-1-Jeopardy (Live-Show)",
+    untertitel: "Alle Lektionen von Linie 1 Beruf als Kategorien · alle antworten mit und können klauen · Team oder einzeln",
+    datei: "linie1-jeopardy.html",
+    typ: "Spiel",
+    niveau: "B1/B2",
+    themen: ["Wiederholung", "Beruf"],
+    farbe: "#0B1446",
+    dauer: "30–60 Min.",
+    reihe: "Grammatik-Spiele",
+    offen: true
+  },
+  {
+    id: "stunde-aspektewdh",
+    titel: "🔁 Aspekte Beruf – große Wiederholung (Live, 8 Std.)",
+    untertitel: "4 Sitzungen · Lektionen 1–10 · Tafel, Übungen, Duell, Breakout-Rollenspiele, Quiz · Finale: Aspekte-Jeopardy",
+    datei: "unterricht.html?solo=aspektewdh",
+    typ: "Live-Stunde",
+    niveau: "B1/B2",
+    themen: ["Wiederholung", "Beruf", "Grammatik"],
+    farbe: "#8e44ad",
+    dauer: "8 Std.",
+    reihe: "Live-Unterricht",
+    offen: true
+  },
+  {
+    id: "jeopardy-aspekte",
+    titel: "🏆 Aspekte-Jeopardy (Live-Show)",
+    untertitel: "Alle Lektionen von Aspekte Beruf als Kategorien · alle antworten mit und können klauen · Team oder einzeln",
+    datei: "aspekte-jeopardy.html",
+    typ: "Spiel",
+    niveau: "B1/B2",
+    themen: ["Wiederholung", "Beruf"],
+    farbe: "#0B1446",
+    dauer: "30–60 Min.",
+    reihe: "Grammatik-Spiele",
+    offen: true
+  },
+  {
     id: "stunde-b2gram",
     titel: "Grammatik B2 – große Wiederholung (allein)",
     untertitel: "Die Online-Live-Stunden zum Nachholen: Lehrtafel + Übungen zu Satzbau, Passiv, Konjunktiv, Relativsätzen, Nominalstil …",

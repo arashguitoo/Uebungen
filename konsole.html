@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Konsole – Übungszentrale</title>
 <meta name="robots" content="noindex">
-<link rel="stylesheet" href="stil.css?v=20261209c">
+<link rel="stylesheet" href="stil.css?v=20261216b">
 <style>
   :root{--akzent:#2f3f46;--akzent-hell:#e7edef}
   body{font-size:16px}
@@ -209,14 +209,14 @@ window.__ok = false;
 </script>
 <script type="module">
 window.__ok = true;
-import { db, DEMO, zufall, esc, mitDemo } from './db.js?v=20261209c';
-import { KATALOG, exById } from './katalog.js?v=20261209c';
-import { rubriken, rubrikVon } from './rubriken.js?v=20261209c';
-import { AUFGABEN as SW_AUF, ARTEN as SW_ARTEN, analysiere as SW_analysiere, ltKategorie as SW_ltKat, vorschlag as SW_vorschlag, KAT as SW_KAT, KRITERIEN as SW_KRIT, STUFE as SW_STUFE, wortzahl as SW_wortzahl, korrTyp as SW_korrTyp } from './schreib-daten.js?v=20261209c';
-import { LISTEN, SKALEN, MERKMALE, MERKMAL, skalaVon, wertInfo, prozent } from './feedback-kriterien.js?v=20261209c';
-import { BOEGEN } from './antwortboegen.js?v=20261209c';
-import { FEHLERTYPEN as AB_FT, AB_META, abAnalyse } from './antwortboegen-analyse.js?v=20261209c';
-import { TEST as DTEST, BEREICHE as DBER, analyse as dAnalyse, AUFGABEN as DAUFG } from './diagnose-daten.js?v=20261209c';
+import { db, DEMO, zufall, esc, mitDemo } from './db.js?v=20261216b';
+import { KATALOG, exById } from './katalog.js?v=20261216b';
+import { rubriken, rubrikVon } from './rubriken.js?v=20261216b';
+import { AUFGABEN as SW_AUF, ARTEN as SW_ARTEN, analysiere as SW_analysiere, ltKategorie as SW_ltKat, vorschlag as SW_vorschlag, KAT as SW_KAT, KRITERIEN as SW_KRIT, STUFE as SW_STUFE, wortzahl as SW_wortzahl, korrTyp as SW_korrTyp } from './schreib-daten.js?v=20261216b';
+import { LISTEN, SKALEN, MERKMALE, MERKMAL, skalaVon, wertInfo, prozent } from './feedback-kriterien.js?v=20261216b';
+import { BOEGEN } from './antwortboegen.js?v=20261216b';
+import { FEHLERTYPEN as AB_FT, AB_META, abAnalyse } from './antwortboegen-analyse.js?v=20261216b';
+import { TEST as DTEST, BEREICHE as DBER, analyse as dAnalyse, AUFGABEN as DAUFG } from './diagnose-daten.js?v=20261216b';
 
 if (DEMO) document.getElementById('demo').innerHTML = '<div class="demo-band">DEMO-MODUS – Anmeldung mit beliebigen Daten, alles bleibt in diesem Browser</div>';
 const $ = s => document.querySelector(s), app = $('#app');
@@ -273,9 +273,13 @@ function syncAlle() { clearTimeout(syncT); syncT = setTimeout(() => { for (const
 const STARTER = [
   { gruppe: '🎮 Live-Spiele – Show am Bildschirm teilen, Teilnehmende spielen am Handy', items: [
     { icon: '🧩', titel: 'Grammatik-Jeopardy', neu: true, text: 'Alle antworten mit und können klauen · Satz bauen, Reihenfolge, Lesen · 15 Grammatikthemen', start: 'grammatik-jeopardy.html?show=1', tn: 'grammatik-jeopardy.html' },
+    { icon: '🚌', titel: 'Linie-1-Jeopardy', neu: true, text: 'Wiederholung Linie 1 Beruf · alle Lektionen als Kategorien · alle antworten mit und klauen', start: 'linie1-jeopardy.html?show=1', tn: 'linie1-jeopardy.html' },
+    { icon: '📘', titel: 'Aspekte-Jeopardy', neu: true, text: 'Wiederholung Aspekte Beruf · alle Lektionen als Kategorien', start: 'aspekte-jeopardy.html?show=1', tn: 'aspekte-jeopardy.html' },
     { icon: '🏆', titel: 'BSK-Jeopardy', text: 'Quiz-Show mit Glücksrad · Arbeitsrecht, Bewerbung, Telefon, Passiv … · Team oder einzeln', start: 'jeopardy.html?show=1', tn: 'jeopardy.html' },
     { icon: '🎮', titel: 'Team-Spiel', text: 'Alle spielen allein, Teamstand live', start: 'teamspiel.html?leitung=1', tn: 'teamspiel.html' } ] },
   { gruppe: '🎓 Unterricht', items: [
+    { icon: '🔁', titel: 'Wiederholung Linie 1 (8 Std.)', neu: true, text: '4 Sitzungen à 2 Std. · Tafel, Übungen, Duell, Breakout, Quiz', start: 'unterricht.html?leitung=1&plan=linie1wdh', tn: 'unterricht.html' },
+    { icon: '🔁', titel: 'Wiederholung Aspekte (8 Std.)', neu: true, text: '4 Sitzungen · Lektionen 1–10 · Tafel, Übungen, Duell, Breakout, Quiz', start: 'unterricht.html?leitung=1&plan=aspektewdh', tn: 'unterricht.html' },
     { icon: '🎓', titel: 'Live-Stunde', text: 'Tafel, Freigaben, Timer · Pläne: Grammatik B2, Beruf 120 Min., Textwerkstatt, Konjunktiv I', start: 'unterricht.html?leitung=1', tn: 'unterricht.html' },
     { icon: '📡', titel: 'Umfragen & Live-Quiz', text: 'Schnelle Umfrage oder Quiz im Unterricht', start: 'live-studio.html', tn: null, gleichesFenster: true },
     { icon: '✍️', titel: 'Schreibwerkstatt', text: 'Schreibaufgaben – Abgaben landen unter „✍️ Texte“', start: 'schreibwerkstatt.html', tn: 'schreibwerkstatt.html' } ] }

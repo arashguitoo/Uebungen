@@ -169,7 +169,9 @@ function loesText(q){ if(q.l) return q.l; const t=q.w.join(" "); return t.charAt
 function korrekt(q,a){ if(a==null) return false; a=String(a); if(!istBau(q)) return a==="0";
   const ix=a.split(",").map(Number); if(ix.length!==q.w.length||ix.some(i=>!(i>=0&&i<q.w.length))) return false;
   const txt=norm(ix.map(i=>q.w[i]).join(" ")); return [q.w.join(" "), ...(q.alt||[])].some(x=>norm(x)===txt); }
-const reihe=qid=>mischS([0,1,2,3], "j|"+qid); /* Reihenfolge der Antworten – am Beamer und Handy gleich */
+const JEO_SET="grammatik";
+const JEO_DATEI={"":"jeopardy.html", grammatik:"grammatik-jeopardy.html", linie1:"linie1-jeopardy.html", aspekte:"aspekte-jeopardy.html"};
+const reihe=qid=>{ const n=((frageVon(qid)||{}).o||[]).length||4; return mischS([...Array(n).keys()], "j|"+qid); }; /* Reihenfolge der Antworten – am Beamer und Handy gleich */
 const R=(pin,p)=>db.ref(`ligajeopardy/${pin}${p?"/"+p:""}`);
 const WERTE={1:[100,200,300,400,500], 2:[200,400,600,800,1000]};
 
@@ -206,7 +208,7 @@ function show(){
   /* ---------- 1) Spiel einrichten ---------- */
   function setup(){ let anz=(()=>{ try{ const v=localStorage.getItem("gjeo_anz"); return v==null?3:Number(v); }catch(e){ return 3; } })(); let teams=TEAM_VORLAGEN.map(t=>({...t}));
     let k1=misch(KAT.map(k=>k.id)).slice(0,6), k2=misch(KAT.map(k=>k.id).filter(x=>!k1.includes(x))).slice(0,6);
-    let opt={minus:false, modus:"rad", tempo:1, handy:true, runden:2, set:"grammatik"};
+    let opt={minus:false, modus:"rad", tempo:1, handy:true, runden:2, set:JEO_SET};
     const male=()=>{ app.innerHTML=`<div class="show" style="max-width:1300px;margin:0 auto">
       <div class="mitte" style="margin:10px 0 4px"><div class="logo">GRAMMATIK-JEOPARDY!</div><div class="leise" style="font-size:20px">${esc(window.JEOPARDY_TITEL||"Die Quiz-Show")} · B1/B2 · Satz bauen · Reihenfolge · Lesen · Auswahl</div></div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
@@ -446,10 +448,10 @@ function handy(){
   function pinEingabe(f){ app.innerHTML=`<div class="handy"><div class="mitte" style="margin:5vh 0 20px"><div class="logo" style="font-size:40px">GRAMMATIK-JEOPARDY!</div><div class="leise">Mitspielen</div></div>
     <div class="panel"><h2 class="mitte">Code vom Bildschirm</h2><input class="feld" id="pin" inputmode="numeric" maxlength="4" placeholder="1234" style="font-family:var(--zahl);font-size:44px;text-align:center;letter-spacing:10px" value="${esc(PIN)}">
     ${f?`<p style="color:#FCA5A5;font-weight:800" class="mitte">${esc(f)}</p>`:""}<button class="btn" id="weiter" style="width:100%;margin-top:12px;font-size:22px">Weiter ▶</button></div></div>`;
-    const go=async()=>{ const p=$("#pin").value.replace(/\D/g,""); if(p.length!==4) return pinEingabe("Der Code hat 4 Ziffern."); const x=(await R(p,"info").once("value")).val(); if(!x) return pinEingabe("Diese Show gibt es nicht. Schau noch einmal auf den geteilten Bildschirm."); if((x.opt||{}).set!=="grammatik"){ location.href="jeopardy.html?pin="+p; return; }
+    const go=async()=>{ const p=$("#pin").value.replace(/\D/g,""); if(p.length!==4) return pinEingabe("Der Code hat 4 Ziffern."); const x=(await R(p,"info").once("value")).val(); if(!x) return pinEingabe("Diese Show gibt es nicht. Schau noch einmal auf den geteilten Bildschirm."); if(((x.opt||{}).set||"")!==JEO_SET){ location.href=(JEO_DATEI[(x.opt||{}).set||""]||"jeopardy.html")+"?pin="+p; return; }
       PIN=p; history.replaceState(null,"","?pin="+p); me=ladeMe(); verbinde(); };
     $("#weiter").onclick=go; $("#pin").onkeydown=e=>{ if(e.key==="Enter") go(); }; }
-  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if(((G.info||{}).opt||{}).set!=="grammatik"){ location.replace("jeopardy.html?pin="+PIN); return; } if(me&&!(G.sp||{})[me.pid]) me=null;
+  function verbinde(){ R(PIN).on("value",s=>{ G=normG(s.val()); if(!G) return pinEingabe("Diese Show ist beendet."); if((((G.info||{}).opt||{}).set||"")!==JEO_SET){ location.replace((JEO_DATEI[((G.info||{}).opt||{}).set||""]||"jeopardy.html")+"?pin="+PIN); return; } if(me&&!(G.sp||{})[me.pid]) me=null;
       if(!me){ if(document.getElementById("nm")){ /* Anmeldeformular nicht beim Tippen überschreiben – nur Zahlen aktualisieren */ $$("[data-team]").forEach(b=>{ const z=b.querySelector(".anz"); if(z) z.textContent=teamMitglieder(G.sp,"t"+b.dataset.team).length+" 👤"; }); return; } return male(); }
       const g=sigH(); if(g===letzteSig) return; letzteSig=g; male(); }); }
   let letzteSig="";
