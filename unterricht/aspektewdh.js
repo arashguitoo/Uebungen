@@ -14,7 +14,7 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
    "sitzung": 1,
    "icon": "🧭",
    "titel": "L1 · Neue Wege im Beruf",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Meinung und Argumente",
@@ -27,59 +27,76 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     {
      "titel": "Verben mit Präposition",
      "html": "<ul><li>denken <b>an</b> · sich gewöhnen <b>an</b> · sich wenden <b>an</b> · sich interessieren <b>für</b> · sich bewerben <b>um</b> · sich kümmern <b>um</b> · warten <b>auf</b> · sich informieren <b>über</b></li></ul>"
+    },
+    {
+     "titel": "Telefonieren",
+     "html": "<ul><li><b>Begrüßen:</b> Guten Tag, hier spricht … · Mein Name ist …</li><li><b>Grund nennen:</b> Ich rufe an, weil … · Es geht um Folgendes: …</li><li><b>Fragen:</b> Ich würde gern wissen, … · Könnten Sie mir sagen, ob …?</li><li><b>Nachfragen:</b> Könnten Sie das bitte wiederholen? · Habe ich Sie richtig verstanden, dass …? · Sie meinen also, …</li><li><b>Beenden:</b> Vielen Dank für die Auskunft. · Das hat mir sehr geholfen. · Auf Wiederhören!</li></ul>"
+    },
+    {
+     "titel": "Anerkennung – wichtige Wörter",
+     "html": "<ul><li>einen Antrag <b>stellen</b> · Zeugnisse übersetzen <b>lassen</b> · Unterlagen <b>einreichen</b> · eine Prüfung <b>ablegen / bestehen</b> · einen Beruf <b>ausüben</b></li><li><b>reglementierter Beruf:</b> Man darf nur mit Anerkennung arbeiten (z. B. Ärztin, Lehrer, Pflegefachfrau).</li><li><b>nicht reglementierter Beruf:</b> Man darf auch ohne Anerkennung arbeiten (z. B. Elektroniker, Bürokauffrau) – die Anerkennung hilft aber bei der Jobsuche.</li><li><b>Bescheid:</b> schriftliche Entscheidung · <b>Anpassungslehrgang:</b> Kurs, der fehlende Inhalte ausgleicht</li><li>Perfekt mit lassen: Sie hat ihr Diplom übersetzen <b>lassen</b> (nicht: gelassen).</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "neuewe1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Was bedeuten die Ausdrücke?",
+     "titel": "📖 Lesen: „Jetzt habe ich es schwarz auf weiß“",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "„Jetzt habe ich es schwarz auf weiß“",
+      "absaetze": [
+       "Tarek Mansour steht in einer Werkstatt in Neumünster und prüft eine Schaltanlage. Der 34-Jährige ist Elektroniker – und das schon seit vielen Jahren. In Ägypten hat er eine dreijährige Ausbildung gemacht und danach acht Jahre in einer Firma für Industrieanlagen gearbeitet.",
+       "Als er vor vier Jahren nach Deutschland kam, fand er schnell einen Job als Helfer. „Ich durfte arbeiten, aber nur einfache Aufgaben machen. Das war frustrierend“, erzählt er. Elektroniker ist in Deutschland kein reglementierter Beruf. Man braucht also keine Anerkennung, um in diesem Beruf zu arbeiten. Viele Arbeitgeber wollen aber wissen, ob eine ausländische Ausbildung einer deutschen entspricht.",
+       "Deshalb stellte Mansour mit Hilfe einer Beratungsstelle einen Antrag bei der Handwerkskammer. Er ließ seine Zeugnisse übersetzen und reichte Nachweise über seine Berufserfahrung ein. Nach drei Monaten kam der Bescheid: Seine Ausbildung ist teilweise gleichwertig. Es fehlten vor allem Kenntnisse über deutsche Sicherheitsvorschriften.",
+       "Mansour machte deshalb eine sechsmonatige Anpassungsqualifizierung in seinem Betrieb. Die Kosten für das Verfahren übernahm das Jobcenter. Seit dem Frühjahr ist seine Ausbildung voll anerkannt – und Mansour arbeitet nicht mehr als Helfer, sondern als Fachkraft. „Jetzt habe ich es schwarz auf weiß“, sagt er und lacht. Sein nächstes Ziel: die Meisterprüfung."
+      ]
+     },
      "items": [
       {
-       "f": "etwas in Kauf nehmen → ?",
+       "f": "Warum war Tarek Mansour mit seiner ersten Stelle in Deutschland unzufrieden?",
        "o": [
-        "einen Nachteil akzeptieren",
-        "etwas nach einiger Zeit normal finden",
-        "sich nach dem Zuhause sehnen",
-        "plötzlich alles aufgeben und weggehen"
+        "Er durfte nur einfache Arbeiten machen.",
+        "Er hat zu wenig Geld verdient.",
+        "Die Firma war zu weit weg.",
+        "Er durfte gar nicht arbeiten."
        ]
       },
       {
-       "f": "alles stehen und liegen lassen → ?",
+       "f": "Was bedeutet „kein reglementierter Beruf“ im Text?",
        "o": [
-        "plötzlich alles aufgeben und weggehen",
-        "sich nach dem Zuhause sehnen",
-        "sich weiter regelmäßig melden",
-        "etwas nach einiger Zeit normal finden"
+        "Man darf auch ohne Anerkennung in dem Beruf arbeiten.",
+        "Für den Beruf gibt es keine Ausbildung.",
+        "Der Beruf ist in Deutschland nicht erlaubt.",
+        "Man braucht für den Beruf einen Meistertitel."
        ]
       },
       {
-       "f": "Heimweh haben → ?",
+       "f": "Was hat Mansour für den Antrag gemacht?",
        "o": [
-        "sich nach dem Zuhause sehnen",
-        "plötzlich alles aufgeben und weggehen",
-        "einen Nachteil akzeptieren",
-        "etwas nach einiger Zeit normal finden"
+        "Er hat Übersetzungen und Nachweise eingereicht.",
+        "Er hat eine Prüfung in Ägypten abgelegt.",
+        "Er hat einen Deutschkurs auf Muttersprachniveau besucht.",
+        "Er hat die Kosten selbst bezahlt."
        ]
       },
       {
-       "f": "in Kontakt bleiben → ?",
+       "f": "Was stand im Bescheid?",
        "o": [
-        "sich weiter regelmäßig melden",
-        "etwas nach einiger Zeit normal finden",
-        "sich nach dem Zuhause sehnen",
-        "einen Nachteil akzeptieren"
+        "Seine Ausbildung ist nur zum Teil gleichwertig.",
+        "Seine Ausbildung wird nicht anerkannt.",
+        "Er muss eine neue Ausbildung machen.",
+        "Er darf sofort als Meister arbeiten."
        ]
       },
       {
-       "f": "sich an etwas gewöhnen → ?",
+       "f": "Was hat sich durch die Anerkennung für Mansour verändert?",
        "o": [
-        "etwas nach einiger Zeit normal finden",
-        "sich nach dem Zuhause sehnen",
-        "einen Nachteil akzeptieren",
-        "plötzlich alles aufgeben und weggehen"
+        "Er arbeitet jetzt als Fachkraft.",
+        "Er hat eine eigene Firma gegründet.",
+        "Er hat die Meisterprüfung bestanden.",
+        "Er ist zurück nach Ägypten gegangen."
        ]
       }
      ]
@@ -286,61 +303,54 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     },
     {
      "id": "neuewe5",
-     "typ": "sortieren",
-     "titel": "Wozu benutzt man diese Redemittel? Ordnen Sie zu.",
-     "minuten": 4,
-     "anleitung": "Wozu benutzt man diese Redemittel? Ordnen Sie zu.",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Meinung äußern"
-      },
-      {
-       "k": "1",
-       "t": "Argument nennen"
-      },
-      {
-       "k": "2",
-       "t": "abwägen"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Chat / Forum",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Chat / Forum",
+      "absaetze": [
+       "Lukas_IT: Eine Woche Homeoffice, eine Woche Büro – für mich ist das ideal. Zu Hause kann ich mich viel besser konzentrieren, weil mich niemand unterbricht. Im Büro nutze ich dann die Zeit für Besprechungen und den Austausch mit dem Team.",
+       "Anja_Buchhaltung: Ich sehe das kritisch. Wenn wir uns die Arbeitsplätze teilen, habe ich keinen eigenen Schreibtisch mehr. Wo soll ich meine Unterlagen lassen? Außerdem ist meine Wohnung sehr klein – ich arbeite zu Hause am Küchentisch.",
+       "Ömer_Vertrieb: Für Eltern ist die Regelung ein Gewinn. In der Homeoffice-Woche kann ich die Kinder selbst von der Kita abholen. Allerdings muss man sehr diszipliniert sein, damit Arbeit und Familie nicht durcheinanderkommen."
+      ]
+     },
      "items": [
       {
-       "t": "Ich bin der Meinung, dass …",
-       "k": "0"
+       "f": "Was ist für Lukas der größte Vorteil des Homeoffice?",
+       "o": [
+        "Er kann ungestört arbeiten.",
+        "Er spart Geld.",
+        "Er kann länger schlafen.",
+        "Er muss keine Besprechungen machen."
+       ]
       },
       {
-       "t": "Meiner Ansicht nach …",
-       "k": "0"
+       "f": "Was kritisiert Anja?",
+       "o": [
+        "Sie hätte im Büro keinen festen Arbeitsplatz mehr.",
+        "Sie müsste öfter ins Büro fahren.",
+        "Ihre Kollegen unterbrechen sie ständig.",
+        "Sie bekommt kein Jobticket."
+       ]
       },
       {
-       "t": "Ich persönlich finde, dass …",
-       "k": "0"
+       "f": "Was sagt Ömer über die Regelung?",
+       "o": [
+        "Sie ist gut für Familien, verlangt aber Disziplin.",
+        "Sie ist schlecht für Familien.",
+        "Er möchte nur noch im Büro arbeiten.",
+        "Seine Kinder gehen nicht mehr in die Kita."
+       ]
       },
       {
-       "t": "Ein wichtiges Argument dafür ist, dass …",
-       "k": "1"
-      },
-      {
-       "t": "Gegen einen Umzug spricht, dass …",
-       "k": "1"
-      },
-      {
-       "t": "Ein weiterer Aspekt ist, dass …",
-       "k": "1"
-      },
-      {
-       "t": "Das ist zwar …, aber …",
-       "k": "2"
-      },
-      {
-       "t": "Einerseits …, andererseits …",
-       "k": "2"
-      },
-      {
-       "t": "Es kommt darauf an, ob …",
-       "k": "2"
+       "f": "Wer sieht die Regelung eher negativ?",
+       "o": [
+        "Anja",
+        "Lukas",
+        "Ömer",
+        "alle drei"
+       ]
       }
      ]
     },
@@ -415,72 +425,6 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       }
      ]
-    },
-    {
-     "id": "neuewe7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "ich",
-        "teile",
-        "meinen Eltern",
-        "fast täglich",
-        "alle Neuigkeiten",
-        "mit"
-       ],
-       "a": [
-        "ich teile meinen Eltern fast täglich alle Neuigkeiten mit"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "Meine Freunde",
-        "schicken",
-        "mir",
-        "jede Woche",
-        "viele Fotos",
-        "nach Kiel"
-       ],
-       "a": [
-        "Meine Freunde schicken mir jede Woche viele Fotos nach Kiel"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "ich",
-        "gebe",
-        "sie",
-        "ihm",
-        "morgen",
-        "zurück"
-       ],
-       "a": [
-        "ich gebe sie ihm morgen zurück"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "ich",
-        "habe",
-        "am Anfang",
-        "ständig",
-        "an meine Freunde",
-        "gedacht"
-       ],
-       "a": [
-        "ich habe am Anfang ständig an meine Freunde gedacht"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -489,7 +433,7 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
    "sitzung": 1,
    "icon": "🪜",
    "titel": "L2 · Der Weg zum Job",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Zweiteilige Konnektoren",
@@ -502,68 +446,79 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     {
      "titel": "Der Lebenslauf",
      "html": "<ul><li>Tabellarisch, klar gegliedert, möglichst nicht mehr als zwei Seiten.</li><li>Die <b>aktuelle Station steht oben</b> (umgekehrt chronologisch).</li><li>Datumsangaben mit <b>Monat und Jahr</b> und <b>einheitlich</b>: 03/2021–08/2023.</li><li>Zu Berufserfahrung und Praktika: kurze <b>Beschreibung der Tätigkeiten</b> (Nominalstil: Beratung von Kunden, Erstellung von Rechnungen).</li><li><b>Sprachen</b> mit Niveau (B2, C1), <b>EDV</b> mit Programm und Niveau. Lücken kurz erklären.</li><li>Ein Foto ist in Deutschland <b>keine Pflicht</b>. Keine Tippfehler!</li></ul>"
+    },
+    {
+     "titel": "Das Anschreiben",
+     "html": "<ul><li>Absender – Empfänger – Ort, Datum – <b>Betreff</b> – Anrede – Einleitung – Qualifikationen – Eintrittstermin – Schlusssatz – Grußformel – Unterschrift</li><li><b>Einleitung:</b> Mit großem Interesse habe ich Ihre Anzeige … gelesen. · Sie suchen …</li><li><b>Qualifikationen:</b> In meiner jetzigen Stelle bin ich für … zuständig. · Dank meiner … bin ich in der Lage, …</li><li><b>Eintritt:</b> Ich könnte meine Stelle zum … antreten. · Ich stehe Ihnen ab sofort zur Verfügung.</li><li><b>Schluss:</b> Über eine Einladung zu einem persönlichen Gespräch freue ich mich sehr.</li></ul>"
+    },
+    {
+     "titel": "Termine am Telefon",
+     "html": "<ul><li><b>vereinbaren / ausmachen:</b> Ich hätte gern einen Termin für … · Wann hätten Sie Zeit? · Passt Ihnen Dienstag um 9:30 Uhr?</li><li><b>verschieben / verlegen:</b> Könnten wir den Termin auf Mittwoch verlegen? · Geht es auch einen Tag früher?</li><li><b>absagen:</b> Ich muss den Termin leider absagen, weil …</li><li><b>bestätigen:</b> Gut, dann notiere ich mir: Mittwoch, 10 Uhr.</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "derweg1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Wer macht was? Verbinden Sie Beruf und Tätigkeit.",
+     "titel": "📖 Lesen: Lebenslauf",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Lebenslauf",
+      "absaetze": [
+       "**Olena Bondar**\nHolstenstraße 12 · 24103 Kiel · olena.bondar@mail-beispiel.de",
+       "**Berufserfahrung**\nseit 03/2023 – Bürokraft (Teilzeit), Sanitätshaus Meier, Kiel\n• Terminvergabe und Telefonzentrale\n• Erstellung von Rechnungen mit DATEV",
+       "09/2016–02/2022 – Assistentin der Geschäftsführung, AgroTrans GmbH, Kyjiw\n• Organisation von Geschäftsreisen\n• Korrespondenz auf Ukrainisch, Englisch und Polnisch",
+       "**Ausbildung**\n09/2012–06/2016 – Bachelor Betriebswirtschaft, Nationale Universität Kyjiw",
+       "**Weiterbildung**\n10/2022–08/2023 – Berufssprachkurs Deutsch (Abschluss B2), Kiel",
+       "**EDV-Kenntnisse**\nWord, Excel, Outlook: sehr gut · DATEV: Grundkenntnisse",
+       "**Sprachen**\nUkrainisch, Russisch: Muttersprache · Englisch: C1 · Deutsch: B2 · Polnisch: B1"
+      ]
+     },
      "items": [
       {
-       "f": "die Zimmerin → ?",
+       "f": "Wie ist der Lebenslauf aufgebaut?",
        "o": [
-        "baut Dachstühle aus Holz",
-        "überträgt Gespräche mündlich in eine andere Sprache",
-        "gestaltet Räume mit Stoffen und Farben",
-        "untersucht Stoffe im Labor"
+        "Die aktuelle Station steht oben.",
+        "Die älteste Station steht oben.",
+        "Die Stationen sind nach Wichtigkeit sortiert.",
+        "Die Stationen sind alphabetisch sortiert."
        ]
       },
       {
-       "f": "der Physiotherapeut → ?",
+       "f": "Wo arbeitet Frau Bondar zurzeit?",
        "o": [
-        "behandelt Menschen nach Verletzungen",
-        "plant den Transport von Waren",
-        "untersucht Stoffe im Labor",
-        "überträgt Gespräche mündlich in eine andere Sprache"
+        "in einem Sanitätshaus in Kiel",
+        "in einer Firma in Kyjiw",
+        "an einer Universität",
+        "in einer Sprachschule"
        ]
       },
       {
-       "f": "die Speditionskauffrau → ?",
+       "f": "Für welche Stelle passt der Lebenslauf am besten?",
        "o": [
-        "plant den Transport von Waren",
-        "behandelt Menschen nach Verletzungen",
-        "untersucht Stoffe im Labor",
-        "baut Dachstühle aus Holz"
+        "Kauffrau für Büromanagement",
+        "Köchin",
+        "Elektronikerin",
+        "Busfahrerin"
        ]
       },
       {
-       "f": "der Chemiker → ?",
+       "f": "Welche Lücke sollte Frau Bondar im Gespräch erklären können?",
        "o": [
-        "untersucht Stoffe im Labor",
-        "gestaltet Räume mit Stoffen und Farben",
-        "plant den Transport von Waren",
-        "überträgt Gespräche mündlich in eine andere Sprache"
+        "03/2022 bis 09/2022",
+        "09/2012 bis 06/2016",
+        "seit 03/2023",
+        "10/2022 bis 08/2023"
        ]
       },
       {
-       "f": "die Dolmetscherin → ?",
+       "f": "Was ist bei den EDV-Kenntnissen gut gemacht?",
        "o": [
-        "überträgt Gespräche mündlich in eine andere Sprache",
-        "untersucht Stoffe im Labor",
-        "gestaltet Räume mit Stoffen und Farben",
-        "plant den Transport von Waren"
-       ]
-      },
-      {
-       "f": "der Raumausstatter → ?",
-       "o": [
-        "gestaltet Räume mit Stoffen und Farben",
-        "untersucht Stoffe im Labor",
-        "plant den Transport von Waren",
-        "baut Dachstühle aus Holz"
+        "Sie gibt an, wie gut sie die Programme kann.",
+        "Sie nennt nur die Namen der Programme.",
+        "Sie lässt die Programme ganz weg.",
+        "Sie schreibt einfach: „Computer: ja“."
        ]
       }
      ]
@@ -761,61 +716,56 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     },
     {
      "id": "derweg5",
-     "typ": "sortieren",
-     "titel": "In welche Rubrik gehört der Eintrag?",
-     "minuten": 4,
-     "anleitung": "In welche Rubrik gehört der Eintrag?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Berufserfahrung"
-      },
-      {
-       "k": "1",
-       "t": "Ausbildung"
-      },
-      {
-       "k": "2",
-       "t": "Weiterbildung"
-      },
-      {
-       "k": "3",
-       "t": "Sprachen"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Ausbildungstag „Zukunft Nord“",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Ausbildungstag „Zukunft Nord“",
+      "absaetze": [
+       "Sie wissen noch nicht, welcher Beruf zu Ihnen passt? Oder möchten Sie sich beruflich neu orientieren? Statt stundenlang im Internet zu suchen, können Sie bei uns mit über 80 Betrieben und Hochschulen direkt ins Gespräch kommen.",
+       "Kommen Sie vorbei, um sich über duale Ausbildungen, Berufsfachschulen und duale Studiengänge zu informieren. Viele Betriebe bringen ihre Auszubildenden mit – so erfahren Sie aus erster Hand, wie der Alltag in der Ausbildung aussieht.",
+       "Neu in Deutschland? An unserem Infostand erfahren Sie, wie Sie Ihren ausländischen Abschluss anerkennen lassen können.",
+       "**14. März, 10–16 Uhr, Stadthalle** · Der Eintritt ist frei.",
+       "Tipp: Bringen Sie Ihren Lebenslauf mit – einige Betriebe führen direkt vor Ort kurze Bewerbungsgespräche!"
+      ]
+     },
      "items": [
       {
-       "t": "Verkäuferin, Modehaus Lind, 04/2020–09/2023",
-       "k": "0"
+       "f": "Was ist der Vorteil des Ausbildungstags?",
+       "o": [
+        "Man kann direkt mit Betrieben und Hochschulen sprechen.",
+        "Man bekommt sofort einen Ausbildungsvertrag.",
+        "Man kann dort eine Prüfung ablegen.",
+        "Man bekommt Geld für die Fahrt."
+       ]
       },
       {
-       "t": "Aushilfe im Café Hafenblick, 2019",
-       "k": "0"
+       "f": "Wer erzählt vom Alltag in der Ausbildung?",
+       "o": [
+        "Auszubildende der Betriebe",
+        "die Veranstalter",
+        "Lehrkräfte der Berufsschule",
+        "die Leute am Infostand"
+       ]
       },
       {
-       "t": "Abitur, 2014",
-       "k": "1"
+       "f": "Was kann man am Infostand erfahren?",
+       "o": [
+        "wie man einen ausländischen Abschluss anerkennen lässt",
+        "wo man günstige Tickets bekommt",
+        "wie man einen Lebenslauf schreibt",
+        "wo es Deutschkurse gibt"
+       ]
       },
       {
-       "t": "Bachelor Informatik, 2015–2019",
-       "k": "1"
-      },
-      {
-       "t": "Excel-Kurs für Fortgeschrittene, Volkshochschule",
-       "k": "2"
-      },
-      {
-       "t": "Seminar „Kundenkommunikation“, 2 Tage",
-       "k": "2"
-      },
-      {
-       "t": "Englisch – C1",
-       "k": "3"
-      },
-      {
-       "t": "Arabisch – Muttersprache",
-       "k": "3"
+       "f": "Warum sollte man einen Lebenslauf mitbringen?",
+       "o": [
+        "Einige Betriebe führen vor Ort Bewerbungsgespräche.",
+        "Man braucht ihn als Eintrittskarte.",
+        "Ohne Lebenslauf darf man nicht hinein.",
+        "Man bekommt dafür ein Geschenk."
+       ]
       }
      ]
     },
@@ -890,63 +840,6 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       }
      ]
-    },
-    {
-     "id": "derweg7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "Anstatt",
-        "nur",
-        "in der Schule",
-        "zu sitzen",
-        "lernt",
-        "man",
-        "im Betrieb",
-        "die Praxis kennen"
-       ],
-       "a": [
-        "Anstatt nur in der Schule zu sitzen lernt man im Betrieb die Praxis kennen"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "ich mache eine duale Ausbildung",
-        "um",
-        "Geld",
-        "zu verdienen",
-        "und",
-        "Praxis",
-        "zu sammeln"
-       ],
-       "a": [
-        "ich mache eine duale Ausbildung um Geld zu verdienen und Praxis zu sammeln"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "statt",
-        "mich",
-        "nur online",
-        "zu bewerben",
-        "bin",
-        "ich",
-        "persönlich",
-        "vorbeigegangen"
-       ],
-       "a": [
-        "statt mich nur online zu bewerben bin ich persönlich vorbeigegangen"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -955,7 +848,7 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
    "sitzung": 1,
    "icon": "🏢",
    "titel": "L3 · Ankommen im Betrieb",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Über Aufgaben sprechen",
@@ -968,68 +861,69 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     {
      "titel": "Vergleichssätze",
      "html": "<ul><li><b>Gleichheit:</b> so / genauso + Grundform + <b>wie</b> – Die Arbeit ist genauso spannend, <b>wie</b> ich gedacht habe.</li><li><b>Ungleichheit:</b> Komparativ + <b>als</b> – Er verdient mehr, <b>als</b> er vorher verdient hat.</li><li>Nach <b>anders</b>, <b>etwas anderes</b>, <b>nichts anderes</b> steht <b>als</b>.</li><li>Im Vergleichssatz steht das Verb <b>am Ende</b>.</li><li><b>je</b> + Komparativ (Nebensatz, Verb am Ende), <b>desto/umso</b> + Komparativ + Verb (Hauptsatz): Je besser Sie das Team kennen, desto wohler fühlen Sie sich.</li></ul>"
+    },
+    {
+     "titel": "Verstehen signalisieren und nachfragen",
+     "html": "<ul><li><b>Verstehen:</b> Ah ja, das ist klar. · Ach so, ich verstehe. · Ja, das kenne ich auch so.</li><li><b>Nichtverstehen:</b> Entschuldigung, das habe ich nicht ganz verstanden. · Mir ist nicht ganz klar, … · Unklar ist mir noch Folgendes: …</li><li><b>Nachfragen:</b> Habe ich richtig verstanden, dass …? · Könnten Sie das noch einmal wiederholen? · Könnten Sie mir noch mal erklären, …?</li></ul>"
+    },
+    {
+     "titel": "Small Talk",
+     "html": "<ul><li><b>Gute Themen:</b> Wetter, Wochenende, Hobbys, Urlaub, Essen, Weg zur Arbeit</li><li><b>Eher vermeiden:</b> Gehalt, Politik, Religion, Krankheiten, Klatsch über Kollegen</li><li><b>Beginnen:</b> Ganz schön kalt heute, oder? · Wie war Ihr Wochenende? · <b>Reagieren:</b> Das klingt spannend! · Ach, das wusste ich gar nicht.</li><li><b>Thema wechseln:</b> Übrigens … · Ach, da fällt mir ein: … · <b>Beenden:</b> Oh, schon so spät! Ich muss los. · Es war nett, Sie zu treffen.</li><li><b>du oder Sie?</b> Normalerweise bietet die ältere oder ranghöhere Person das „Du“ an.</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "ankomm1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Welche Abteilung macht was?",
+     "titel": "📖 Lesen: Betreff: Ihr erster Arbeitstag am 3. März",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Betreff: Ihr erster Arbeitstag am 3. März",
+      "absaetze": [
+       "Sehr geehrte Frau Okafor,",
+       "wir freuen uns, Sie als neue Mitarbeiterin in unserem Lager begrüßen zu dürfen. Damit Ihr Start reibungslos klappt, möchten wir an Ihrem ersten Tag zunächst einige Formalitäten klären.",
+       "Bitte bringen Sie folgende Unterlagen mit:\n– Ihre Steuer-Identifikationsnummer\n– Ihre Sozialversicherungsnummer\n– eine Mitgliedsbescheinigung Ihrer Krankenkasse\n– Ihre Bankverbindung (IBAN)",
+       "Ich erwarte Sie um 7:30 Uhr am Empfang im Erdgeschoss. Nach unserem Gespräch zeigt Ihnen Ihr Teamleiter, Herr Brandt, Ihren Arbeitsplatz und gibt Ihnen Ihre Arbeitskleidung.",
+       "Falls Sie vorher noch Fragen haben, erreichen Sie mich unter der Durchwahl -214.",
+       "Mit freundlichen Grüßen\nSabine Kroll\nPersonalabteilung"
+      ]
+     },
      "items": [
       {
-       "f": "das Controlling → ?",
+       "f": "Was passiert am ersten Arbeitstag zuerst?",
        "o": [
-        "plant Budgets und prüft die Wirtschaftlichkeit",
-        "nimmt Waren an und bewahrt sie auf",
-        "trifft die wichtigsten Entscheidungen",
-        "vertritt die Interessen der Beschäftigten"
+        "Frau Okafor klärt Formalitäten mit der Personalabteilung.",
+        "Sie arbeitet sofort im Lager.",
+        "Sie bekommt eine Sicherheitsschulung.",
+        "Sie lernt alle Abteilungen kennen."
        ]
       },
       {
-       "f": "die Logistik → ?",
+       "f": "Wo soll sich Frau Okafor melden?",
        "o": [
-        "organisiert Transporte und Lieferungen",
-        "nimmt Waren an und bewahrt sie auf",
-        "trifft die wichtigsten Entscheidungen",
-        "entwickelt neue Produkte"
+        "am Empfang im Erdgeschoss",
+        "direkt im Lager",
+        "bei Herrn Brandt im Büro",
+        "in der Kantine"
        ]
       },
       {
-       "f": "das Lager → ?",
+       "f": "Wer gibt ihr die Arbeitskleidung?",
        "o": [
-        "nimmt Waren an und bewahrt sie auf",
-        "plant Budgets und prüft die Wirtschaftlichkeit",
-        "entwickelt neue Produkte",
-        "organisiert Transporte und Lieferungen"
+        "ihr Teamleiter",
+        "Frau Kroll",
+        "der Empfang",
+        "die Krankenkasse"
        ]
       },
       {
-       "f": "Forschung und Entwicklung → ?",
+       "f": "Was muss sie NICHT mitbringen?",
        "o": [
-        "entwickelt neue Produkte",
-        "plant Budgets und prüft die Wirtschaftlichkeit",
-        "nimmt Waren an und bewahrt sie auf",
-        "organisiert Transporte und Lieferungen"
-       ]
-      },
-      {
-       "f": "die Geschäftsleitung → ?",
-       "o": [
-        "trifft die wichtigsten Entscheidungen",
-        "entwickelt neue Produkte",
-        "plant Budgets und prüft die Wirtschaftlichkeit",
-        "nimmt Waren an und bewahrt sie auf"
-       ]
-      },
-      {
-       "f": "der Betriebsrat → ?",
-       "o": [
-        "vertritt die Interessen der Beschäftigten",
-        "trifft die wichtigsten Entscheidungen",
-        "organisiert Transporte und Lieferungen",
-        "entwickelt neue Produkte"
+        "ein Führungszeugnis",
+        "ihre IBAN",
+        "ihre Steuer-ID",
+        "ihre Sozialversicherungsnummer"
        ]
       }
      ]
@@ -1226,57 +1120,49 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
     },
     {
      "id": "ankomm5",
-     "typ": "sortieren",
-     "titel": "Was drückt man damit aus?",
-     "minuten": 4,
-     "anleitung": "Was drückt man damit aus?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Verstehen"
-      },
-      {
-       "k": "1",
-       "t": "Nichtverstehen"
-      },
-      {
-       "k": "2",
-       "t": "Nachfragen"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Arbeiten im Großraumbüro",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Arbeiten im Großraumbüro",
+      "absaetze": [
+       "Damit sich alle in unserem Großraumbüro wohlfühlen, gelten einige einfache Regeln. Es gibt keine festen Arbeitsplätze: Buchen Sie Ihren Schreibtisch bitte am Vortag über die App „DeskPlan“. Am Ende des Tages muss der Tisch leer sein – persönliche Dinge bewahren Sie in Ihrem Schließfach auf.",
+       "Telefonate und Videokonferenzen führen Sie bitte nicht am Schreibtisch, sondern in einem der Telefonräume im Flur. Die Räume müssen nicht reserviert werden.",
+       "Das Fenster neben Ihrem Platz dürfen Sie gern öffnen, die Klimaanlage wird jedoch zentral gesteuert. Wenn es Ihnen zu warm oder zu kalt ist, wenden Sie sich bitte an die Haustechnik (Durchwahl -150).",
+       "In der ersten Woche erhalten Sie außerdem einen Termin bei unserer Betriebsärztin. Die Teilnahme ist freiwillig, wird aber empfohlen."
+      ]
+     },
      "items": [
       {
-       "t": "Ah ja, das ist klar.",
-       "k": "0"
+       "f": "Die Mitarbeitenden haben einen eigenen, festen Schreibtisch.",
+       "o": [
+        "falsch",
+        "richtig"
+       ]
       },
       {
-       "t": "Ach so, ich verstehe.",
-       "k": "0"
+       "f": "Was sollen die Mitarbeitenden bei Telefonaten tun?",
+       "o": [
+        "in einen Telefonraum gehen",
+        "den Telefonraum vorher reservieren",
+        "leise am Schreibtisch sprechen"
+       ]
       },
       {
-       "t": "Ja, das kenne ich auch so.",
-       "k": "0"
+       "f": "Wer kümmert sich um die Temperatur?",
+       "o": [
+        "die Haustechnik",
+        "jede Person selbst",
+        "die Betriebsärztin"
+       ]
       },
       {
-       "t": "Entschuldigung, das habe ich nicht ganz verstanden.",
-       "k": "1"
-      },
-      {
-       "t": "Mir ist nicht ganz klar, wie das funktioniert.",
-       "k": "1"
-      },
-      {
-       "t": "Unklar ist mir noch Folgendes: …",
-       "k": "1"
-      },
-      {
-       "t": "Habe ich richtig verstanden, dass …?",
-       "k": "2"
-      },
-      {
-       "t": "Könnten Sie das noch einmal wiederholen?",
-       "k": "2"
+       "f": "Der Termin bei der Betriebsärztin ist Pflicht.",
+       "o": [
+        "falsch",
+        "richtig"
+       ]
       }
      ]
     },
@@ -1351,71 +1237,6 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       }
      ]
-    },
-    {
-     "id": "ankomm7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "je offener Sie sind",
-        "desto schneller",
-        "lernen",
-        "Sie",
-        "die Kollegen kennen"
-       ],
-       "a": [
-        "je offener Sie sind desto schneller lernen Sie die Kollegen kennen"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "Beim Small Talk",
-        "über Politik",
-        "zu sprechen",
-        "sollte",
-        "man",
-        "vermeiden"
-       ],
-       "a": [
-        "Beim Small Talk über Politik zu sprechen sollte man vermeiden"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "dass",
-        "man",
-        "im Gespräch",
-        "positiv",
-        "bleibt",
-        "ist",
-        "wichtig"
-       ],
-       "a": [
-        "dass man im Gespräch positiv bleibt ist wichtig"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "je genauer",
-        "Sie die Regeln kennen",
-        "desto sicherer",
-        "arbeiten",
-        "Sie"
-       ],
-       "a": [
-        "je genauer Sie die Regeln kennen desto sicherer arbeiten Sie"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -1424,7 +1245,7 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
    "sitzung": 1,
    "icon": "🎮",
    "titel": "Spielrunde 1",
-   "minuten": 28,
+   "minuten": 24,
    "tafel": [
     {
      "titel": "🎮 Spielrunde",
@@ -1436,17 +1257,17 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
      "id": "sp1a",
      "typ": "duell",
      "titel": "Duell: Wer ist schneller?",
-     "minuten": 8,
+     "minuten": 6,
      "fragen": 3,
      "anleitung": "Zwei Namen werden gezogen – Mikro an! 3 Fragen, alle anderen raten mit. Nach dem Auflösen lesen die beiden den Satz laut vor.",
      "pool": [
       {
-       "f": "Ich ___ meine Zeugnisse von einer vereidigten Übersetzerin übersetzen.",
+       "f": "Sie haben inzwischen eine andere Stelle angenommen und gehen nicht zum Vorstellungsgespräch. Was sagen Sie am Telefon?",
        "o": [
-        "lasse",
-        "lässt",
-        "habe",
-        "werde gelassen"
+        "Ich muss den Termin leider absagen, weil ich inzwischen eine Zusage bekommen habe.",
+        "Können wir den Termin bitte verschieben?",
+        "Ich komme ein bisschen später.",
+        "Ich hätte gern einen neuen Termin."
        ]
       },
       {
@@ -1459,21 +1280,30 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       },
       {
-       "f": "Die Arbeit ist ___ anstrengend, ___ sie macht mir sehr viel Spaß.",
+       "f": "Wenn wir im Labor nicht sorgfältig und ___ arbeiten, kann es gefährlich werden.",
        "o": [
-        "zwar … aber",
-        "weder … noch",
-        "je … desto",
-        "sowohl … als auch"
+        "gründlich",
+        "grundsätzlich",
+        "begründet",
+        "gründend"
        ]
       },
       {
-       "f": "Weder mein Bruder noch ich ___ bisher einen Ausbildungsplatz gefunden.",
+       "f": "Für die Stelle sind ___ eine abgeschlossene Ausbildung ___ mehrere Jahre Berufserfahrung nötig – ohne beides geht es nicht.",
        "o": [
-        "haben",
-        "hat",
-        "habe",
-        "hast"
+        "sowohl … als auch",
+        "weder … noch",
+        "entweder … oder",
+        "je … desto"
+       ]
+      },
+      {
+       "f": "Die Bescheinigung vom Arzt, dass man krank ist und nicht arbeiten kann, heißt …",
+       "o": [
+        "Arbeitsunfähigkeitsbescheinigung.",
+        "Arbeitsbescheinigung.",
+        "Krankenversicherungskarte.",
+        "Führungszeugnis."
        ]
       },
       {
@@ -1486,39 +1316,48 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       },
       {
-       "f": "„Einen Termin ausmachen“ bedeutet …",
+       "f": "Die Einarbeitung war nicht so ___, wie ich befürchtet hatte.",
        "o": [
-        "einen Termin vereinbaren.",
-        "einen Termin absagen.",
-        "einen Termin vergessen.",
-        "einen Termin beenden."
+        "schwierig",
+        "schwieriger",
+        "am schwierigsten",
+        "schwierigste"
        ]
       },
       {
-       "f": "Um als Lehrerin arbeiten zu dürfen, braucht sie die ___ ihres Abschlusses.",
+       "f": "„Für die Stelle braucht man keinen Führerschein. Man braucht auch keine Berufserfahrung.“ – Welcher Satz ist richtig?",
        "o": [
-        "Anerkennung",
-        "Erkennung",
-        "Bekennung",
-        "Kenntnis"
+        "Für die Stelle braucht man weder einen Führerschein noch Berufserfahrung.",
+        "Für die Stelle braucht man weder keinen Führerschein noch keine Berufserfahrung.",
+        "Für die Stelle braucht man sowohl einen Führerschein als auch Berufserfahrung.",
+        "Für die Stelle braucht man entweder einen Führerschein noch Berufserfahrung."
        ]
       },
       {
-       "f": "Nach drei Monaten bekam er den ___ über die Gleichwertigkeit seiner Ausbildung.",
+       "f": "„Amira geht zur Messe. Sie will mit Betrieben sprechen.“ – Welcher Satz ist richtig?",
        "o": [
-        "Bescheid",
-        "Beschluss",
-        "Bestand",
-        "Befund"
+        "Amira geht zur Messe, um mit Betrieben zu sprechen.",
+        "Amira geht zur Messe, damit sie mit Betrieben sprechen will.",
+        "Amira geht zur Messe, um mit Betrieben sprechen zu wollen.",
+        "Amira geht zur Messe, ohne mit Betrieben zu sprechen."
        ]
       },
       {
-       "f": "Eine Kollegin erklärt Ihnen die Parkregeln. Sie sind nicht sicher, ob Sie alles richtig verstanden haben. Was sagen Sie?",
+       "f": "Ich ___ meine Zeugnisse von einer vereidigten Übersetzerin übersetzen.",
        "o": [
-        "Habe ich richtig verstanden, dass ich den Ausweis ins Auto legen muss?",
-        "Das habe ich mir schon gedacht.",
-        "Ja, das kenne ich auch so.",
-        "Ach so, alles klar."
+        "lasse",
+        "lässt",
+        "habe",
+        "werde gelassen"
+       ]
+      },
+      {
+       "f": "Ich habe vor, mich ___ Sportphysiotherapie zu spezialisieren.",
+       "o": [
+        "auf",
+        "für",
+        "an",
+        "in"
        ]
       },
       {
@@ -1531,39 +1370,21 @@ window.UNTERRICHT_PLAENE["aspektewdh"] = {
        ]
       },
       {
-       "f": "Sie möchten einen Termin verschieben. Was ist höflich?",
+       "f": "___ mehr Bewerbungen ich schrieb, ___ besser wurden meine Anschreiben.",
        "o": [
-        "Wäre es möglich, den Termin auf Donnerstag zu verlegen?",
-        "Ich komme am Mittwoch nicht. Tschüss.",
-        "Der Termin passt mir nicht, machen Sie einen neuen.",
-        "Mittwoch geht nicht, Donnerstag!"
+        "Je … desto",
+        "Sowohl … als auch",
+        "Zwar … aber",
+        "Entweder … oder"
        ]
       },
       {
-       "f": "Was ist der Unterschied zwischen Dolmetscher und Übersetzer?",
+       "f": "Welche Frage hält das Gespräch am besten in Gang?",
        "o": [
-        "Ein Dolmetscher überträgt mündlich, ein Übersetzer schriftlich.",
-        "Ein Dolmetscher überträgt schriftlich, ein Übersetzer mündlich.",
-        "Es gibt keinen Unterschied.",
-        "Ein Dolmetscher arbeitet nur vor Gericht."
-       ]
-      },
-      {
-       "f": "Sie können sich ___ per E-Mail ___ über unser Online-Formular bewerben – wählen Sie einen Weg.",
-       "o": [
-        "entweder … oder",
-        "weder … noch",
-        "je … desto",
-        "zwar … aber"
-       ]
-      },
-      {
-       "f": "Wie heißt die Merkformel für die Reihenfolge der Angaben im Mittelfeld?",
-       "o": [
-        "te – ka – mo – lo",
-        "lo – mo – ka – te",
-        "ka – te – lo – mo",
-        "te – lo – ka – mo"
+        "Was machen Sie am liebsten in Ihrer Freizeit?",
+        "Haben Sie Hobbys?",
+        "Ist das Ihr Kaffee?",
+        "Sind Sie müde?"
        ]
       }
      ]
@@ -1583,8 +1404,53 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
      "typ": "quiz",
      "auto": 20,
      "titel": "Abschluss-Quiz",
-     "minuten": 8,
+     "minuten": 6,
      "items": [
+      {
+       "f": "Zwei Stunden Fahrt pro Tag? Das würde ich für einen guten Job in ___ nehmen.",
+       "o": [
+        "Kauf",
+        "Frage",
+        "Ordnung",
+        "Angriff"
+       ]
+      },
+      {
+       "f": "„Lina hat nicht im Internet recherchiert, sondern eine Berufsberaterin gefragt.“ – Welcher Satz ist richtig?",
+       "o": [
+        "Anstatt im Internet zu recherchieren, hat Lina eine Berufsberaterin gefragt.",
+        "Anstatt im Internet recherchieren, hat Lina eine Berufsberaterin gefragt.",
+        "Um im Internet zu recherchieren, hat Lina eine Berufsberaterin gefragt.",
+        "Anstatt im Internet zu recherchieren, Lina hat eine Berufsberaterin gefragt."
+       ]
+      },
+      {
+       "f": "Sie möchten in einer Diskussion ein Gegenargument einleiten. Was passt?",
+       "o": [
+        "Auf der anderen Seite muss man bedenken, dass …",
+        "Da bin ich ganz Ihrer Meinung.",
+        "Vielen Dank für Ihre Aufmerksamkeit.",
+        "Mit freundlichen Grüßen"
+       ]
+      },
+      {
+       "f": "Zwischen zwei Stellen hat sie ein halbes Jahr nicht gearbeitet. Sie hat eine ___ im Lebenslauf.",
+       "o": [
+        "Lücke",
+        "Leere",
+        "Spalte",
+        "Kante"
+       ]
+      },
+      {
+       "f": "„Jonas ist zur Messe gegangen. Er hatte keinen Lebenslauf dabei.“ – Welcher Satz ist richtig?",
+       "o": [
+        "Jonas ist zur Messe gegangen, ohne einen Lebenslauf dabeizuhaben.",
+        "Jonas ist zur Messe gegangen, um einen Lebenslauf dabeizuhaben.",
+        "Jonas ist zur Messe gegangen, ohne einen Lebenslauf dabeihaben.",
+        "Jonas ist zur Messe gegangen, statt einen Lebenslauf dabeizuhaben."
+       ]
+      },
       {
        "f": "„Die Firma bietet gute Weiterbildungen. Sie zahlt auch ein gutes Gehalt.“ – Welcher Satz ist richtig?",
        "o": [
@@ -1595,102 +1461,57 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
        ]
       },
       {
-       "f": "Sie haben den Namen der Mitarbeiterin nicht verstanden. Was sagen Sie?",
+       "f": "Die Firma ___ die Umzugskosten.",
        "o": [
-        "Entschuldigung, könnten Sie Ihren Namen bitte buchstabieren?",
-        "Wie bitte? Sprechen Sie doch deutlich!",
-        "Ihr Name ist nicht so wichtig.",
-        "Das hat mir sehr geholfen."
+        "übernimmt",
+        "nimmt über",
+        "überzieht",
+        "unternimmt"
        ]
       },
       {
-       "f": "„Ich habe eine Zusage bekommen und fange nächsten Montag an.“ – „Glückwunsch! Dann wünsche ich Ihnen ___ für den neuen Job.“",
+       "f": "„Es hängt vom Kunden ab, ob wir den Auftrag bekommen.“ – Der ob-Satz steht jetzt auf Position 1:",
        "o": [
-        "viel Erfolg",
-        "gute Besserung",
-        "guten Appetit",
-        "herzliches Beileid"
+        "Ob wir den Auftrag bekommen, hängt vom Kunden ab.",
+        "Ob wir den Auftrag bekommen, hängt es vom Kunden ab.",
+        "Ob wir den Auftrag bekommen, es hängt vom Kunden ab.",
+        "Ob bekommen wir den Auftrag, hängt vom Kunden ab."
        ]
       },
       {
-       "f": "„Es ist wichtig, dass man Small Talk übt.“ – Der dass-Satz steht jetzt auf Position 1:",
+       "f": "Sie haben nicht verstanden, wie man die Maschine startet. Was sagen Sie?",
        "o": [
-        "Dass man Small Talk übt, ist wichtig.",
-        "Dass man Small Talk übt, ist es wichtig.",
-        "Dass man Small Talk übt, es ist wichtig.",
-        "Es dass man Small Talk übt, ist wichtig."
+        "Könnten Sie mir das noch mal erklären?",
+        "Das habe ich mir schon gedacht.",
+        "Ach so, klar.",
+        "Ja, mache ich."
        ]
       },
       {
-       "f": "„Für die Stelle braucht man keinen Führerschein. Man braucht auch keine Berufserfahrung.“ – Welcher Satz ist richtig?",
+       "f": "Bitte ___ Sie sich spätestens drei Monate vor dem Ende Ihres Arbeitsvertrags arbeitssuchend.",
        "o": [
-        "Für die Stelle braucht man weder einen Führerschein noch Berufserfahrung.",
-        "Für die Stelle braucht man weder keinen Führerschein noch keine Berufserfahrung.",
-        "Für die Stelle braucht man sowohl einen Führerschein als auch Berufserfahrung.",
-        "Für die Stelle braucht man entweder einen Führerschein noch Berufserfahrung."
+        "melden",
+        "bewerben",
+        "beantragen",
+        "anmelden"
        ]
       },
       {
-       "f": "Ich habe ___ eine Einladung ___ eine Absage bekommen – einfach gar nichts.",
+       "f": "Ihr Arbeitsvertrag läuft Ende Juni ___. Sie sollten sich jetzt arbeitssuchend melden.",
        "o": [
-        "weder … noch",
-        "sowohl … als auch",
-        "entweder … oder",
-        "nicht nur … sondern auch"
+        "aus",
+        "weg",
+        "vor",
+        "durch"
        ]
       },
       {
-       "f": "Er hat eine Zusage bekommen. Das heißt …",
+       "f": "Beruf + Abschluss = ?",
        "o": [
-        "er bekommt die Stelle.",
-        "er bekommt die Stelle nicht.",
-        "er muss noch einmal anrufen.",
-        "er hat einen neuen Termin."
-       ]
-      },
-      {
-       "f": "___ mehr Bewerbungen ich schrieb, ___ besser wurden meine Anschreiben.",
-       "o": [
-        "Je … desto",
-        "Sowohl … als auch",
-        "Zwar … aber",
-        "Entweder … oder"
-       ]
-      },
-      {
-       "f": "Mein Aufgabengebiet ___ die Planung aller Lieferungen.",
-       "o": [
-        "umfasst",
-        "umfassen",
-        "fasst um",
-        "umgefasst"
-       ]
-      },
-      {
-       "f": "Welcher Satz ist richtig?",
-       "o": [
-        "Je mehr ich übe, desto sicherer werde ich.",
-        "Je mehr ich übe, desto ich werde sicherer.",
-        "Je ich mehr übe, desto sicherer werde ich.",
-        "Je mehr übe ich, desto sicherer werde ich."
-       ]
-      },
-      {
-       "f": "Anerkennung + Verfahren = ?",
-       "o": [
-        "das Anerkennungsverfahren",
-        "die Anerkennungsverfahren",
-        "das Anerkennungverfahren",
-        "der Anerkennungsverfahren"
-       ]
-      },
-      {
-       "f": "Welche Notiz zum Gespräch ist am übersichtlichsten?",
-       "o": [
-        "Chipkarte → morgens + abends · Pause 30 Min. (automatisch)",
-        "Ich muss mit einer Chipkarte morgens und abends meine Arbeitszeit erfassen und die Pause wird automatisch abgezogen.",
-        "die Chipkarte, der Morgen, der Abend, die Pause",
-        "Karte??? Pause???"
+        "der Berufsabschluss",
+        "das Berufsabschluss",
+        "der Berufabschluss",
+        "die Berufsabschluss"
        ]
       }
      ]
@@ -1702,7 +1523,7 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
    "sitzung": 2,
    "icon": "🤝",
    "titel": "L4 · Zusammenarbeit im Team",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Relativsätze mit wer",
@@ -1715,68 +1536,77 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
     {
      "titel": "Konfliktgespräche führen",
      "html": "<ul><li><b>Problem ansprechen:</b> Können wir mal kurz unter vier Augen reden? · Mir ist aufgefallen, dass … · Es ist ein paar Mal vorgekommen, dass …</li><li><b>Auswirkungen erklären:</b> Für mich ist das unangenehm, weil … · Das Problem ist, dass …</li><li><b>Verhalten erklären / sich entschuldigen:</b> Das tut mir leid. · Ich wusste nicht, dass … · Ich kann gut nachvollziehen, dass …</li><li><b>Lösungen vorschlagen:</b> Was halten Sie davon, wenn …? · Wie wäre es, wenn …? · Ich würde mir wünschen, dass …</li><li><b>Ich-Botschaften</b> statt Vorwürfe: „Ich bin verunsichert, wenn …“ statt „Du machst immer …“</li></ul>"
+    },
+    {
+     "titel": "Nomen-Verb-Verbindungen",
+     "html": "<ul><li>Das <b>Verb</b> hat nur grammatische Funktion, das <b>Nomen</b> trägt die Bedeutung. Manchmal kommt eine <b>Präposition</b> dazu.</li><li>Gleiche Bedeutung wie das Verb: eine Entscheidung treffen = entscheiden · eine Frage stellen = fragen · Bescheid geben = informieren · eine Rolle spielen …</li><li>Nicht direkt ableitbar: <b>unter Druck stehen</b> = gestresst sein · <b>in Angriff nehmen</b> = beginnen · <b>eine große Rolle spielen</b> = sehr wichtig sein · <b>in Kauf nehmen</b> = akzeptieren</li><li>Weitere: sich Sorgen machen · Verspätung haben · einen Antrag stellen · zur Verfügung stellen · in Frage kommen · Kritik üben · Rücksicht nehmen</li></ul>"
+    },
+    {
+     "titel": "Protokolle",
+     "html": "<ul><li><b>Protokollkopf:</b> Datum, Uhrzeit, Ort, Anwesende, Protokollant/in</li><li><b>TOP-Übersicht:</b> welche Themen besprochen werden</li><li><b>TOPs:</b> Stand der Dinge, Beschlüsse, Aufgaben, Verantwortliche, Fristen</li><li><b>Abkürzungen:</b> TOP · To-do · Prio 1 (= sehr dringend) · asap (so schnell wie möglich) · KW (Kalenderwoche) · GF (Geschäftsführung) · HR (Personalabteilung)</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "zusamm1",
      "typ": "wahl",
-     "titel": "Wortschatz: Nomen-Verb-Verbindungen",
-     "minuten": 3,
-     "anleitung": "Welches Verb passt zum Nomen?",
+     "titel": "📖 Lesen: Schluss mit Zeitfressern: So gelingen Meetings",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Schluss mit Zeitfressern: So gelingen Meetings",
+      "absaetze": [
+       "Viele Beschäftigte verbringen mehrere Stunden pro Woche in Besprechungen – und haben danach oft das Gefühl, nichts erreicht zu haben. Das muss nicht sein.",
+       "**Gut geplant ist halb gewonnen.** Wer zu einer Besprechung einlädt, sollte vorher klären, was am Ende herauskommen soll. Eine Tagesordnung mit Zeitangaben für jeden Punkt hilft, den Überblick zu behalten. Unterlagen werden spätestens zwei Tage vorher verschickt, damit sich alle vorbereiten können. Und: Eingeladen werden nur Personen, die wirklich etwas beitragen können oder eine Entscheidung treffen müssen.",
+       "**Fair diskutieren.** Pünktlich anfangen und pünktlich aufhören – das zeigt Respekt vor der Zeit der anderen. Wer eine andere Meinung hat, darf sie selbstverständlich äußern, solange die Diskussion sachlich bleibt. Am wichtigsten ist aber das Zuhören: Unterbrechungen machen jede Diskussion länger.",
+       "**Online gelten eigene Regeln.** Wer gerade nicht spricht, schaltet das Mikrofon stumm. Ein ruhiger Hintergrund und eine Kamera auf Augenhöhe wirken professionell.",
+       "**Nichts geht verloren.** Ergebnisse werden noch in der Besprechung für alle sichtbar festgehalten. Am Ende wird geklärt, wer bis wann was erledigt. Das Protokoll geht danach an alle Teilnehmenden."
+      ]
+     },
      "items": [
       {
-       "f": "eine Entscheidung → ?",
+       "f": "Was soll die einladende Person vor dem Meeting klären?",
        "o": [
-        "treffen",
-        "stellen",
-        "nehmen",
-        "machen"
+        "welches Ergebnis das Meeting haben soll",
+        "wer das Protokoll schreibt",
+        "welcher Raum frei ist",
+        "wer zu spät kommt"
        ]
       },
       {
-       "f": "sich Sorgen → ?",
+       "f": "Warum werden Unterlagen vorher verschickt?",
        "o": [
-        "machen",
-        "treffen",
-        "stellen",
-        "üben"
+        "damit sich alle vorbereiten können",
+        "damit niemand Fragen stellt",
+        "weil das Gesetz es verlangt",
+        "damit das Meeting ausfallen kann"
        ]
       },
       {
-       "f": "eine Frage → ?",
+       "f": "Wer soll eingeladen werden?",
        "o": [
-        "stellen",
-        "nehmen",
-        "haben",
-        "üben"
+        "nur Personen, die beitragen oder entscheiden",
+        "alle Mitarbeitenden der Firma",
+        "nur die Geschäftsleitung",
+        "möglichst viele Gäste"
        ]
       },
       {
-       "f": "Verspätung → ?",
+       "f": "Was ist laut Text in Diskussionen am wichtigsten?",
        "o": [
-        "haben",
-        "stellen",
-        "treffen",
-        "machen"
+        "zuhören",
+        "laut sprechen",
+        "schnell entscheiden",
+        "viele Fragen stellen"
        ]
       },
       {
-       "f": "Rücksicht → ?",
+       "f": "Was passiert am Ende des Meetings?",
        "o": [
-        "nehmen",
-        "machen",
-        "stellen",
-        "treffen"
-       ]
-      },
-      {
-       "f": "Kritik → ?",
-       "o": [
-        "üben",
-        "stellen",
-        "nehmen",
-        "haben"
+        "Man klärt, wer bis wann was erledigt.",
+        "Alle schreiben ein eigenes Protokoll.",
+        "Man plant das nächste Meeting.",
+        "Die Unterlagen werden verschickt."
        ]
       }
      ]
@@ -1979,45 +1809,52 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
     },
     {
      "id": "zusamm5",
-     "typ": "sortieren",
-     "titel": "Professionell in Videokonferenzen?",
-     "minuten": 4,
-     "anleitung": "Professionell in Videokonferenzen?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "professionell"
-      },
-      {
-       "k": "1",
-       "t": "unprofessionell"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Im Stationszimmer",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Im Stationszimmer",
+      "absaetze": [
+       "**Lena:** Jonas, hast du kurz Zeit? Ich würde gern mal unter vier Augen mit dir über die Übergaben sprechen.\n**Jonas:** Klar, was ist los?\n**Lena:** Mir ist aufgefallen, dass du in letzter Zeit oft erst zehn Minuten nach Schichtbeginn kommst. Dann muss ich die Übergabe allein machen und schaffe meine eigenen Patienten nicht pünktlich.\n**Jonas:** Oh. Das tut mir leid. Ich wusste nicht, dass das für dich so ein Problem ist. Seit die Kita meines Sohnes umgezogen ist, schaffe ich den Bus nicht mehr.\n**Lena:** Das kann ich gut nachvollziehen. Aber für mich ist das trotzdem ziemlich stressig.\n**Jonas:** Verstehe. Wie wäre es, wenn ich mit der Stationsleitung spreche? Vielleicht kann ich später anfangen und dafür länger bleiben.\n**Lena:** Das wäre super. Und bis das geklärt ist: Schreib mir bitte kurz, wenn du dich verspätest.\n**Jonas:** Mache ich. Danke, dass du es direkt angesprochen hast."
+      ]
+     },
      "items": [
       {
-       "t": "Ich schalte das Mikrofon stumm, wenn ich nicht spreche.",
-       "k": "0"
+       "f": "Was ist das Problem?",
+       "o": [
+        "Jonas kommt oft zu spät zur Schicht.",
+        "Lena macht die Übergabe nicht richtig.",
+        "Die Stationsleitung ist unfreundlich.",
+        "Die Patienten beschweren sich."
+       ]
       },
       {
-       "t": "Im Hintergrund läuft der Fernseher.",
-       "k": "1"
+       "f": "Warum kommt Jonas zu spät?",
+       "o": [
+        "Er schafft wegen der Kita den Bus nicht.",
+        "Er verschläft oft.",
+        "Er arbeitet noch in einem anderen Job.",
+        "Er wusste den Schichtbeginn nicht."
+       ]
       },
       {
-       "t": "Die Kamera ist auf Augenhöhe.",
-       "k": "0"
+       "f": "Welche Lösung schlägt Jonas vor?",
+       "o": [
+        "mit der Stationsleitung über andere Arbeitszeiten sprechen",
+        "die Station wechseln",
+        "früher aufstehen",
+        "keine Übergaben mehr machen"
+       ]
       },
       {
-       "t": "Ich esse während der Konferenz mein Mittagessen.",
-       "k": "1"
-      },
-      {
-       "t": "Ich sitze an einem aufgeräumten Platz.",
-       "k": "0"
-      },
-      {
-       "t": "Ich schreibe nebenbei private Nachrichten.",
-       "k": "1"
+       "f": "Wie spricht Lena das Problem an?",
+       "o": [
+        "direkt, aber freundlich",
+        "vor allen Kollegen",
+        "per E-Mail an die Leitung",
+        "gar nicht – sie ignoriert es"
+       ]
       }
      ]
     },
@@ -2092,76 +1929,6 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
        ]
       }
      ]
-    },
-    {
-     "id": "zusamm7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "bitte",
-        "geben Sie",
-        "mir",
-        "rechtzeitig",
-        "Bescheid",
-        "wenn",
-        "die Lieferung",
-        "kommt"
-       ],
-       "a": [
-        "bitte geben Sie mir rechtzeitig Bescheid wenn die Lieferung kommt"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "Ab Juli",
-        "wird",
-        "in zwei Schichten",
-        "gearbeitet"
-       ],
-       "a": [
-        "Ab Juli wird in zwei Schichten gearbeitet"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "dann",
-        "sind",
-        "also alle",
-        "damit einverstanden",
-        "dass",
-        "wir",
-        "einen DJ",
-        "buchen"
-       ],
-       "a": [
-        "dann sind also alle damit einverstanden dass wir einen DJ buchen"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "Wem",
-        "eine Frist",
-        "unklar ist",
-        "der",
-        "fragt",
-        "am besten",
-        "direkt",
-        "nach"
-       ],
-       "a": [
-        "Wem eine Frist unklar ist der fragt am besten direkt nach"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -2170,7 +1937,7 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
    "sitzung": 2,
    "icon": "📊",
    "titel": "L5 · Das Unternehmen präsentieren",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Passiv",
@@ -2183,68 +1950,67 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
     {
      "titel": "Indefinitpronomen",
      "html": "<ul><li><b>Personen:</b> man · jemand · einer/eine · irgendwer → verneint: niemand · keiner</li><li><b>Dinge:</b> etwas · irgendetwas · eins → verneint: nichts · keins</li><li><b>Orte:</b> irgendwo · irgendwohin · irgendwoher → verneint: nirgendwo / nirgends · nirgendwohin · nirgendwoher</li><li><b>Zeiten:</b> irgendwann → verneint: nie · niemals</li><li><b>jemand:</b> Akk. jemanden · Dat. jemandem · <b>niemand:</b> niemanden · niemandem · <b>irgendwer:</b> irgendwen · irgendwem</li><li><b>man</b> gibt es nur im Nominativ; im Akk. / Dat. nimmt man <b>einen / einem</b>.</li></ul>"
+    },
+    {
+     "titel": "Am Messestand",
+     "html": "<ul><li><b>Kunden ansprechen:</b> Kann ich Ihnen behilflich sein? · Darf ich Ihnen unser Angebot zeigen?</li><li><b>Interesse wecken:</b> Wir haben hier etwas ganz Neues. · Wir haben damit sehr gute Erfahrungen gemacht.</li><li><b>Produkt erklären:</b> Es hat den Vorteil, dass … · … zeichnet sich vor allem durch … aus.</li><li><b>Kunden binden:</b> Darf ich Ihnen Informationsmaterial zuschicken? · Dürfen wir Sie über neue Aktionen informieren?</li><li><b>Besucher – Interesse:</b> Könnten Sie mir bei … weiterhelfen? · <b>ablehnen:</b> Danke, ich sehe mich nur um.</li></ul>"
+    },
+    {
+     "titel": "Kundenanfragen beantworten",
+     "html": "<ul><li><b>Einleiten:</b> Herzlichen Dank für Ihre Mail, auf die ich Ihnen gerne antworte.</li><li><b>Bezug:</b> Zu Ihren Fragen kann ich Ihnen mitteilen, dass … · Ich kann Ihnen versichern, dass …</li><li><b>Details:</b> Dank der Ausstattung mit … ist die Anlage sehr leise. · Laut Vertrag bieten wir Ihnen eine jährliche Wartung.</li><li><b>Abschluss:</b> Für weitere Fragen stehe ich Ihnen gerne zur Verfügung.</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "dasunt1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Was bedeuten die Ausdrücke?",
+     "titel": "📖 Lesen: Vom Hinterhof zum Weltmarktführer",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Vom Hinterhof zum Weltmarktführer",
+      "absaetze": [
+       "Im Frühjahr 1921 gründete die junge Ingenieurin Greta Holm in einem Lübecker Hinterhof eine kleine Werkstatt für Fahrradlampen. Die ersten Jahre waren schwierig: Das Geld war knapp und die Lampen verkauften sich schlecht. Doch Holm hielt an ihrer Idee fest. 1928 gelang der Durchbruch: Sie entwickelte eine Lampe, die ohne Batterie funktionierte und ihren Strom beim Fahren selbst erzeugte. Schon im ersten Jahr wurden über 30.000 Stück verkauft.",
+       "Heute ist die **Holm Licht AG** ein international tätiges Unternehmen mit rund 6.500 Beschäftigten an Standorten in zwölf Ländern. Der jährliche Umsatz liegt bei 1,8 Milliarden Euro.",
+       "Das Unternehmen ist in drei Bereiche gegliedert: **Mobility** stellt Beleuchtung für Fahrräder und E-Scooter her. **City** entwickelt intelligente Straßenlaternen, die nur hell werden, wenn jemand vorbeikommt. **Home** bietet Leuchten für Wohnungen und Büros an.",
+       "Das Ziel des Konzerns: Licht soll weniger Energie verbrauchen und besser vernetzt sein. Bis 2030 sollen alle Produkte aus recycelten Materialien hergestellt werden."
+      ]
+     },
      "items": [
       {
-       "f": "die Unternehmerin → ?",
+       "f": "Wie war der Anfang der Firma?",
        "o": [
-        "eine Person, der eine Firma gehört",
-        "etwas wird plötzlich erfolgreich",
-        "das Geld, das eine Firma durch Verkäufe einnimmt",
-        "miteinander verbunden sein"
+        "schwierig – die Lampen verkauften sich schlecht",
+        "sehr erfolgreich",
+        "die Firma hatte sofort viele Kunden",
+        "Greta Holm gab die Idee schnell auf"
        ]
       },
       {
-       "f": "an Plänen festhalten → ?",
+       "f": "Was war das Besondere an der Lampe von 1928?",
        "o": [
-        "ein Ziel weiterverfolgen",
-        "etwas wird plötzlich erfolgreich",
-        "miteinander verbunden sein",
-        "eine international tätige große Firma"
+        "Sie brauchte keine Batterie.",
+        "Sie war besonders billig.",
+        "Sie war aus Holz.",
+        "Sie leuchtete in vielen Farben."
        ]
       },
       {
-       "f": "der Durchbruch gelingt → ?",
+       "f": "Wofür ist der Bereich „City“ zuständig?",
        "o": [
-        "etwas wird plötzlich erfolgreich",
-        "eine international tätige große Firma",
-        "miteinander verbunden sein",
-        "ein Ziel weiterverfolgen"
+        "für Straßenbeleuchtung",
+        "für Fahrradlampen",
+        "für Büroleuchten",
+        "für Werbung"
        ]
       },
       {
-       "f": "der Weltkonzern → ?",
+       "f": "Welches Ziel hat das Unternehmen?",
        "o": [
-        "eine international tätige große Firma",
-        "das Geld, das eine Firma durch Verkäufe einnimmt",
-        "miteinander verbunden sein",
-        "etwas wird plötzlich erfolgreich"
-       ]
-      },
-      {
-       "f": "vernetzt sein → ?",
-       "o": [
-        "miteinander verbunden sein",
-        "eine Person, der eine Firma gehört",
-        "eine international tätige große Firma",
-        "das Geld, das eine Firma durch Verkäufe einnimmt"
-       ]
-      },
-      {
-       "f": "der Umsatz → ?",
-       "o": [
-        "das Geld, das eine Firma durch Verkäufe einnimmt",
-        "etwas wird plötzlich erfolgreich",
-        "ein Ziel weiterverfolgen",
-        "miteinander verbunden sein"
+        "energiesparendes, vernetztes Licht",
+        "mehr Standorte in Deutschland",
+        "billigere Fahrräder",
+        "nur noch Lampen für Wohnungen"
        ]
       }
      ]
@@ -2437,61 +2203,53 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
     },
     {
      "id": "dasunt5",
-     "typ": "sortieren",
-     "titel": "In welcher Zeitform steht das Passiv?",
-     "minuten": 4,
-     "anleitung": "In welcher Zeitform steht das Passiv?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Präsens"
-      },
-      {
-       "k": "1",
-       "t": "Präteritum"
-      },
-      {
-       "k": "2",
-       "t": "Perfekt"
-      },
-      {
-       "k": "3",
-       "t": "mit Modalverb"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Chat / Forum",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Chat / Forum",
+      "absaetze": [
+       "Mail von Lukas Brandt: Sehr geehrte Damen und Herren, vielen Dank für die Präsentation Ihrer neuen Bürobeleuchtung „Holm Office“. Wir haben noch einige Fragen: 1. Wie oft wird die Anlage gewartet? 2. Ist die Beleuchtung im Betrieb zu hören? 3. Werden unsere Mitarbeitenden während der Installation gestört? 4. Kann man die Beleuchtung am Wochenende ausschalten? Mit freundlichen Grüßen, Lukas Brandt",
+       "Auszug aus dem Vertragsangebot: § 3 Technik: Holm Office, Energieklasse A, geräuschlos, sensorgesteuert, Zeitplan per App einstellbar (z. B. Abschaltung am Wochenende). § 4 Installation: Die Arbeiten werden außerhalb der Bürozeiten an einem Samstag durchgeführt, sodass der Betrieb nicht beeinträchtigt wird. § 5 Wartung: Der Vertrag umfasst eine Wartung pro Jahr sowie eine monatliche Fernkontrolle der Anlage."
+      ]
+     },
      "items": [
       {
-       "t": "Heute werden 6.500 Menschen beschäftigt.",
-       "k": "0"
+       "f": "Wie oft wird die Anlage vor Ort gewartet?",
+       "o": [
+        "einmal im Jahr",
+        "jeden Monat",
+        "jede Woche",
+        "nie"
+       ]
       },
       {
-       "t": "Die Lampen werden in Lübeck produziert.",
-       "k": "0"
+       "f": "Ist die Anlage im Betrieb zu hören?",
+       "o": [
+        "Nein, sie ist geräuschlos.",
+        "Ja, aber nur leise.",
+        "Ja, am Wochenende.",
+        "Das steht nicht im Vertrag."
+       ]
       },
       {
-       "t": "Die Firma wurde 1921 gegründet.",
-       "k": "1"
+       "f": "Werden die Mitarbeitenden bei der Installation gestört?",
+       "o": [
+        "Nein, es wird an einem Samstag installiert.",
+        "Ja, eine Woche lang.",
+        "Ja, aber nur nachmittags.",
+        "Die Mitarbeitenden müssen selbst installieren."
+       ]
       },
       {
-       "t": "Schon 1928 wurden 30.000 Lampen verkauft.",
-       "k": "1"
-      },
-      {
-       "t": "Es sind neue Standorte eröffnet worden.",
-       "k": "2"
-      },
-      {
-       "t": "Die Anlage ist letzte Woche installiert worden.",
-       "k": "2"
-      },
-      {
-       "t": "Am Anfang konnten keine Gewinne gemacht werden.",
-       "k": "3"
-      },
-      {
-       "t": "Die Kosten müssen gesenkt werden.",
-       "k": "3"
+       "f": "Kann die Beleuchtung am Wochenende ausgeschaltet werden?",
+       "o": [
+        "Ja, per Zeitplan in der App.",
+        "Nein, sie läuft immer.",
+        "Nur durch einen Techniker.",
+        "Nur in Energieklasse B."
+       ]
       }
      ]
     },
@@ -2566,59 +2324,6 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
        ]
       }
      ]
-    },
-    {
-     "id": "dasunt7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "hat",
-        "jemand",
-        "am Bahnsteig 3",
-        "ein schwarzes Handy",
-        "gefunden"
-       ],
-       "a": [
-        "hat jemand am Bahnsteig 3 ein schwarzes Handy gefunden"
-       ],
-       "p": "?"
-      },
-      {
-       "w": [
-        "ich",
-        "möchte",
-        "noch einmal",
-        "besonders",
-        "betonen",
-        "dass",
-        "die Lampe",
-        "sehr wenig Energie",
-        "verbraucht"
-       ],
-       "a": [
-        "ich möchte noch einmal besonders betonen dass die Lampe sehr wenig Energie verbraucht"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "die Anlage",
-        "wird",
-        "einmal im Jahr",
-        "von einem Techniker",
-        "gewartet"
-       ],
-       "a": [
-        "die Anlage wird einmal im Jahr von einem Techniker gewartet"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -2627,7 +2332,7 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
    "sitzung": 2,
    "icon": "🌤️",
    "titel": "L6 · Gutes Klima im Team",
-   "minuten": 33,
+   "minuten": 32,
    "tafel": [
     {
      "titel": "Irreale Vergleiche: als, als ob, als wenn",
@@ -2640,68 +2345,69 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
     {
      "titel": "Telefonieren",
      "html": "<ul><li><b>Begrüßen:</b> Firma …, mein Name ist …, was kann ich für Sie tun?</li><li><b>Verbinden:</b> Könnten Sie mich bitte mit … verbinden? · Einen Augenblick, ich stelle Sie durch.</li><li><b>Falsch verbunden:</b> Entschuldigung, bin ich bei Ihnen richtig? · Da sind Sie bei mir leider nicht richtig.</li><li><b>Nachricht:</b> Möchten Sie eine Nachricht hinterlassen? · Soll ich Frau … etwas ausrichten?</li><li><b>Sich vergewissern:</b> Könnten Sie das bitte wiederholen? · Sie meinen also, …</li><li><b>Zusammenfassen:</b> Wir verbleiben also so: … · <b>Beenden:</b> Ich hoffe, ich konnte Ihnen weiterhelfen. Auf Wiederhören.</li></ul>"
+    },
+    {
+     "titel": "Passiv mit werden und sein",
+     "html": "<ul><li><b>werden</b> + Partizip II = <b>Vorgang</b>: Was passiert gerade? – Das Boot <b>wird</b> gebaut.</li><li><b>sein</b> + Partizip II = <b>Zustand / Ergebnis</b>: Das Boot <b>ist</b> gebaut. (= fertig)</li><li>Präteritum: Das Boot <b>wurde</b> gebaut. (Vorgang) · Das Boot <b>war</b> gebaut. (Zustand)</li><li>Im Alltag: Die Rechnung <b>ist</b> storniert. · Das Geschäft <b>ist</b> geschlossen. · Der Tisch <b>ist</b> gedeckt.</li></ul>"
+    },
+    {
+     "titel": "Einen Defekt melden",
+     "html": "<ul><li><b>Informieren:</b> Es gibt ein Problem mit … · … funktioniert nicht richtig. · … lässt sich nicht starten.</li><li><b>Ratschläge:</b> Vielleicht muss … gereinigt werden? · Haben Sie schon … überprüft? · Schalten Sie zuerst … aus.</li><li><b>Reagieren:</b> Okay, das probiere ich gleich aus. · Das habe ich schon versucht. · Danke für Ihre Hilfe.</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "gutesk1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Welche Eigenschaft ist gemeint?",
+     "titel": "📖 Lesen: Einladung zum Team-Tag",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Einladung zum Team-Tag",
+      "absaetze": [
+       "Liebe Kolleginnen und Kollegen,",
+       "am Freitag, den 16. Mai, tauschen wir Schreibtisch gegen Kochlöffel: Wir kochen gemeinsam ein Fünf-Gänge-Menü in der Kochschule am Hafen!",
+       "Alles ist schon organisiert: Der Raum ist reserviert, die Zutaten sind bestellt und die Rezepte sind ausgewählt. In Teams zu je fünf Personen bereitet jede Gruppe einen Gang zu. Eine Köchin zeigt uns die wichtigsten Tricks. Am Abend essen wir dann alle zusammen.",
+       "**Treffpunkt:** 14:00 Uhr vor dem Büro – wir fahren gemeinsam mit der Straßenbahn.\n**Bitte mitbringen:** bequeme Kleidung. Schürzen sind vorhanden.\n**Ende:** gegen 21 Uhr",
+       "Bitte sagt bis zum 2. Mai Bescheid, ob ihr Allergien habt.",
+       "Wir freuen uns auf einen leckeren Tag!\nEure Geschäftsleitung"
+      ]
+     },
      "items": [
       {
-       "f": "Hilfsbereitschaft → ?",
+       "f": "Was ist beim Team-Tag geplant?",
        "o": [
-        "Man unterstützt andere gern.",
-        "Man kann Kritik annehmen und sachlich kritisieren.",
-        "Man zeigt anderen, dass man ihre Arbeit schätzt.",
-        "Man gibt auch bei Schwierigkeiten nicht auf."
+        "gemeinsam kochen",
+        "ein Boot bauen",
+        "eine Wanderung",
+        "ein Fußballspiel"
        ]
       },
       {
-       "f": "Kritikfähigkeit → ?",
+       "f": "Was müssen die Mitarbeitenden noch tun?",
        "o": [
-        "Man kann Kritik annehmen und sachlich kritisieren.",
-        "Man zeigt anderen, dass man ihre Arbeit schätzt.",
-        "Man kennt sich in seinem Beruf gut aus.",
-        "Man hört genau zu und fragt nach."
+        "Bescheid sagen, ob sie Allergien haben",
+        "Zutaten kaufen",
+        "den Raum reservieren",
+        "Rezepte aussuchen"
        ]
       },
       {
-       "f": "Durchhaltevermögen → ?",
+       "f": "Was muss man mitbringen?",
        "o": [
-        "Man gibt auch bei Schwierigkeiten nicht auf.",
-        "Man kann Kritik annehmen und sachlich kritisieren.",
-        "Man unterstützt andere gern.",
-        "Man hört genau zu und fragt nach."
+        "bequeme Kleidung",
+        "eine Schürze",
+        "Geschirr",
+        "ein Rezept"
        ]
       },
       {
-       "f": "Wertschätzung → ?",
+       "f": "Wie kommen alle zur Kochschule?",
        "o": [
-        "Man zeigt anderen, dass man ihre Arbeit schätzt.",
-        "Man gibt auch bei Schwierigkeiten nicht auf.",
-        "Man kann Kritik annehmen und sachlich kritisieren.",
-        "Man kennt sich in seinem Beruf gut aus."
-       ]
-      },
-      {
-       "f": "Fachkompetenz → ?",
-       "o": [
-        "Man kennt sich in seinem Beruf gut aus.",
-        "Man zeigt anderen, dass man ihre Arbeit schätzt.",
-        "Man hört genau zu und fragt nach.",
-        "Man gibt auch bei Schwierigkeiten nicht auf."
-       ]
-      },
-      {
-       "f": "aktives Zuhören → ?",
-       "o": [
-        "Man hört genau zu und fragt nach.",
-        "Man kennt sich in seinem Beruf gut aus.",
-        "Man kann Kritik annehmen und sachlich kritisieren.",
-        "Man zeigt anderen, dass man ihre Arbeit schätzt."
+        "mit der Straßenbahn",
+        "mit dem Bus",
+        "mit dem eigenen Auto",
+        "zu Fuß"
        ]
       }
      ]
@@ -3005,48 +2711,6 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
        ]
       }
      ]
-    },
-    {
-     "id": "gutesk7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "Schalten Sie",
-        "zuerst",
-        "das Gerät",
-        "aus",
-        "und",
-        "reinigen Sie",
-        "den Filter"
-       ],
-       "a": [
-        "Schalten Sie zuerst das Gerät aus und reinigen Sie den Filter"
-       ],
-       "p": "."
-      },
-      {
-       "w": [
-        "es",
-        "kommt",
-        "mir",
-        "so vor",
-        "als",
-        "hätte",
-        "niemand",
-        "meine Mail",
-        "gelesen"
-       ],
-       "a": [
-        "es kommt mir so vor als hätte niemand meine Mail gelesen"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -3055,7 +2719,7 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
    "sitzung": 2,
    "icon": "🎮",
    "titel": "Spielrunde 2",
-   "minuten": 28,
+   "minuten": 24,
    "tafel": [
     {
      "titel": "🎮 Spielrunde",
@@ -3067,89 +2731,26 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
      "id": "sp2a",
      "typ": "duell",
      "titel": "Duell: Wer ist schneller?",
-     "minuten": 8,
+     "minuten": 6,
      "fragen": 3,
      "anleitung": "Zwei Namen werden gezogen – Mikro an! 3 Fragen, alle anderen raten mit. Nach dem Auflösen lesen die beiden den Satz laut vor.",
      "pool": [
       {
-       "f": "„Das Arbeitsklima“ meint …",
+       "f": "Bis heute sind über zehn Millionen Lampen verkauft ___.",
        "o": [
-        "die Stimmung zwischen den Beschäftigten.",
-        "die Temperatur im Büro.",
-        "das Wetter am Arbeitsort.",
-        "die Klimaanlage."
+        "worden",
+        "geworden",
+        "werden",
+        "wurden"
        ]
       },
       {
-       "f": "Die Bewirtung der Gäste bedeutet …",
+       "f": "Was steht in einem Ergebnisprotokoll?",
        "o": [
-        "die Gäste mit Essen und Getränken versorgen.",
-        "die Gäste begrüßen.",
-        "die Rechnung schreiben.",
-        "die Zimmer putzen."
-       ]
-      },
-      {
-       "f": "___ etwas nicht klar ist, der kann gezielt nachfragen.",
-       "o": [
-        "Wem",
-        "Wer",
-        "Wen",
-        "Dem"
-       ]
-      },
-      {
-       "f": "Den Vorschlag halte ich für gut, die Nachteile nehme ich gern in ___.",
-       "o": [
-        "Kauf",
-        "Angriff",
-        "Frage",
-        "Druck"
-       ]
-      },
-      {
-       "f": "Welcher Satz ist eine Ich-Botschaft?",
-       "o": [
-        "Ich bin unsicher, wenn ich die Informationen erst kurz vorher bekomme.",
-        "Du informierst mich immer zu spät!",
-        "Sie machen das ständig falsch.",
-        "Typisch, dass das wieder passiert."
-       ]
-      },
-      {
-       "f": "Wer zu spät kommt, ___ fehlen wichtige Informationen.",
-       "o": [
-        "dem",
-        "der",
-        "den",
-        "wem"
-       ]
-      },
-      {
-       "f": "Eine Kollegin gibt einen Fehler zu und sagt „Entschuldigung“. Was ist eine konstruktive Reaktion?",
-       "o": [
-        "Danke, Entschuldigung angenommen. Wie lösen wir das jetzt?",
-        "Das hätte ich mir denken können.",
-        "Das sage ich dem Chef.",
-        "Egal, ich mache das ab jetzt allein."
-       ]
-      },
-      {
-       "f": "Ich suche die Toilette. Ich muss ___ fragen.",
-       "o": [
-        "irgendwen",
-        "irgendwem",
-        "irgendwer",
-        "irgendwas"
-       ]
-      },
-      {
-       "f": "Hier hört wieder ___ zu, wenn die Durchsage kommt!",
-       "o": [
-        "keiner",
-        "keins",
-        "nichts",
-        "nirgends"
+        "nur Ergebnisse, Beschlüsse, Aufgaben und Verantwortliche",
+        "jedes Wort, das gesagt wurde",
+        "nur die Namen der Teilnehmenden",
+        "die persönliche Meinung der Protokollantin"
        ]
       },
       {
@@ -3162,39 +2763,102 @@ K("Small Talk am ersten Arbeitstag", "Du bist neu. Begrüße eine Kollegin in de
        ]
       },
       {
-       "f": "Aktiv: „Die Firma stellt Leuchten für Büros her.“ – Passiv Präsens:",
+       "f": "Die Lautsprecher sind zu laut. Ich muss das ___ sagen!",
        "o": [
-        "Leuchten für Büros werden von der Firma hergestellt.",
-        "Leuchten für Büros wurden von der Firma hergestellt.",
-        "Leuchten für Büros werden von der Firma herstellen.",
-        "Leuchten für Büros sind von der Firma hergestellt worden."
+        "jemandem",
+        "jemand",
+        "jemanden",
+        "jemandes"
        ]
       },
       {
-       "f": "Wie bereitet man sich am besten auf ein wichtiges Telefonat auf Deutsch vor?",
+       "f": "Als wir ankamen, ___ die Würstchen schon gegrillt.",
        "o": [
-        "Man notiert vorher Redemittel, Fragen und wichtige Wörter.",
-        "Man ruft spontan an und improvisiert.",
-        "Man spricht möglichst schnell.",
-        "Man schreibt lieber eine SMS."
+        "waren",
+        "wurden",
+        "sind",
+        "werden"
        ]
       },
       {
-       "f": "Hier wird ___ wirklich gut beraten.",
+       "f": "Die Anlage wurde ___ unseren Technikern installiert.",
        "o": [
-        "man",
-        "einen",
-        "einem",
-        "jemanden"
+        "von",
+        "durch den",
+        "mit",
+        "bei"
        ]
       },
       {
-       "f": "„Das Gerät kann leicht bedient werden.“ = Das Gerät ist leicht ___.",
+       "f": "Aktiv: „Wir haben die Kunden überzeugt.“ – Passiv Perfekt:",
        "o": [
-        "bedienbar",
-        "bedienlich",
-        "bedient",
-        "zu bedient"
+        "Die Kunden sind überzeugt worden.",
+        "Die Kunden haben überzeugt worden.",
+        "Die Kunden sind überzeugt geworden.",
+        "Die Kunden wurden überzeugt worden."
+       ]
+      },
+      {
+       "f": "„Wir haben uns in der Mitte getroffen.“ Das bedeutet: Wir haben …",
+       "o": [
+        "einen Kompromiss gefunden.",
+        "uns im Flur getroffen.",
+        "uns gestritten.",
+        "das Problem ignoriert."
+       ]
+      },
+      {
+       "f": "Jemand stellt eine schwierige Frage und Sie brauchen kurz Zeit. Was sagen Sie?",
+       "o": [
+        "Das ist eine gute Frage. Moment, da muss ich kurz nachdenken.",
+        "Keine Ahnung.",
+        "Die Frage ist falsch.",
+        "Fragen bitte erst morgen."
+       ]
+      },
+      {
+       "f": "Vielleicht muss der Toner ___ werden?",
+       "o": [
+        "ausgewechselt",
+        "auswechseln",
+        "ausgewechselt worden",
+        "gewechselt aus"
+       ]
+      },
+      {
+       "f": "Ein Anrufer möchte Frau Brandt sprechen, aber sie ist heute nicht da. Was sagen Sie?",
+       "o": [
+        "Frau Brandt ist heute leider nicht im Haus. Kann ich ihr etwas ausrichten?",
+        "Die ist nicht da. Tschüss.",
+        "Rufen Sie nie wieder an.",
+        "Bin ich bei Ihnen richtig?"
+       ]
+      },
+      {
+       "f": "Welcher Satz ist eine Ich-Botschaft?",
+       "o": [
+        "Ich bin unsicher, wenn ich die Informationen erst kurz vorher bekomme.",
+        "Du informierst mich immer zu spät!",
+        "Sie machen das ständig falsch.",
+        "Typisch, dass das wieder passiert."
+       ]
+      },
+      {
+       "f": "Welcher Satz ist richtig?",
+       "o": [
+        "Er behandelt uns, als wären wir gleichberechtigte Partner.",
+        "Er behandelt uns, als wir gleichberechtigte Partner wären.",
+        "Er behandelt uns, als ob wären wir gleichberechtigte Partner.",
+        "Er behandelt uns, als wenn wären wir Partner."
+       ]
+      },
+      {
+       "f": "Ihr Kind kommt während der Konferenz ins Zimmer. Was machen Sie?",
+       "o": [
+        "Kurz Bescheid sagen, Kamera und Mikro ausschalten und gleich zurückkommen.",
+        "Einfach weitermachen und laut mit dem Kind sprechen.",
+        "Den Laptop zuklappen, ohne etwas zu sagen.",
+        "Das Meeting für alle beenden."
        ]
       }
      ]
@@ -3214,87 +2878,78 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
      "typ": "quiz",
      "auto": 20,
      "titel": "Abschluss-Quiz",
-     "minuten": 8,
+     "minuten": 6,
      "items": [
       {
-       "f": "Was steht in einem Ergebnisprotokoll?",
+       "f": "Sie leiten die Besprechung und möchten das Ergebnis zusammenfassen. Was sagen Sie?",
        "o": [
-        "nur Ergebnisse, Beschlüsse, Aufgaben und Verantwortliche",
-        "jedes Wort, das gesagt wurde",
-        "nur die Namen der Teilnehmenden",
-        "die persönliche Meinung der Protokollantin"
+        "Ich fasse kurz zusammen: Das Fest findet am 20. Juni statt.",
+        "Was halten Sie davon?",
+        "Ich bin anderer Meinung.",
+        "Dürfte ich kurz etwas sagen?"
        ]
       },
       {
-       "f": "Wir können anfangen: Die Zutaten ___ schon geschnitten.",
+       "f": "Wasserkocher und Kaffeemaschinen müssen regelmäßig ___ werden.",
        "o": [
-        "sind",
-        "werden",
-        "wurden",
-        "haben"
+        "entkalkt",
+        "entstaubt",
+        "entsorgt",
+        "entfernt"
        ]
       },
       {
-       "f": "„Die Unterlagen müssen bis Freitag abgegeben werden.“ = Die Unterlagen sind bis Freitag ___.",
+       "f": "„Die Aktivitäten sind in drei Bereiche aufgeteilt worden.“ – Mit man:",
        "o": [
-        "abzugeben",
-        "zu abgeben",
-        "abgegeben zu",
-        "abgeben"
+        "Man hat die Aktivitäten in drei Bereiche aufgeteilt.",
+        "Man ist die Aktivitäten in drei Bereiche aufgeteilt.",
+        "Man hat in drei Bereiche aufgeteilt worden.",
+        "Man wurde die Aktivitäten aufgeteilt."
        ]
       },
       {
-       "f": "Die Firma ist in der ___ Medizintechnik tätig.",
+       "f": "Kleine Geschenke, die Firmen an Besucher verteilen (Kugelschreiber, Taschen …), heißen …",
        "o": [
-        "Branche",
-        "Brache",
-        "Abteilung",
-        "Bereichung"
+        "Give-aways",
+        "Prospekte",
+        "Proben",
+        "Messestände"
        ]
       },
       {
-       "f": "Die Liste der Themen, über die in einer Besprechung gesprochen wird, heißt …",
+       "f": "„Wir stehen diese Woche sehr unter Druck.“ Das bedeutet:",
        "o": [
-        "Tagesordnung.",
-        "Protokoll.",
-        "Einladung.",
-        "Zeitplan."
+        "Wir sind diese Woche sehr gestresst.",
+        "Wir drücken diese Woche viel.",
+        "Wir stehen diese Woche oft.",
+        "Wir haben diese Woche frei."
        ]
       },
       {
-       "f": "Welcher Satz drückt höflich Widerspruch aus?",
+       "f": "„Jeder, der an einem Projekt beteiligt ist, sollte zum Meeting kommen.“ – Mit wer:",
        "o": [
-        "Das stimmt zwar, aber wir sollten auch die Kosten bedenken.",
-        "Das ist Quatsch.",
-        "Da kann ich nur zustimmen.",
-        "Ich fasse kurz zusammen."
+        "Wer an einem Projekt beteiligt ist, sollte zum Meeting kommen.",
+        "Wer ist an einem Projekt beteiligt, sollte zum Meeting kommen.",
+        "Wem an einem Projekt beteiligt ist, sollte zum Meeting kommen.",
+        "Wer an einem Projekt beteiligt ist, der zum Meeting kommen sollte."
        ]
       },
       {
-       "f": "In den ersten Jahren konnten kaum Gewinne gemacht ___.",
+       "f": "Ein Besucher möchte sich nur umsehen. Was sagen Sie?",
        "o": [
-        "werden",
-        "worden",
-        "wurden",
-        "geworden"
+        "Sehr gern. Wenn Sie Fragen haben, bin ich hier.",
+        "Dann können Sie gleich wieder gehen.",
+        "Darf ich Ihnen jetzt alles zeigen?",
+        "Warum interessieren Sie sich nicht?"
        ]
       },
       {
-       "f": "Bis heute sind über zehn Millionen Lampen verkauft ___.",
+       "f": "Sie haben die falsche Nummer gewählt. Die Person am Telefon sagt:",
        "o": [
-        "worden",
-        "geworden",
-        "werden",
-        "wurden"
-       ]
-      },
-      {
-       "f": "Sie können hereinkommen, die Tür ___ geöffnet.",
-       "o": [
-        "ist",
-        "wird",
-        "hat",
-        "wurde"
+        "Da sind Sie bei mir leider nicht richtig.",
+        "Ich stelle Sie durch.",
+        "Wir verbleiben also so.",
+        "Möchten Sie etwas ausrichten?"
        ]
       },
       {
@@ -3307,21 +2962,30 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
        ]
       },
       {
-       "f": "Es kommt mir so vor, als ___ ich nicht in dieses Team passen.",
+       "f": "Im Meeting wird sachlich diskutiert. Das heißt …",
        "o": [
-        "würde",
-        "werde",
-        "ob würde",
-        "wenn"
+        "man bleibt beim Thema und wird nicht persönlich.",
+        "man spricht nur über Sachen.",
+        "man diskutiert sehr laut.",
+        "man darf keine Meinung haben."
        ]
       },
       {
-       "f": "Aktiv: „Wir haben die Kunden überzeugt.“ – Passiv Perfekt:",
+       "f": "Ein Kollege spricht gerade. Sie möchten unbedingt etwas ergänzen. Was sagen Sie?",
        "o": [
-        "Die Kunden sind überzeugt worden.",
-        "Die Kunden haben überzeugt worden.",
-        "Die Kunden sind überzeugt geworden.",
-        "Die Kunden wurden überzeugt worden."
+        "Entschuldigung, dass ich unterbreche, aber dazu würde ich gern etwas ergänzen.",
+        "Moment, jetzt rede ich!",
+        "Das ist doch falsch.",
+        "Können wir bitte über etwas anderes sprechen?"
+       ]
+      },
+      {
+       "f": "Wie bereitet man sich am besten auf ein wichtiges Telefonat auf Deutsch vor?",
+       "o": [
+        "Man notiert vorher Redemittel, Fragen und wichtige Wörter.",
+        "Man ruft spontan an und improvisiert.",
+        "Man spricht möglichst schnell.",
+        "Man schreibt lieber eine SMS."
        ]
       }
      ]
@@ -3333,7 +2997,7 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
    "sitzung": 3,
    "icon": "🎯",
    "titel": "L7 · Der Kunde im Mittelpunkt",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Mails an Kunden",
@@ -3346,50 +3010,66 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
     {
      "titel": "Modalsätze mit dadurch, dass und indem",
      "html": "<ul><li>Modalsätze sagen, <b>wie</b> (auf welche Art, mit welchem Mittel) etwas geschieht.</li><li><b>dadurch, dass</b> hat <b>zwei Teile</b>: <b>dadurch</b> steht im <b>Hauptsatz</b>, <b>dass</b> leitet den <b>Nebensatz</b> ein.</li><li>Wir halten die Kosten niedrig, <b>dadurch, dass</b> wir direkt beim Hersteller kaufen. · <b>Dadurch, dass</b> wir direkt kaufen, sind die Kosten niedrig.</li><li><b>dadurch, dass</b> hat oft auch <b>kausale</b> Bedeutung (= weil): Dadurch, dass das Material gut ist, hält es lange.</li><li><b>indem</b> leitet einen modalen <b>Nebensatz</b> ein und nennt das <b>Mittel</b>: Stärken Sie Ihren Rücken, <b>indem</b> Sie täglich trainieren.</li></ul>"
+    },
+    {
+     "titel": "Eine Bestellung aufgeben",
+     "html": "<ul><li>Sehr geehrte/r Frau/Herr … · wir danken Ihnen für Ihr Angebot vom …</li><li>Gerne bestellen wir zu den im Angebot genannten Bedingungen: …</li><li>Wir bitten, die Lieferzeit von … unbedingt einzuhalten. / Unser Wunschtermin für die Lieferung ist …</li><li>Bitte schicken Sie uns eine Auftragsbestätigung. · Mit freundlichen Grüßen</li></ul>"
+    },
+    {
+     "titel": "Reklamationen",
+     "html": "<ul><li><b>Käufer – Problem schildern:</b> Ich finde es sehr ärgerlich, dass … · Wir sind sehr unzufrieden, weil …</li><li><b>Käufer – Forderungen:</b> Ich bitte um eine schnelle Lösung. · Dann erwarte ich aber … · Ich gehe davon aus, dass Sie uns entgegenkommen.</li><li><b>Verkäufer – entschuldigen:</b> Das ist außerordentlich bedauerlich. · Ich entschuldige mich noch einmal für …</li><li><b>Verkäufer – erklären:</b> Der Grund dafür war … · <b>Entschädigung:</b> Als Entschädigung kann ich Ihnen … anbieten. · Wären Sie mit … als Ausgleich einverstanden?</li><li><b>Lösungen:</b> Preisnachlass · Umtausch · Gutschrift · Gutschein · kostenlose Reparatur · Geld zurück (Erstattung) · Verlängerung der Garantie</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "derkun1",
      "typ": "wahl",
-     "titel": "Wortschatz: Anrede und Gruß",
-     "minuten": 3,
-     "anleitung": "Welche Grußformel passt zur Anrede?",
+     "titel": "📖 Lesen: Malerbetrieb Kroll – Angebot Nr. 24-117",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Malerbetrieb Kroll – Angebot Nr. 24-117",
+      "absaetze": [
+       "Büroräume 180 m² inkl. Decken\n– streichen\n– Farbe: Sandbeige",
+       "Summe netto: 2.160,00 EUR\nzzgl. 19 % MwSt.: 410,40 EUR\n**Summe brutto: 2.570,40 EUR**",
+       "Die Arbeiten können in der KW 42 ab dem 14.10. durchgeführt werden. Dauer: ca. 4 Arbeitstage. Das Angebot ist 30 Tage gültig."
+      ]
+     },
      "items": [
       {
-       "f": "Sehr geehrte Frau Lindner, → ?",
+       "f": "Wie viel kostet der Quadratmeter ohne Mehrwertsteuer?",
        "o": [
-        "Mit freundlichen Grüßen",
-        "Herzliche Grüße aus Kiel",
-        "Mit freundlichen Grüßen, i. A. Tom Berg",
-        "Liebe Grüße"
+        "12 Euro",
+        "14,28 Euro",
+        "19 Euro",
+        "2,16 Euro"
        ]
       },
       {
-       "f": "Guten Tag, Herr Hoek, → ?",
+       "f": "Was bedeutet „zzgl.“?",
        "o": [
-        "Herzliche Grüße aus Kiel",
-        "Liebe Grüße",
-        "Mit freundlichen Grüßen",
-        "Mit freundlichen Grüßen, i. A. Tom Berg"
+        "zuzüglich – dazu kommt noch",
+        "zusammen gezahlt",
+        "zurück gezahlt",
+        "zum Teil gültig"
        ]
       },
       {
-       "f": "Liebe Anna, → ?",
+       "f": "Wann können die Arbeiten beginnen?",
        "o": [
-        "Liebe Grüße",
-        "Herzliche Grüße aus Kiel",
-        "Mit freundlichen Grüßen",
-        "Mit freundlichen Grüßen, i. A. Tom Berg"
+        "am 14. Oktober",
+        "sofort",
+        "in 30 Tagen",
+        "am 4. Oktober"
        ]
       },
       {
-       "f": "Sehr geehrte Damen und Herren, → ?",
+       "f": "Wie lange dauern die Arbeiten?",
        "o": [
-        "Mit freundlichen Grüßen, i. A. Tom Berg",
-        "Herzliche Grüße aus Kiel",
-        "Liebe Grüße",
-        "Mit freundlichen Grüßen"
+        "etwa vier Tage",
+        "eine Kalenderwoche plus Wochenende",
+        "30 Tage",
+        "einen Tag"
        ]
       }
      ]
@@ -3593,45 +3273,46 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
     },
     {
      "id": "derkun5",
-     "typ": "sortieren",
-     "titel": "Lesen Sie die Tipps einer Kommunikationstrainerin. Welche Üb",
-     "minuten": 4,
-     "anleitung": "Lesen Sie die Tipps einer Kommunikationstrainerin. Welche Überschrift passt?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "A"
-      },
-      {
-       "k": "1",
-       "t": "B"
-      },
-      {
-       "k": "2",
-       "t": "C"
-      },
-      {
-       "k": "3",
-       "t": "D"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Balance-Board „StandFit“ – Training für Rücken und Gleichgewicht",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Balance-Board „StandFit“ – Training für Rücken und Gleichgewicht",
+      "absaetze": [
+       "Unser Balance-Board wird von Physiotherapeutinnen und Ärzten empfohlen.",
+       "**Verarbeitung:** Dadurch, dass wir nur heimisches Buchenholz und eine rutschfeste Gummifläche verwenden, ist das Board besonders stabil und langlebig.",
+       "**Training:** Verbessern Sie Ihr Gleichgewicht ganz einfach im Büro, indem Sie täglich fünf Minuten auf dem Board stehen. Ihre Rückenmuskulatur wird dabei automatisch gestärkt.",
+       "**Reha:** Nach Verletzungen am Knie oder Fuß eignet sich das Board dadurch, dass sich der Schwierigkeitsgrad in drei Stufen einstellen lässt."
+      ]
+     },
      "items": [
       {
-       "t": "Betreff",
-       "k": "0"
+       "f": "Warum ist das Board stabil?",
+       "o": [
+        "weil hochwertige Materialien verwendet werden",
+        "weil es aus Kunststoff ist",
+        "weil es sehr schwer ist",
+        "weil es Ärzte gebaut haben"
+       ]
       },
       {
-       "t": "Anrede und Gruß",
-       "k": "1"
+       "f": "Wie verbessert man das Gleichgewicht?",
+       "o": [
+        "indem man täglich kurz darauf steht",
+        "indem man es mit Gummi reinigt",
+        "indem man es zur Physiotherapie bringt",
+        "indem man es jeden Tag einstellt"
+       ]
       },
       {
-       "t": "Inhalt",
-       "k": "2"
-      },
-      {
-       "t": "Stil",
-       "k": "3"
+       "f": "Warum ist das Board für die Reha geeignet?",
+       "o": [
+        "Der Schwierigkeitsgrad ist einstellbar.",
+        "Es ist besonders billig.",
+        "Es ist sehr leicht.",
+        "Man braucht keinen Therapeuten."
+       ]
       }
      ]
     },
@@ -3706,32 +3387,6 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
        ]
       }
      ]
-    },
-    {
-     "id": "derkun7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "Dadurch",
-        "dass",
-        "wir",
-        "schnell",
-        "reagiert haben",
-        "ist",
-        "die Kundin",
-        "zufrieden"
-       ],
-       "a": [
-        "Dadurch dass wir schnell reagiert haben ist die Kundin zufrieden"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -3740,7 +3395,7 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
    "sitzung": 3,
    "icon": "🦺",
    "titel": "L8 · Sicher und gut informiert",
-   "minuten": 29,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Schilder am Arbeitsplatz",
@@ -3753,68 +3408,75 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
     {
      "titel": "Geräte erklären",
      "html": "<ul><li><b>Nutzen:</b> Wir brauchen …, um … · Man verwendet es für/bei … · Das Gute daran ist, dass … · … ist besonders nützlich für …</li><li><b>Bedienung:</b> Man schaltet es ein, indem … · Zunächst einmal muss man … · Als nächsten Schritt betätigt man … · Wenn … erscheint, muss man … · Man darf nicht vergessen, …</li><li><b>Tipps für Anleitungen:</b> Schritt für Schritt (zuerst, dann, danach), nur das Wichtigste, einfache Wörter, Imperativ oder Modalverben, Hauptsätze</li></ul>"
+    },
+    {
+     "titel": "Indirekte Rede mit Konjunktiv I",
+     "html": "<ul><li>Man zeigt: Das sind <b>die Worte einer anderen Person</b>, nicht meine Meinung. Typisch für Zeitungen, Berichte, Nachrichten.</li><li><b>Konjunktiv I Gegenwart:</b> Infinitivstamm + Endung, 3. Person Sg.: er/sie <b>komme, habe, müsse</b></li><li><b>sein:</b> er/sie <b>sei</b> · <b>haben:</b> er/sie <b>habe</b></li><li><b>Vergangenheit:</b> <b>habe/sei</b> + Partizip II – Sie sagte, sie <b>habe</b> schon mehrfach gefragt.</li><li>Ist der Konjunktiv I <b>gleich wie der Indikativ</b> (meist im Plural: sie haben), nimmt man den <b>Konjunktiv II</b> oder <b>würde</b> + Infinitiv.</li><li>Gesprochene Sprache: oft Indikativ (Sie hat gesagt, dass sie keine Zeit hat).</li><li><b>Einleitende Verben:</b> sagen, betonen, entgegnen, kritisieren, hinzufügen, erklären, meinen</li></ul>"
+    },
+    {
+     "titel": "Arbeitszeit und Urlaub (Grundregeln)",
+     "html": "<ul><li>Arbeitszeit pro Tag: in der Regel höchstens <b>8 Stunden</b>, in Ausnahmefällen <b>10 Stunden</b></li><li>Pausen: bei mehr als 6 bis 9 Stunden mindestens <b>30 Minuten</b>, bei mehr als 9 Stunden <b>45 Minuten</b></li><li>Ruhezeit zwischen zwei Schichten: normalerweise mindestens <b>11 Stunden</b></li><li>Mindesturlaub: <b>24 Werktage</b> bei einer Sechs-Tage-Woche, <b>20 Tage</b> bei einer Fünf-Tage-Woche – auch für Teilzeit und Aushilfen</li><li>Mehr Urlaub durch Vertrag oder Tarifvertrag ist erlaubt, weniger nicht.</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "sicher1",
      "typ": "wahl",
-     "titel": "Wortschatz: Bedeutung",
-     "minuten": 3,
-     "anleitung": "Was bedeutet das Schild?",
+     "titel": "📖 Lesen: Chat / Forum",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Chat / Forum",
+      "absaetze": [
+       "Infotext: Das Elterngeld: Elterngeld unterstützt Eltern, die nach der Geburt weniger oder gar nicht arbeiten, um ihr Kind zu betreuen. **Basiselterngeld** beträgt in der Regel 65 % des wegfallenden Netto-Einkommens, mindestens 300 € und höchstens 1.800 € im Monat. Ein Elternteil kann es mindestens 2 und bis zu 12 Monate bekommen; nehmen beide Eltern Elterngeld, sind es zusammen bis zu 14 Monate. Statt einem Monat Basiselterngeld kann man auch zwei Monate **ElterngeldPlus** bekommen – dann ist der Betrag halb so hoch. Den Antrag stellt man bei der Elterngeldstelle des Bundeslandes, in vielen Ländern auch online.",
+       "Forum – Mila_K: Wann muss ich den Antrag stellen? Und wo melde ich die Elternzeit an?",
+       "Forum – Papa_Jonas: Den Antrag auf Elterngeld stellst du nach der Geburt. Warte nicht zu lange: Rückwirkend gibt es das Geld nur für die letzten drei Monate vor dem Antrag. Die Elternzeit beantragst du bei deinem Arbeitgeber – schriftlich und spätestens sieben Wochen vor dem Beginn. Lass dir am besten den Eingang bestätigen. Und frag vorher nach einem Zwischenzeugnis, das ist nie verkehrt!"
+      ]
+     },
      "items": [
       {
-       "f": "Rutschgefahr → ?",
+       "f": "Wie hoch ist das Basiselterngeld höchstens?",
        "o": [
-        "Vorsicht, der Boden kann nass oder glatt sein.",
-        "Im Notfall kann man hier über eine Leiter hinaus.",
-        "Hier können Rollstuhlfahrer ohne Hindernisse hinein.",
-        "Der Bereich wird mit Kameras beobachtet."
+        "1.800 € im Monat",
+        "300 € im Monat",
+        "65 % des Bruttoeinkommens",
+        "900 € im Monat"
        ]
       },
       {
-       "f": "Zutritt für Unbefugte verboten → ?",
+       "f": "Wie lange kann ein Elternteil allein Basiselterngeld bekommen?",
        "o": [
-        "Nur Mitarbeitende mit Erlaubnis dürfen hinein.",
-        "Vorsicht, der Boden kann nass oder glatt sein.",
-        "Im Notfall kann man hier über eine Leiter hinaus.",
-        "Der Bereich wird mit Kameras beobachtet."
+        "2 bis 12 Monate",
+        "nur 2 Monate",
+        "genau 14 Monate",
+        "3 Jahre"
        ]
       },
       {
-       "f": "Fußschutz benutzen → ?",
+       "f": "Was passiert bei ElterngeldPlus?",
        "o": [
-        "Hier muss man Sicherheitsschuhe tragen.",
-        "Hier können Rollstuhlfahrer ohne Hindernisse hinein.",
-        "Der Bereich wird mit Kameras beobachtet.",
-        "Vorsicht, der Boden kann nass oder glatt sein."
+        "Man bekommt es doppelt so lange, aber nur halb so viel pro Monat.",
+        "Man bekommt doppelt so viel Geld.",
+        "Man muss nichts beantragen.",
+        "Man bekommt es nur, wenn man nicht arbeitet."
        ]
       },
       {
-       "f": "Videoüberwachung → ?",
+       "f": "Warum soll Mila den Antrag nicht zu spät stellen?",
        "o": [
-        "Der Bereich wird mit Kameras beobachtet.",
-        "Hier muss man Sicherheitsschuhe tragen.",
-        "Im Notfall kann man hier über eine Leiter hinaus.",
-        "Hier können Rollstuhlfahrer ohne Hindernisse hinein."
+        "Rückwirkend gibt es nur Geld für drei Monate.",
+        "Sonst verliert sie ihre Stelle.",
+        "Die Elterngeldstelle schließt.",
+        "Der Arbeitgeber braucht ihn sofort."
        ]
       },
       {
-       "f": "Rollstuhlgerecht → ?",
+       "f": "Wo beantragt man die Elternzeit?",
        "o": [
-        "Hier können Rollstuhlfahrer ohne Hindernisse hinein.",
-        "Hier muss man Sicherheitsschuhe tragen.",
-        "Der Bereich wird mit Kameras beobachtet.",
-        "Im Notfall kann man hier über eine Leiter hinaus."
-       ]
-      },
-      {
-       "f": "Notausstieg mit Fluchtleiter → ?",
-       "o": [
-        "Im Notfall kann man hier über eine Leiter hinaus.",
-        "Vorsicht, der Boden kann nass oder glatt sein.",
-        "Der Bereich wird mit Kameras beobachtet.",
-        "Hier können Rollstuhlfahrer ohne Hindernisse hinein."
+        "beim Arbeitgeber",
+        "bei der Elterngeldstelle",
+        "bei der Krankenkasse",
+        "beim Jobcenter"
        ]
       }
      ]
@@ -3995,53 +3657,54 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
     },
     {
      "id": "sicher5",
-     "typ": "sortieren",
-     "titel": "Dativ oder Akkusativ?",
-     "minuten": 4,
-     "anleitung": "Dativ oder Akkusativ?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Dativ"
-      },
-      {
-       "k": "1",
-       "t": "Akkusativ"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Neues Qualitätssystem in den Pflegeheimen eingeführt",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Neues Qualitätssystem in den Pflegeheimen eingeführt",
+      "absaetze": [
+       "Im Frühjahr hat der Trägerverband seiner acht Pflegeheime das neue Qualitätssystem „Pflege plus“ beschlossen. Alle Häuser verpflichten sich damit, ihre Arbeit regelmäßig zu überprüfen. Die Pflegeplanung jeder Bewohnerin und jedes Bewohners wird dokumentiert und mit den Angehörigen besprochen. Alle drei Monate werden die Ergebnisse ausgewertet; außerdem sind regelmäßige Fortbildungen geplant.",
+       "Die Mitarbeitenden haben die Neuerungen unterschiedlich aufgenommen. Die Heimleiterin von Haus Lindenhof, Olga Weber, sagte, sie sei froh über die klaren Regeln. Man müsse mit der Zeit gehen. Pflegefachkraft Tomasz Nowak entgegnete jedoch, das System sei viel zu kompliziert. Er habe keine Zeit für noch mehr Dokumentation. Seine Kollegin Hana Sato kritisierte, einige Vorgaben seien kaum umsetzbar; sie habe schon mehrfach um Änderungen gebeten.",
+       "Geschäftsführer Frank Heller betonte, die Kritik werde ernst genommen. Es würden zusätzliche Schulungen angeboten."
+      ]
+     },
      "items": [
       {
-       "t": "die Hilfe bei",
-       "k": "0"
+       "f": "Was ist „Pflege plus“?",
+       "o": [
+        "ein System zur Qualitätssicherung",
+        "ein neues Pflegeheim",
+        "eine Fortbildung für Angehörige",
+        "eine Versicherung"
+       ]
       },
       {
-       "t": "der Antrag auf",
-       "k": "1"
+       "f": "Wie findet Olga Weber das System?",
+       "o": [
+        "positiv",
+        "zu kompliziert",
+        "nicht umsetzbar",
+        "unwichtig"
+       ]
       },
       {
-       "t": "die Suche nach",
-       "k": "0"
+       "f": "Was kritisiert Tomasz Nowak?",
+       "o": [
+        "zu viel Dokumentation",
+        "zu wenige Fortbildungen",
+        "zu wenige Bewohner",
+        "die Heimleitung"
+       ]
       },
       {
-       "t": "die Angst vor",
-       "k": "0"
-      },
-      {
-       "t": "die Bitte um",
-       "k": "1"
-      },
-      {
-       "t": "das Recht auf",
-       "k": "1"
-      },
-      {
-       "t": "die Teilnahme an",
-       "k": "0"
-      },
-      {
-       "t": "sich entscheiden für",
-       "k": "1"
+       "f": "Wie reagiert der Geschäftsführer auf die Kritik?",
+       "o": [
+        "Er kündigt zusätzliche Schulungen an.",
+        "Er ignoriert sie.",
+        "Er stoppt das System.",
+        "Er entlässt Mitarbeitende."
+       ]
       }
      ]
     },
@@ -4124,7 +3787,7 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
    "sitzung": 3,
    "icon": "🎮",
    "titel": "Spielrunde 3",
-   "minuten": 28,
+   "minuten": 24,
    "tafel": [
     {
      "titel": "🎮 Spielrunde",
@@ -4136,26 +3799,26 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
      "id": "sp3a",
      "typ": "duell",
      "titel": "Duell: Wer ist schneller?",
-     "minuten": 8,
+     "minuten": 6,
      "fragen": 3,
      "anleitung": "Zwei Namen werden gezogen – Mikro an! 3 Fragen, alle anderen raten mit. Nach dem Auflösen lesen die beiden den Satz laut vor.",
      "pool": [
       {
-       "f": "Was macht der Betriebsrat?",
+       "f": "„Die Vorgesetzten haben die Regeln zu schnell gemacht.“ → Sie sagte, die Vorgesetzten ___ die Regeln zu schnell gemacht.",
        "o": [
-        "Er vertritt die Interessen der Beschäftigten.",
-        "Er zahlt die Gehälter aus.",
-        "Er stellt neue Mitarbeitende ein.",
-        "Er leitet die Firma."
+        "hätten",
+        "haben",
+        "habe",
+        "seien"
        ]
       },
       {
-       "f": "Ich habe einen Antrag ___ Elterngeld gestellt.",
+       "f": "Eine Kundin hat eine Frage zu einem Gerät, aber Sie kennen sich damit nicht aus. Was ist am besten?",
        "o": [
-        "auf",
-        "für",
-        "nach",
-        "um"
+        "Ich hole Ihnen gern einen Kollegen, der sich damit genau auskennt.",
+        "Das weiß ich nicht.",
+        "Lesen Sie doch die Anleitung.",
+        "Ich rate einfach mal: Ja."
        ]
       },
       {
@@ -4168,6 +3831,42 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
        ]
       },
       {
+       "f": "Was macht der Betriebsrat?",
+       "o": [
+        "Er vertritt die Interessen der Beschäftigten.",
+        "Er zahlt die Gehälter aus.",
+        "Er stellt neue Mitarbeitende ein.",
+        "Er leitet die Firma."
+       ]
+      },
+      {
+       "f": "„Ich habe keine Zeit.“ → Er sagte, er ___ keine Zeit.",
+       "o": [
+        "habe",
+        "hat",
+        "hätte gehabt",
+        "haben"
+       ]
+      },
+      {
+       "f": "„Weil wir hochwertige Materialien verwenden, halten die Boards lange.“ – Mit dadurch, dass:",
+       "o": [
+        "Dadurch, dass wir hochwertige Materialien verwenden, halten die Boards lange.",
+        "Dadurch, dass wir verwenden hochwertige Materialien, halten die Boards lange.",
+        "Dadurch wir hochwertige Materialien verwenden, dass die Boards lange halten.",
+        "Indem dass wir hochwertige Materialien verwenden, halten die Boards lange."
+       ]
+      },
+      {
+       "f": "Sie haben einen Termin mit einer Kundin. Welcher Grund für eine Absage ist professionell?",
+       "o": [
+        "Leider bin ich heute krank geworden. Können wir einen neuen Termin vereinbaren?",
+        "Ich habe keine Lust.",
+        "Das Wetter ist zu schlecht.",
+        "Ich habe den Termin vergessen, egal."
+       ]
+      },
+      {
        "f": "Wir haben Ihre Bestellung erhalten. Wir kümmern uns sofort ___.",
        "o": [
         "darum",
@@ -4177,57 +3876,12 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
        ]
       },
       {
-       "f": "„Die Bewohner profitieren nicht davon.“ → Er meinte, die Bewohner ___ nicht davon profitieren.",
+       "f": "Wo verwendet man den Konjunktiv I vor allem?",
        "o": [
-        "würden",
-        "profitieren",
-        "werden",
-        "würde"
-       ]
-      },
-      {
-       "f": "Welcher Satz folgt der Regel „pro Satz eine Information“?",
-       "o": [
-        "Herzlichen Dank für Ihre Mail vom 18.8. Wir liefern selbstverständlich auch in die Schweiz.",
-        "Sie haben uns ja letzte Woche eine Mail, die ich leider erst heute lesen konnte, weil ich in Urlaub war, geschrieben, in der Sie wissen wollten, ob wir auch in die Schweiz liefern.",
-        "Mail, Schweiz, Lieferung, ja.",
-        "Ich war im Urlaub und deshalb und weil es so viele Mails gab, habe ich Ihre Frage nicht gelesen."
-       ]
-      },
-      {
-       "f": "Ob ich die Stelle bekomme, hängt ___ meinen Deutschkenntnissen ab.",
-       "o": [
-        "von",
-        "an",
-        "mit",
-        "für"
-       ]
-      },
-      {
-       "f": "„Dieser Satz ist lang, umständlich und …“ – Welches Synonym für „lang“ passt?",
-       "o": [
-        "endlos",
-        "kurz",
-        "knapp",
-        "klar"
-       ]
-      },
-      {
-       "f": "Wir sparen Versandkosten, ___ wir Lieferungen bündeln.",
-       "o": [
-        "indem",
-        "dadurch",
-        "sodass",
-        "obwohl"
-       ]
-      },
-      {
-       "f": "___, dass ich kein Fleisch esse, ernähre ich mich gesünder.",
-       "o": [
-        "Dadurch",
-        "Indem",
-        "Damit",
-        "Davon"
+        "in Zeitungsartikeln, Berichten und Nachrichten",
+        "im Gespräch mit Freunden",
+        "in SMS",
+        "beim Einkaufen"
        ]
       },
       {
@@ -4240,30 +3894,39 @@ K("Einen Defekt melden", "Im Hotel, in dem du arbeitest, ist die Heizung in Zimm
        ]
       },
       {
-       "f": "Viele Kollegen sind sehr interessiert ___ der neuen Regelung.",
+       "f": "„Wir haben einen neuen Katalog. ___ schicken wir Ihnen gern zu.“",
        "o": [
+        "Den",
+        "Der",
+        "Dem",
+        "Das"
+       ]
+      },
+      {
+       "f": "Die Kinder sind sehr neugierig ___ den Ausflug.",
+       "o": [
+        "auf",
+        "an",
+        "nach",
+        "für"
+       ]
+      },
+      {
+       "f": "Hast du schon eine Antwort ___ deine Bewerbung bekommen?",
+       "o": [
+        "auf",
         "an",
         "für",
-        "auf",
-        "über"
+        "zu"
        ]
       },
       {
-       "f": "Ich trainiere meine Ausdauer, ___ ich jeden Tag mit dem Rad zur Arbeit fahre.",
+       "f": "Ob ich die Stelle bekomme, hängt ___ meinen Deutschkenntnissen ab.",
        "o": [
-        "indem",
-        "dadurch",
-        "damit",
-        "ohne"
-       ]
-      },
-      {
-       "f": "Eine Kundin hat eine Frage zu einem Gerät, aber Sie kennen sich damit nicht aus. Was ist am besten?",
-       "o": [
-        "Ich hole Ihnen gern einen Kollegen, der sich damit genau auskennt.",
-        "Das weiß ich nicht.",
-        "Lesen Sie doch die Anleitung.",
-        "Ich rate einfach mal: Ja."
+        "von",
+        "an",
+        "mit",
+        "für"
        ]
       }
      ]
@@ -4283,35 +3946,8 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
      "typ": "quiz",
      "auto": 20,
      "titel": "Abschluss-Quiz",
-     "minuten": 8,
+     "minuten": 6,
      "items": [
-      {
-       "f": "„Weil wir hochwertige Materialien verwenden, halten die Boards lange.“ – Mit dadurch, dass:",
-       "o": [
-        "Dadurch, dass wir hochwertige Materialien verwenden, halten die Boards lange.",
-        "Dadurch, dass wir verwenden hochwertige Materialien, halten die Boards lange.",
-        "Dadurch wir hochwertige Materialien verwenden, dass die Boards lange halten.",
-        "Indem dass wir hochwertige Materialien verwenden, halten die Boards lange."
-       ]
-      },
-      {
-       "f": "„Die Vorgesetzten haben die Regeln zu schnell gemacht.“ → Sie sagte, die Vorgesetzten ___ die Regeln zu schnell gemacht.",
-       "o": [
-        "hätten",
-        "haben",
-        "habe",
-        "seien"
-       ]
-      },
-      {
-       "f": "Ein Kunde möchte einen Fernseher kaufen und fragt nach einem Rabatt. Sie dürfen auf ältere Modelle Nachlass geben. Was sagen Sie?",
-       "o": [
-        "Auf dieses Modell leider nicht, aber das Vorjahresmodell kann ich Ihnen 15 % günstiger anbieten.",
-        "Rabatt? Das gibt es bei uns nicht.",
-        "Kaufen Sie doch im Internet.",
-        "Fragen Sie morgen noch mal."
-       ]
-      },
       {
        "f": "„Das System ist zu kompliziert.“ → Sie meinte, das System ___ zu kompliziert.",
        "o": [
@@ -4322,12 +3958,21 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       },
       {
-       "f": "Die Kinder sind sehr neugierig ___ den Ausflug.",
+       "f": "Viele Kollegen sind sehr interessiert ___ der neuen Regelung.",
        "o": [
-        "auf",
         "an",
-        "nach",
-        "für"
+        "für",
+        "auf",
+        "über"
+       ]
+      },
+      {
+       "f": "___, dass ich kein Fleisch esse, ernähre ich mich gesünder.",
+       "o": [
+        "Dadurch",
+        "Indem",
+        "Damit",
+        "Davon"
        ]
       },
       {
@@ -4349,6 +3994,15 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       },
       {
+       "f": "Ein Lieferant hat nicht genug Ware und kann nicht liefern. Er hat einen …",
+       "o": [
+        "Lieferengpass.",
+        "Lieferschein.",
+        "Liefertermin.",
+        "Lieferwagen."
+       ]
+      },
+      {
        "f": "Welcher Satz ist freundlich und nicht floskelhaft?",
        "o": [
         "Haben Sie noch Fragen? Dann rufen Sie mich gern unter 0431-2210 an.",
@@ -4358,21 +4012,30 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       },
       {
-       "f": "„Ich habe keine Zeit.“ → Er sagte, er ___ keine Zeit.",
+       "f": "„Die Bewohner profitieren nicht davon.“ → Er meinte, die Bewohner ___ nicht davon profitieren.",
        "o": [
-        "habe",
-        "hat",
-        "hätte gehabt",
-        "haben"
+        "würden",
+        "profitieren",
+        "werden",
+        "würde"
        ]
       },
       {
-       "f": "Ein Lieferant hat nicht genug Ware und kann nicht liefern. Er hat einen …",
+       "f": "Ich habe einen Antrag ___ Elterngeld gestellt.",
        "o": [
-        "Lieferengpass.",
-        "Lieferschein.",
-        "Liefertermin.",
-        "Lieferwagen."
+        "auf",
+        "für",
+        "nach",
+        "um"
+       ]
+      },
+      {
+       "f": "„Ich kann Ihnen keine verbindliche Auskunft geben.“ Das bedeutet:",
+       "o": [
+        "Ich kann noch nichts Sicheres sagen.",
+        "Ich darf nicht mit Ihnen sprechen.",
+        "Die Auskunft kostet Geld.",
+        "Ich weiß es ganz genau."
        ]
       },
       {
@@ -4402,7 +4065,7 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
    "sitzung": 4,
    "icon": "💚",
    "titel": "L9 · Gesund und zufrieden im Job",
-   "minuten": 29,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Nominalisierung von Verben",
@@ -4415,59 +4078,76 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
     {
      "titel": "Modalpartikeln",
      "html": "<ul><li>Typisch für die <b>gesprochene</b> Sprache. Sie <b>verstärken</b> oder schwächen Gefühle und Absichten ab. Meist stehen sie <b>nach dem Verb</b>; die Bedeutung hängt vom <b>Kontext</b> und von der <b>Betonung</b> ab.</li><li><b>aber:</b> Freundlichkeit (Das ist aber schön!) · Überraschung (Das ist aber ungewöhnlich.)</li><li><b>doch:</b> Freundlichkeit (Das mache ich doch gerne.) · Empörung (Das ist doch unmöglich!) · Vorschlag/Ermunterung (Sprich doch mal mit dem Chef!)</li><li><b>ja:</b> Freundlichkeit (Das ist ja toll.) · Überraschung (Hier sind ja die Verträge!) · Empörung (Das ist ja gemein!)</li><li><b>mal:</b> freundliche Aufforderung (Geben Sie mir bitte mal die Zange.)</li><li><b>denn:</b> Freundlichkeit/Interesse in Fragen (Was gibt's denn Neues?) · Überraschung (Wo kommst du denn jetzt her?)</li></ul>"
+    },
+    {
+     "titel": "Um Rat fragen und Rat geben",
+     "html": "<ul><li><b>Fragen:</b> Ich bin mir nicht sicher, ob … · Was würdest du an meiner Stelle machen? · Hast du einen Tipp für mich? · Sollte ich vielleicht …?</li><li><b>Raten:</b> An deiner Stelle würde ich … · Ich kann dir nur raten, … · Vielleicht solltest du … · Frag doch mal … · Ich würde dir empfehlen, …</li><li><b>Vertraulichkeit:</b> Können wir mal unter vier Augen sprechen? · Das bleibt aber bitte unter uns. · Könnten Sie das vertraulich behandeln?</li></ul>"
+    },
+    {
+     "titel": "Kündigung durch Arbeitnehmer",
+     "html": "<ul><li>Eine Kündigung muss <b>schriftlich</b> sein, mit <b>eigenhändiger Unterschrift</b> – per Mail oder WhatsApp ist sie <b>nicht gültig</b>.</li><li>Gesetzliche Frist für Beschäftigte: <b>vier Wochen zum 15. oder zum Ende eines Monats</b>; im Vertrag kann etwas anderes stehen.</li><li>Wichtig: Absender · Empfänger (oft die <b>Personalabteilung</b>) · <b>Datum</b> · Betreff · „hiermit kündige ich …“ · Termin („fristgerecht zum …“) · Bitte um Bestätigung · Bitte um <b>qualifiziertes Arbeitszeugnis</b> · Dank · Unterschrift</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "gesund1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Was bedeuten die Ausdrücke?",
+     "titel": "📖 Lesen: Fit im Job – eure Ideen sind gefragt!",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Fit im Job – eure Ideen sind gefragt!",
+      "absaetze": [
+       "Ein Unternehmen ist nur dann erfolgreich, wenn seine Beschäftigten motiviert, zufrieden und gesund sind. Betriebliche Gesundheitsförderung bedeutet: Arbeitgeber und Arbeitnehmende arbeiten zusammen, um Gesundheit und Wohlbefinden zu stärken – auch wenn die Arbeitsbelastung hoch ist. Wir vom Betriebsrat haben drei Vorschläge gesammelt, die wir an die Geschäftsleitung weitergeben möchten. Schreibt uns, was ihr davon haltet!",
+       "**1. Gesundheitstag:** Wie auf einer Messe stellen sich an Ständen Angebote vor, bei denen man mitmachen kann: Vorsorgeuntersuchungen, Übungen zum richtigen Heben und Tragen, ein Entspannungstraining. Die Teilnahme ist kostenlos und freiwillig; die Krankenkassen helfen bei der Organisation.",
+       "**2. Seminar gegen Stress:** Stress kann dazu führen, dass Menschen sich nicht mehr wohlfühlen oder krank werden. In einem eintägigen Seminar lernen Interessierte, wie sie besser mit der Belastung umgehen und Stress im Team gemeinsam bewältigen.",
+       "**3. Gesünder essen:** Weil die Kantine kaum ausgewogene warme Gerichte anbietet, essen viele Fastfood vom Imbiss. Die Firma sollte den Betreiber zu einem gesünderen Speiseplan verpflichten und das Essen mit einem Zuschuss verbessern."
+      ]
+     },
      "items": [
       {
-       "f": "genervt sein → ?",
+       "f": "Was ist die Voraussetzung für ein erfolgreiches Unternehmen?",
        "o": [
-        "sich über etwas ärgern, keine Geduld mehr haben",
-        "nervös und unruhig sein",
-        "traurig sein, weil etwas nicht so ist wie erwartet",
-        "ruhig bleiben, auch wenn es Probleme gibt"
+        "motivierte, zufriedene und gesunde Beschäftigte",
+        "eine große Kantine",
+        "möglichst viele Seminare",
+        "eine hohe Arbeitsbelastung"
        ]
       },
       {
-       "f": "erleichtert sein → ?",
+       "f": "Was möchte der Betriebsrat von den Mitarbeitenden?",
        "o": [
-        "froh sein, dass etwas Schweres vorbei ist",
-        "ruhig bleiben, auch wenn es Probleme gibt",
-        "traurig sein, weil etwas nicht so ist wie erwartet",
-        "sich über etwas ärgern, keine Geduld mehr haben"
+        "ihre Meinung zu den Vorschlägen",
+        "Geld für den Gesundheitstag",
+        "dass sie in der Kantine kochen",
+        "dass sie Überstunden machen"
        ]
       },
       {
-       "f": "angespannt sein → ?",
+       "f": "Wer hilft beim Gesundheitstag?",
        "o": [
-        "nervös und unruhig sein",
-        "ruhig bleiben, auch wenn es Probleme gibt",
-        "froh sein, dass etwas Schweres vorbei ist",
-        "traurig sein, weil etwas nicht so ist wie erwartet"
+        "die Krankenkassen",
+        "der Kantinenbetreiber",
+        "die Geschäftsleitung allein",
+        "ein Fitnessstudio"
        ]
       },
       {
-       "f": "gelassen bleiben → ?",
+       "f": "Was lernt man im Seminar?",
        "o": [
-        "ruhig bleiben, auch wenn es Probleme gibt",
-        "nervös und unruhig sein",
-        "froh sein, dass etwas Schweres vorbei ist",
-        "traurig sein, weil etwas nicht so ist wie erwartet"
+        "besser mit Stress umzugehen",
+        "gesund zu kochen",
+        "richtig zu heben",
+        "Vorsorgeuntersuchungen zu machen"
        ]
       },
       {
-       "f": "enttäuscht sein → ?",
+       "f": "Warum essen viele Beschäftigte Fastfood?",
        "o": [
-        "traurig sein, weil etwas nicht so ist wie erwartet",
-        "froh sein, dass etwas Schweres vorbei ist",
-        "sich über etwas ärgern, keine Geduld mehr haben",
-        "ruhig bleiben, auch wenn es Probleme gibt"
+        "Die Kantine hat kaum gesunde warme Gerichte.",
+        "Fastfood ist gesünder.",
+        "Die Kantine ist zu teuer.",
+        "Es gibt keine Kantine."
        ]
       }
      ]
@@ -4650,69 +4330,54 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
     },
     {
      "id": "gesund5",
-     "typ": "sortieren",
-     "titel": "Zu welchem Bereich gehört das Wort?",
-     "minuten": 4,
-     "anleitung": "Zu welchem Bereich gehört das Wort?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Team"
-      },
-      {
-       "k": "1",
-       "t": "Bezahlung"
-      },
-      {
-       "k": "2",
-       "t": "Arbeitszeiten"
-      },
-      {
-       "k": "3",
-       "t": "Weiterbildung"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Das Mitarbeitergespräch",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Das Mitarbeitergespräch",
+      "absaetze": [
+       "Mitarbeitergespräche sind strukturierte Gespräche zwischen einer Führungskraft und einem Mitarbeiter oder einer Mitarbeiterin, die meistens einmal im Jahr stattfinden. Sie sollen motivieren, Entwicklungsmöglichkeiten zeigen und Ziele vereinbaren.",
+       "Viele Führungskräfte und Beschäftigte sehen das Gespräch als lästige Pflicht. Damit es seine Chancen nutzt, sollten sich beide Seiten gut vorbereiten – zum Beispiel mit einem Fragebogen. Er hilft den Mitarbeitenden, eigene Erfolge zu erkennen, die Zusammenarbeit im Team zu beurteilen, Wünsche zur Weiterentwicklung zu formulieren und Probleme zu benennen.",
+       "Tipps für Führungskräfte: Sorgen Sie für eine angenehme Atmosphäre (Handy aus, Tür zu), stellen Sie Fragen und hören Sie aufmerksam zu. Vereinbaren Sie realistische Ziele und führen Sie Protokoll."
+      ]
+     },
      "items": [
       {
-       "t": "hilfsbereit",
-       "k": "0"
+       "f": "Wie oft finden Mitarbeitergespräche meistens statt?",
+       "o": [
+        "einmal im Jahr",
+        "jeden Monat",
+        "nur bei Problemen",
+        "alle fünf Jahre"
+       ]
       },
       {
-       "t": "der Zusammenhalt",
-       "k": "0"
+       "f": "Wozu dient der Fragebogen?",
+       "o": [
+        "zur Vorbereitung auf das Gespräch",
+        "zur Bewertung der Führungskraft",
+        "zur Kündigung",
+        "zur Gehaltsabrechnung"
+       ]
       },
       {
-       "t": "die Wertschätzung",
-       "k": "0"
+       "f": "Was soll die Führungskraft im Gespräch tun?",
+       "o": [
+        "Fragen stellen und zuhören",
+        "möglichst viel selbst reden",
+        "nebenbei Mails lesen",
+        "die Ziele allein festlegen"
+       ]
       },
       {
-       "t": "die Prämie",
-       "k": "1"
-      },
-      {
-       "t": "das Urlaubsgeld",
-       "k": "1"
-      },
-      {
-       "t": "der Tarif",
-       "k": "1"
-      },
-      {
-       "t": "die Gleitzeit",
-       "k": "2"
-      },
-      {
-       "t": "die Überstunden",
-       "k": "2"
-      },
-      {
-       "t": "der Freizeitausgleich",
-       "k": "2"
-      },
-      {
-       "t": "die Schulung",
-       "k": "3"
+       "f": "Wie sehen viele das Mitarbeitergespräch?",
+       "o": [
+        "als lästige Pflicht",
+        "als Feier",
+        "als Prüfung mit Note",
+        "als Freizeitaktivität"
+       ]
       }
      ]
     },
@@ -4795,7 +4460,7 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
    "sitzung": 4,
    "icon": "🤖",
    "titel": "L10 · Arbeitswelt von morgen",
-   "minuten": 33,
+   "minuten": 34,
    "tafel": [
     {
      "titel": "Partizipien als Adjektive",
@@ -4808,59 +4473,68 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
     {
      "titel": "Der Konnektor während",
      "html": "<ul><li><b>temporal</b> (gleichzeitig): <b>Während</b> ich arbeite, höre ich Musik.</li><li><b>adversativ</b> (Gegensatz): <b>Während</b> die einen einen festen Berufswunsch haben, wissen andere es nicht.</li><li>Nebensatz – das Verb steht <b>am Ende</b>.</li></ul>"
+    },
+    {
+     "titel": "Präpositionen mit Genitiv",
+     "html": "<ul><li><b>Zeit:</b> innerhalb · während · außerhalb (zeitlich)</li><li><b>Ort:</b> innerhalb · außerhalb</li><li><b>Grund/Folge:</b> dank · wegen · aufgrund · infolge</li><li><b>Gegengrund:</b> trotz</li><li>Beispiel: <b>Trotz des hohen Gehalts</b> sucht er eine neue Stelle. · <b>Dank einer guten Ausbildung</b> findet sie problemlos einen Job.</li></ul>"
+    },
+    {
+     "titel": "Argumentieren",
+     "html": "<ul><li><b>Argumente nennen:</b> Ein weiterer Vorteil ist … · Es gibt noch den Aspekt, dass … · Man darf nicht vergessen, dass …</li><li><b>Zustimmen:</b> … ist sicherlich sinnvoll, da … · Ihre Argumente finde ich einleuchtend. · Da sind wir uns einig.</li><li><b>Gegenargumente:</b> Das stimmt zwar, aber … · Das kann man zwar sagen, doch … · Vielleicht ist das so, aber …</li><li><b>Nachdruck:</b> Aber das ist nicht das, was ich machen möchte. · … ist im Moment sehr gefragt. · Es ist aber auch zu bedenken, dass …</li></ul>"
     }
    ],
    "aufgaben": [
     {
      "id": "arbeit1",
      "typ": "wahl",
-     "titel": "Wortschatz",
-     "minuten": 3,
-     "anleitung": "Was bedeuten die Ausdrücke?",
+     "titel": "📖 Lesen: Re: Mein neues Abenteuer",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Re: Mein neues Abenteuer",
+      "absaetze": [
+       "Hallo Tarek,",
+       "schön, von dir zu hören! Ja, seit vier Monaten bin ich offiziell meine eigene Chefin – mit meinem kleinen Kaffeefahrrad auf dem Wochenmarkt. Das ist ganz schön aufregend.",
+       "Du besuchst ein Gründerseminar? Das ist ein guter Schritt. Dort lernt man zum Beispiel, wie man einen Businessplan schreibt – das war für mich ganz wichtig, um zu sehen, ob mein Plan realistisch ist. Recherchier unbedingt auch, welche Förderungen es gibt. Das Fahrrad und die Kaffeemaschine hat mir meine Schwester geliehen. Aber um sicher anfangen zu können, brauchte ich noch den Gründungszuschuss von der Agentur für Arbeit. Den gibt es für Menschen, die arbeitslos sind: sechs Monate lang das Arbeitslosengeld und zusätzlich 300 Euro im Monat. Ohne diese Hilfe hätte ich es nicht geschafft.",
+       "Im Sommer verdiene ich genug. Im Winter wird es schwieriger, da muss ich mir Weihnachtsmärkte suchen. Deshalb habe ich eine Verlängerung der Förderung beantragt – die muss aber neu bewilligt werden. Drück mir die Daumen!",
+       "Viel Erfolg mit deiner Idee – ein eigenes Fahrradgeschäft, toll!\nSelma"
+      ]
+     },
      "items": [
       {
-       "f": "die Umschulung → ?",
+       "f": "Wer hat Selma das Startkapital geliehen?",
        "o": [
-        "man lernt einen ganz neuen Beruf",
-        "eine Person mit Berufsausbildung oder Studium",
-        "auch in vielen Jahren noch gebraucht",
-        "von Maschinen erledigt"
+        "ihre Schwester",
+        "die Agentur für Arbeit",
+        "eine Bank",
+        "Tarek"
        ]
       },
       {
-       "f": "die Fachkraft → ?",
+       "f": "Wer kann den Gründungszuschuss bekommen?",
        "o": [
-        "eine Person mit Berufsausbildung oder Studium",
-        "man lernt einen ganz neuen Beruf",
-        "auch in vielen Jahren noch gebraucht",
-        "ein Bereich der Wirtschaft"
+        "Menschen, die arbeitslos sind",
+        "alle Studierenden",
+        "nur Frauen",
+        "Menschen mit eigenem Laden"
        ]
       },
       {
-       "f": "automatisiert → ?",
+       "f": "Warum hat Selma eine Verlängerung beantragt?",
        "o": [
-        "von Maschinen erledigt",
-        "ein Bereich der Wirtschaft",
-        "man lernt einen ganz neuen Beruf",
-        "auch in vielen Jahren noch gebraucht"
+        "Im Winter verdient sie weniger.",
+        "Sie möchte ein zweites Fahrrad kaufen.",
+        "Das Seminar ist teuer.",
+        "Sie hat keine Kunden."
        ]
       },
       {
-       "f": "die Branche → ?",
+       "f": "Was ist Tareks Plan?",
        "o": [
-        "ein Bereich der Wirtschaft",
-        "von Maschinen erledigt",
-        "eine Person mit Berufsausbildung oder Studium",
-        "man lernt einen ganz neuen Beruf"
-       ]
-      },
-      {
-       "f": "zukunftssicher → ?",
-       "o": [
-        "auch in vielen Jahren noch gebraucht",
-        "von Maschinen erledigt",
-        "man lernt einen ganz neuen Beruf",
-        "eine Person mit Berufsausbildung oder Studium"
+        "ein eigenes Fahrradgeschäft",
+        "ein Kaffeefahrrad",
+        "ein Gründerseminar leiten",
+        "bei der Agentur arbeiten"
        ]
       }
      ]
@@ -5047,45 +4721,47 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
     },
     {
      "id": "arbeit5",
-     "typ": "sortieren",
-     "titel": "Vorteil oder Nachteil von Robotern?",
-     "minuten": 4,
-     "anleitung": "Vorteil oder Nachteil von Robotern?",
-     "hinweis": "Lies jede Aussage genau.",
-     "koerbe": [
-      {
-       "k": "0",
-       "t": "Vorteil"
-      },
-      {
-       "k": "1",
-       "t": "Nachteil"
-      }
-     ],
+     "typ": "wahl",
+     "titel": "📖 Lesen: Bundesagentur für Arbeit – Gründungszuschuss, Aktenzeichen 7kq2 – Ablehnungsbescheid",
+     "minuten": 6,
+     "anleitung": "Lies den Text (oben) und beantworte die Fragen.",
+     "lesetext": {
+      "titel": "Bundesagentur für Arbeit – Gründungszuschuss, Aktenzeichen 7kq2 – Ablehnungsbescheid",
+      "absaetze": [
+       "Sehr geehrte Frau Arslan,",
+       "Ihrem Antrag vom 12.08. auf Weitergewährung des Gründungszuschusses kann leider nicht entsprochen werden.",
+       "Die Voraussetzungen sind nicht erfüllt, da Sie im Betrachtungszeitraum einen Gewinn angegeben haben, der so stabil ist, dass Ihre Selbstständigkeit aus eigener Kraft gesichert ist.",
+       "Gegen diesen Bescheid ist der Widerspruch zulässig. Der Widerspruch ist schriftlich binnen eines Monats bei der Agentur für Arbeit einzureichen.",
+       "Mit freundlichen Grüßen\nIm Auftrag"
+      ]
+     },
      "items": [
       {
-       "t": "Sie entlasten das Personal bei schweren Arbeiten.",
-       "k": "0"
+       "f": "Bekommt Frau Arslan die Verlängerung?",
+       "o": [
+        "Nein, der Antrag wird abgelehnt.",
+        "Ja, für weitere neun Monate.",
+        "Ja, aber erst im Winter.",
+        "Das steht nicht im Brief."
+       ]
       },
       {
-       "t": "Arbeitsplätze können wegfallen.",
-       "k": "1"
+       "f": "Warum?",
+       "o": [
+        "Sie hat bisher genug verdient.",
+        "Sie hat den Antrag zu spät gestellt.",
+        "Sie ist nicht arbeitslos gewesen.",
+        "Ihr Businessplan fehlt."
+       ]
       },
       {
-       "t": "Sie arbeiten sehr genau und werden nicht müde.",
-       "k": "0"
-      },
-      {
-       "t": "Menschliche Nähe kann eine Maschine nicht ersetzen.",
-       "k": "1"
-      },
-      {
-       "t": "Kranke Kinder bleiben mit ihrer Klasse in Kontakt.",
-       "k": "0"
-      },
-      {
-       "t": "Die Anschaffung ist sehr teuer.",
-       "k": "1"
+       "f": "Was kann sie tun?",
+       "o": [
+        "innerhalb eines Monats schriftlich widersprechen",
+        "nichts mehr",
+        "sofort telefonisch widersprechen",
+        "einen neuen Antrag in einem Jahr stellen"
+       ]
       }
      ]
     },
@@ -5160,32 +4836,6 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       }
      ]
-    },
-    {
-     "id": "arbeit7",
-     "typ": "bauen",
-     "titel": "Noch mehr Sätze bauen",
-     "minuten": 4,
-     "anleitung": "Bau den Satz aus den Bausteinen.",
-     "hinweis": "Achte auf die Position des Verbs.",
-     "items": [
-      {
-       "w": [
-        "Gegen",
-        "den Bescheid",
-        "vom 2. September",
-        "lege",
-        "ich",
-        "hiermit",
-        "Widerspruch",
-        "ein"
-       ],
-       "a": [
-        "Gegen den Bescheid vom 2. September lege ich hiermit Widerspruch ein"
-       ],
-       "p": "."
-      }
-     ]
     }
    ]
   },
@@ -5194,7 +4844,7 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
    "sitzung": 4,
    "icon": "🎮",
    "titel": "Spielrunde 4",
-   "minuten": 28,
+   "minuten": 24,
    "tafel": [
     {
      "titel": "🎮 Spielrunde",
@@ -5206,53 +4856,44 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
      "id": "sp4a",
      "typ": "duell",
      "titel": "Duell: Wer ist schneller?",
-     "minuten": 8,
+     "minuten": 6,
      "fragen": 3,
      "anleitung": "Zwei Namen werden gezogen – Mikro an! 3 Fragen, alle anderen raten mit. Nach dem Auflösen lesen die beiden den Satz laut vor.",
      "pool": [
       {
-       "f": "Sie sollen die Antwort einer Person zusammenfassen. Was ist richtig?",
+       "f": "Ich kann das nicht allein. Hilf mir bitte ___! (freundliche Aufforderung)",
        "o": [
-        "nur die Hauptinformationen frei wiedergeben",
-        "alles Wort für Wort nacherzählen",
-        "die eigenen Notizen ablesen",
-        "die eigene Meinung statt der Antwort sagen"
+        "mal",
+        "denn",
+        "aber",
+        "ja"
        ]
       },
       {
-       "f": "Ein verärgerter Fluggast schimpft am Schalter. Was ist eine professionelle Reaktion?",
+       "f": "Trotz ___ Regens fand das Firmenfest draußen statt.",
        "o": [
-        "Ich verstehe Ihren Ärger. Ich schaue sofort, welche Möglichkeiten es gibt.",
-        "Schreien Sie nicht so!",
-        "Das ist nicht mein Problem.",
-        "Dann fliegen Sie eben mit einer anderen Firma."
+        "des",
+        "dem",
+        "den",
+        "die"
        ]
       },
       {
-       "f": "Im Supermarkt gibt es immer mehr Kassen, an denen die Kunden selbst scannen. Das nennt man …",
+       "f": "„Ihrem Antrag kann nicht entsprochen werden.“ bedeutet …",
        "o": [
-        "Selbstbedienungskassen.",
-        "Kassenautomaten für Mitarbeiter.",
-        "Bargeldkassen.",
-        "Sammelkassen."
+        "Ihr Antrag wird abgelehnt.",
+        "Ihr Antrag ist angekommen.",
+        "Ihr Antrag wird bewilligt.",
+        "Ihr Antrag ist unvollständig."
        ]
       },
       {
-       "f": "Sie möchten bei Ihrer Chefin mehr Homeoffice erreichen. Was ist am erfolgreichsten?",
+       "f": "„Roboter, die Emotionen zeigen, faszinieren viele Menschen.“ →",
        "o": [
-        "eine eigene Lösung vorschlagen und begründen, warum sie gut für die Arbeit ist",
-        "sich beschweren, dass das Büro zu laut ist",
-        "einfach zu Hause bleiben",
-        "warten, bis die Chefin selbst fragt"
-       ]
-      },
-      {
-       "f": "„Vorbeugen“ bedeutet …",
-       "o": [
-        "etwas tun, damit ein Problem gar nicht erst entsteht.",
-        "sich nach vorne beugen.",
-        "einen Fehler zugeben.",
-        "eine Krankheit behandeln."
+        "Emotionen zeigende Roboter faszinieren viele Menschen.",
+        "Emotionen gezeigte Roboter faszinieren viele Menschen.",
+        "Zeigende Emotionen Roboter faszinieren viele Menschen.",
+        "Emotionen zeigenden Roboter faszinieren viele Menschen."
        ]
       },
       {
@@ -5265,6 +4906,42 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       },
       {
+       "f": "Sie möchten bei Ihrer Chefin mehr Homeoffice erreichen. Was ist am erfolgreichsten?",
+       "o": [
+        "eine eigene Lösung vorschlagen und begründen, warum sie gut für die Arbeit ist",
+        "sich beschweren, dass das Büro zu laut ist",
+        "einfach zu Hause bleiben",
+        "warten, bis die Chefin selbst fragt"
+       ]
+      },
+      {
+       "f": "„Ein selbstständig denkender Roboter bringt das Essen.“ = Ein Roboter, ___, bringt das Essen.",
+       "o": [
+        "der selbstständig denkt",
+        "der selbstständig gedacht wird",
+        "den selbstständig denkt",
+        "der selbstständig gedacht hat"
+       ]
+      },
+      {
+       "f": "Ich finde das Vorgehen interessant. Wie macht man das ___ genau? (Interesse)",
+       "o": [
+        "denn",
+        "doch",
+        "mal",
+        "aber"
+       ]
+      },
+      {
+       "f": "Ein Schein, mit dem die Agentur für Arbeit einen Kurs bezahlt, heißt …",
+       "o": [
+        "Bildungsgutschein.",
+        "Bildungsurlaub.",
+        "Kursausweis.",
+        "Lehrbrief."
+       ]
+      },
+      {
        "f": "Wegen ___ netten Chefs hat Tom viel Spaß an der Arbeit.",
        "o": [
         "des",
@@ -5274,57 +4951,21 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
        ]
       },
       {
-       "f": "Fahrzeuge, die ohne Fahrer fahren, nennt man …",
+       "f": "„Die von Robotern unterstützten Kinder nehmen am Unterricht teil.“ = Die Kinder, ___, nehmen am Unterricht teil.",
        "o": [
-        "autonom.",
-        "automatisch gestartet.",
-        "fahrerfreundlich.",
-        "elektrisch."
+        "die von Robotern unterstützt werden",
+        "die Roboter unterstützen",
+        "die von Robotern unterstützen",
+        "denen von Robotern unterstützt werden"
        ]
       },
       {
-       "f": "Eine Kollegin hat Angst vor Bewerbungsgesprächen. Was raten Sie?",
+       "f": "Dank ___ guten Ausbildung findet Lina problemlos einen Job.",
        "o": [
-        "An deiner Stelle würde ich ein Bewerbungstraining machen.",
-        "Bewirb dich am besten gar nicht.",
-        "Das ist dein Problem.",
-        "Ich bin mir nicht sicher, ob …"
-       ]
-      },
-      {
-       "f": "Lea hat vier Wochen Kündigungsfrist zum Monatsende. Sie gibt die Kündigung am 10. Mai ab. Wann endet ihr Arbeitsverhältnis frühestens?",
-       "o": [
-        "am 30. Juni",
-        "am 31. Mai",
-        "am 10. Juni",
-        "am 7. Juni"
-       ]
-      },
-      {
-       "f": "Wie lange hat man normalerweise Zeit für einen Widerspruch?",
-       "o": [
-        "einen Monat",
-        "eine Woche",
-        "ein Jahr",
-        "drei Tage"
-       ]
-      },
-      {
-       "f": "Das ist ___ großartig! Danke für die tolle Vorarbeit. (Freundlichkeit)",
-       "o": [
-        "ja",
-        "denn",
-        "mal",
-        "doch nicht"
-       ]
-      },
-      {
-       "f": "„Die Firma führt einen Gesundheitstag ein.“ → die Einführung ___ durch die Firma",
-       "o": [
-        "eines Gesundheitstages",
-        "einen Gesundheitstag",
-        "von einen Gesundheitstag",
-        "einem Gesundheitstag"
+        "einer",
+        "eine",
+        "einem",
+        "ein"
        ]
       },
       {
@@ -5334,6 +4975,15 @@ K("Was hat die Chefin gesagt?", "Du warst nicht in der Besprechung. Frag deine K
         "denn",
         "ja",
         "aber"
+       ]
+      },
+      {
+       "f": "verbessern → ?",
+       "o": [
+        "die Verbesserung",
+        "das Verbesser",
+        "der Verbesser",
+        "die Verbessernis"
        ]
       }
      ]
@@ -5353,8 +5003,17 @@ K("Widerspruch einlegen", "Du hast einen Bescheid bekommen, mit dem du nicht ein
      "typ": "quiz",
      "auto": 20,
      "titel": "Abschluss-Quiz",
-     "minuten": 8,
+     "minuten": 6,
      "items": [
+      {
+       "f": "Du willst schon wieder früher gehen? Das kannst du ___ nicht machen! (Empörung)",
+       "o": [
+        "doch",
+        "mal",
+        "denn",
+        "aber gerne"
+       ]
+      },
       {
        "f": "Das ist ein super Job! Bewirb dich ___ einfach! (Vorschlag)",
        "o": [
@@ -5365,30 +5024,12 @@ K("Widerspruch einlegen", "Du hast einen Bescheid bekommen, mit dem du nicht ein
        ]
       },
       {
-       "f": "Trotz ___ Regens fand das Firmenfest draußen statt.",
+       "f": "„Die Firma führt einen Gesundheitstag ein.“ → die Einführung ___ durch die Firma",
        "o": [
-        "des",
-        "dem",
-        "den",
-        "die"
-       ]
-      },
-      {
-       "f": "Ich finde das Vorgehen interessant. Wie macht man das ___ genau? (Interesse)",
-       "o": [
-        "denn",
-        "doch",
-        "mal",
-        "aber"
-       ]
-      },
-      {
-       "f": "„Ein Kunde hat sich beschwert, Sie seien unfreundlich gewesen.“ – Welche Reaktion ist konstruktiv?",
-       "o": [
-        "Ich kann gut verstehen, dass Sie das ansprechen müssen. Ich war in Eile – das tut mir leid.",
-        "Der Kunde lügt.",
-        "Das interessiert mich nicht.",
-        "Dann suchen Sie sich doch jemand anderen."
+        "eines Gesundheitstages",
+        "einen Gesundheitstag",
+        "von einen Gesundheitstag",
+        "einem Gesundheitstag"
        ]
       },
       {
@@ -5401,12 +5042,57 @@ K("Widerspruch einlegen", "Du hast einen Bescheid bekommen, mit dem du nicht ein
        ]
       },
       {
-       "f": "Ich kann das nicht allein. Hilf mir bitte ___! (freundliche Aufforderung)",
+       "f": "Sie möchten mit einem Kollegen über ein privates Problem sprechen. Was sagen Sie?",
        "o": [
-        "mal",
-        "denn",
-        "aber",
-        "ja"
+        "Können wir mal unter vier Augen sprechen? Das bleibt aber bitte unter uns.",
+        "Ich erzähle das gleich allen.",
+        "Schreib das bitte ins Protokoll.",
+        "Ruf doch die Chefin an."
+       ]
+      },
+      {
+       "f": "„Geräte, die von Robotern gebaut werden, haben weniger Defekte.“ →",
+       "o": [
+        "Von Robotern gebaute Geräte haben weniger Defekte.",
+        "Von Robotern bauende Geräte haben weniger Defekte.",
+        "Robotern gebaute Geräte haben weniger Defekte.",
+        "Von Robotern gebauten Geräte haben weniger Defekte."
+       ]
+      },
+      {
+       "f": "Eine Kollegin hat Angst vor Bewerbungsgesprächen. Was raten Sie?",
+       "o": [
+        "An deiner Stelle würde ich ein Bewerbungstraining machen.",
+        "Bewirb dich am besten gar nicht.",
+        "Das ist dein Problem.",
+        "Ich bin mir nicht sicher, ob …"
+       ]
+      },
+      {
+       "f": "Die ___ Busse fahren nur auf festgelegten Strecken.",
+       "o": [
+        "selbstfahrenden",
+        "selbstgefahrenen",
+        "selbstfahrende",
+        "selbstfahrend"
+       ]
+      },
+      {
+       "f": "Im Supermarkt gibt es immer mehr Kassen, an denen die Kunden selbst scannen. Das nennt man …",
+       "o": [
+        "Selbstbedienungskassen.",
+        "Kassenautomaten für Mitarbeiter.",
+        "Bargeldkassen.",
+        "Sammelkassen."
+       ]
+      },
+      {
+       "f": "Ein verärgerter Fluggast schimpft am Schalter. Was ist eine professionelle Reaktion?",
+       "o": [
+        "Ich verstehe Ihren Ärger. Ich schaue sofort, welche Möglichkeiten es gibt.",
+        "Schreien Sie nicht so!",
+        "Das ist nicht mein Problem.",
+        "Dann fliegen Sie eben mit einer anderen Firma."
        ]
       },
       {
@@ -5419,48 +5105,12 @@ K("Widerspruch einlegen", "Du hast einen Bescheid bekommen, mit dem du nicht ein
        ]
       },
       {
-       "f": "Sie möchten mit einem Kollegen über ein privates Problem sprechen. Was sagen Sie?",
+       "f": "„Vorbeugen“ bedeutet …",
        "o": [
-        "Können wir mal unter vier Augen sprechen? Das bleibt aber bitte unter uns.",
-        "Ich erzähle das gleich allen.",
-        "Schreib das bitte ins Protokoll.",
-        "Ruf doch die Chefin an."
-       ]
-      },
-      {
-       "f": "Ein Schein, mit dem die Agentur für Arbeit einen Kurs bezahlt, heißt …",
-       "o": [
-        "Bildungsgutschein.",
-        "Bildungsurlaub.",
-        "Kursausweis.",
-        "Lehrbrief."
-       ]
-      },
-      {
-       "f": "„Ein selbstständig denkender Roboter bringt das Essen.“ = Ein Roboter, ___, bringt das Essen.",
-       "o": [
-        "der selbstständig denkt",
-        "der selbstständig gedacht wird",
-        "den selbstständig denkt",
-        "der selbstständig gedacht hat"
-       ]
-      },
-      {
-       "f": "„Roboter, die Emotionen zeigen, faszinieren viele Menschen.“ →",
-       "o": [
-        "Emotionen zeigende Roboter faszinieren viele Menschen.",
-        "Emotionen gezeigte Roboter faszinieren viele Menschen.",
-        "Zeigende Emotionen Roboter faszinieren viele Menschen.",
-        "Emotionen zeigenden Roboter faszinieren viele Menschen."
-       ]
-      },
-      {
-       "f": "Die ___ Busse fahren nur auf festgelegten Strecken.",
-       "o": [
-        "selbstfahrenden",
-        "selbstgefahrenen",
-        "selbstfahrende",
-        "selbstfahrend"
+        "etwas tun, damit ein Problem gar nicht erst entsteht.",
+        "sich nach vorne beugen.",
+        "einen Fehler zugeben.",
+        "eine Krankheit behandeln."
        ]
       }
      ]
